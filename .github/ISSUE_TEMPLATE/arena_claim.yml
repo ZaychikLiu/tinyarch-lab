@@ -1,0 +1,48 @@
+name: Arena Submission & Trajectory Claim
+description: Submit an Agent Arena trajectory or propose an accelerator-measured T1/Arena entry.
+title: "[Arena]: "
+labels: ["arena", "submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit a signed Agent Arena trajectory (`results/arena/trajectories/*.json`) or claim a reproducible iso-FLOP evaluation run. All submissions are verified offline via `python3 -m tinyarch_lab gym-verify-submission` and `check-public`.
+  - type: input
+    id: method_id
+    attributes:
+      label: Winner preset or method ID
+      placeholder: e.g. attnres_canon_abcd
+    validations:
+      required: true
+  - type: dropdown
+    id: human_involvement
+    attributes:
+      label: Human Involvement Level (L0–L3)
+      options:
+        - L0 (No intervention after task prompt)
+        - L1 (Task specification & constraints only)
+        - L2 (Guided human-agent iteration)
+        - L3 (Direct implementation)
+    validations:
+      required: true
+  - type: input
+    id: profile_hardware
+    attributes:
+      label: Execution profile & generic hardware tier
+      placeholder: e.g. tpu_xla_host (Cloud TPU v5p 4-chip) or gpu_host (8x H100)
+    validations:
+      required: true
+  - type: input
+    id: dev_bpb
+    attributes:
+      label: Held-out Dev BPB & search FLOPs
+      placeholder: e.g. dev_bpb=1.4210 across 8 iso-FLOP runs (<=1% rel_err)
+    validations:
+      required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Full Disclosure (LLMs, Frameworks, Reproduction Command)
+      description: List LLM models/tools used and the `gym-verify-submission` output. Do not paste private hostnames, buckets, paths, or credentials.
+    validations:
+      required: true

@@ -32,6 +32,9 @@ _HELP_SECTIONS = (
             "dlm-demo",
             "rl-demo",
             "gym-demo",
+            "gym-serve",
+            "gym-trial",
+            "gym-verify-submission",
             "multimodal-demo",
             "check-speedups",
         ),
@@ -403,6 +406,42 @@ def build_parser() -> argparse.ArgumentParser:
 
     gym = commands.add_parser("gym-demo", help="Submit a bounded micro run and verify signed evidence")
     gym.set_defaults(_resolved_command="gym-demo")
+
+    gym_serve = commands.add_parser("gym-serve", help="Start the TinyArch Lab Arena MCP stdio or HTTP server")
+    gym_serve.add_argument("--transport", choices=("stdio", "http"), default="stdio", help="Server transport mode")
+    gym_serve.add_argument("--host", default="127.0.0.1", help="Loopback HTTP bind host")
+    gym_serve.add_argument("--port", type=int, default=0, help="HTTP port (0 chooses an ephemeral port)")
+    gym_serve.add_argument("--db", default=":memory:", help="SQLite ledger and Arena store path")
+    gym_serve.add_argument("--profile", default="micro_synthetic", help="Default Arena execution profile")
+    gym_serve.add_argument("--resources", type=Path, default=None, help="Optional GPU or TPU resource manifest JSON")
+    gym_serve.add_argument("--data-dir", type=Path, default=None, help="Optional tokenized dataset directory")
+    gym_serve.add_argument("--auth-token", default=None, help="Optional explicit HTTP bearer token")
+    gym_serve.add_argument(
+        "--isolation",
+        choices=("auto", "subprocess_rlimit", "bwrap", "docker", "none"),
+        default="auto",
+        help="Sandbox isolation mode",
+    )
+    gym_serve.set_defaults(_resolved_command="gym-serve")
+
+    gym_trial = commands.add_parser("gym-trial", help="Run an end-to-end Agent Arena trial from a TOML session spec")
+    gym_trial.add_argument("--config", type=Path, required=True, help="TOML session config path")
+    gym_trial.add_argument(
+        "--dry-run", action="store_true", help="Inspect resolved trial configuration without running"
+    )
+    gym_trial.add_argument("--profile", default=None, help="Override execution profile")
+    gym_trial.add_argument("--resources", type=Path, default=None, help="Optional GPU or TPU resource manifest JSON")
+    gym_trial.add_argument("--data-dir", type=Path, default=None, help="Optional tokenized dataset directory")
+    gym_trial.add_argument("--output-dir", type=Path, default=None, help="Directory for trial ledger and artifacts")
+    gym_trial.add_argument("--agent-cmd", default=None, help="Override coding-agent command")
+    gym_trial.set_defaults(_resolved_command="gym-trial")
+
+    gym_verify = commands.add_parser(
+        "gym-verify-submission", help="Verify an exported Arena submission bundle, trajectory, or card"
+    )
+    gym_verify.add_argument("path", type=Path, help="Path to submission bundle, trajectory, or card JSON")
+    gym_verify.add_argument("--secret-key", default=None, help="Optional HMAC secret key for bundle verification")
+    gym_verify.set_defaults(_resolved_command="gym-verify-submission")
 
     diagnose = commands.add_parser("diagnose-run", help="Inspect training telemetry and health history")
     diagnose.add_argument("run_dir", type=Path, help="Training run directory")
@@ -1107,6 +1146,93 @@ def main(argv: Sequence[str] | None = None) -> int:
             from tinyarch_lab.experiments.export_data import run_gym_demo
 
             result = run_gym_demo()
+        elif command == "gym-serve":
+            from tinyarch_lab.gym import (
+                ExecutionSandbox,
+                GymController,
+                SubprocessTrainExecutor,
+                get_execution_profile,
+                validate_gpu_resources,
+                validate_tpu_resources,
+            )
+
+            gpu_res = tpu_res = None
+            if args.resources is not None:
+                res_doc = json.loads(args.resources.read_text(encoding="utf-8"))
+                if res_doc.get("schema") == "tinyarch-lab-gym-gpu-resources-v1":
+                    gpu_res = validate_gpu_resources(res_doc)
+                elif res_doc.get("schema") == "tinyarch-lab-gym-tpu-resources-v1":
+                    tpu_res = validate_tpu_resources(res_doc)
+                else:
+                    raise ValueError(f"Unsupported resource manifest schema: {res_doc.get('schema')!r}")
+
+            prof = get_execution_profile(args.profile)
+            hooks = {}
+            if prof.backend in ("local_shards", "gpu_host", "tpu_xla_host"):
+                backend_name = (
+                    "tpu_xla" if prof.backend == "tpu_xla_host" else ("ddp" if prof.backend == "gpu_host" else "cpu")
+                )
+                hooks[prof.name] = SubprocessTrainExecutor(
+                    data_dir=args.data_dir,
+                    trainer_backend=backend_name,
+                    tpu_chip_type=(tpu_res or {}).get("tpu_type") if tpu_res else None,
+                    xla_cache_dir=(tpu_res or {}).get("xla_cache_dir") if tpu_res else None,
+                    tpu_fsdp=int((tpu_res or {}).get("fsdp_parallel", 0)) if tpu_res else 0,
+                )
+            sandbox = None if args.isolation == "auto" else ExecutionSandbox(args.isolation)
+            controller = GymController(
+                db_path=args.db,
+                sandbox=sandbox,
+                allow_unisolated=(args.isolation == "none"),
+                auth_token=args.auth_token,
+                default_profile=prof.name,
+                gpu_resources=gpu_res,
+                tpu_resources=tpu_res,
+                executor_hooks=hooks,
+            )
+            try:
+                if args.transport == "stdio":
+                    controller.serve_stdio()
+                    return 0
+                srv = controller.start_http_server(
+                    host=args.host,
+                    port=args.port,
+                    auth_token=controller.auth_token,
+                    require_auth="all",
+                )
+                info = {
+                    "status": "listening",
+                    "endpoint": f"http://{args.host}:{srv.server_address[1]}",
+                    "auth_token": controller.auth_token,
+                    "profile": prof.name,
+                }
+                print(json.dumps(info, allow_nan=False), flush=True)
+                try:
+                    import time as _time
+
+                    while True:
+                        _time.sleep(1.0)
+                except KeyboardInterrupt:
+                    pass
+                return 0
+            finally:
+                controller.close()
+        elif command == "gym-trial":
+            from tinyarch_lab.gym.run_trial import run_trial
+
+            result = run_trial(
+                config_path=args.config,
+                dry_run=bool(args.dry_run),
+                profile_override=args.profile,
+                resources_path=args.resources,
+                data_dir=args.data_dir,
+                output_dir=args.output_dir,
+                agent_cmd=args.agent_cmd,
+            )
+        elif command == "gym-verify-submission":
+            from tinyarch_lab.gym.verify_submission import verify_submission_file
+
+            result = verify_submission_file(args.path, secret_key=args.secret_key)
         elif command == "backends":
             from tinyarch_lab.backends.kernels import detect_kernel_capabilities
 
@@ -1438,7 +1564,16 @@ def main(argv: Sequence[str] | None = None) -> int:
             print(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False))
         if (
             command
-            in ("parity", "audit-run", "export-run", "check-public", "doctor", "check-speedups", "transfer-diag")
+            in (
+                "parity",
+                "audit-run",
+                "export-run",
+                "check-public",
+                "doctor",
+                "check-speedups",
+                "transfer-diag",
+                "gym-verify-submission",
+            )
             and result.get("passed") is False
         ):
             return 1

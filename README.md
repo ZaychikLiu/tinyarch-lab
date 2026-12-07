@@ -72,11 +72,12 @@ print(cfg.fingerprint[:12], audit["flops_per_token"], audit["unknown_ops"])
 python3 -m tinyarch_lab list --family linear
 python3 -m tinyarch_lab audit --preset kda
 python3 -m tinyarch_lab doctor --determinism --preset dense_gqa
+python3 -m tinyarch_lab gym-trial --config tinyarch_lab/gym/examples/openai_compatible.toml --agent-cmd "python3 tinyarch_lab/gym/examples/run_reference_agent.py"
 OMP_NUM_THREADS=1 python3 examples/03_save_load_safetensors_and_generate.py
 OMP_NUM_THREADS=1 python3 benchmarks/bench_architectures.py --fast --markdown
 ```
 
-> Install optional `safetensors` + HuggingFace interop with `pip install -e ".[interop]"` (`TinyArchEvalAdapter` integrates directly with EleutherAI `lm-evaluation-harness`).
+> Use `python3 -m tinyarch_lab gym-serve` (MCP stdio / HTTP) with Claude Code, Codex CLI, or OpenAI-compatible agents across `micro_synthetic`, `local_shards`, `gpu_host`, and `tpu_xla_host` execution profiles, and verify trajectories offline via `gym-verify-submission`. Install optional `safetensors` + HuggingFace interop with `pip install -e ".[interop]"` (`TinyArchEvalAdapter` integrates directly with EleutherAI `lm-evaluation-harness`).
 
 ## 10-Family Composable Architecture
 

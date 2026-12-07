@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { LM_LOSS_MODES, STABLE_GDN2_MODES, MTP_MODES } from './types.ts';
-import type { T1BridgeManifest, CiBounds, Ci95Value, ClusterCellStatus, DeltaCi, PairedBootstrap, FairnessLedger, Mds6AxisResult, Mds6Diagnostics, NoiseFloorInfo, LearningPoint, HealthSnapshot, CalibrationInfo, ParityCheckSummary, TripleAlignmentSummary, CoreTaskScore, IsoFlopRow, OptimizerRow, ParityRow, ScalingRung, ScalingModel, MuPWidthRow, MuPSlope, MuPData, RooflineRow, PrefillCrossoverRow, SpecDecodeRow, PdTurnRow, PdDisaggRow, ParallelismPlan, KvWallPoint, KvWallBlock, KernelCapabilities, T2WeightsCell, T2WeightsManifest, FixedTppScaleRung, FixedTppTrack, FixedTppCell, FixedTppLadderManifest, UniversalScheduleFit, UniversalScalingReference, MultimodalDemo, SystemsData, AblationArm, AblationSuite, ConjectureLab, DlmCurveSeries, VerticalTracks, BenchmarkData, PresetRecord, PluginRecord, DomainInfo, DesignMilestone, EngineeringRule, ResearchAtlas, T3BudgetSpec, T3Cell, T3ScalingManifest, ArenaCard, CoreResults, AblationsPayload, LabsTracksPayload, ScalingSystemsPayload, LabSummary, SearchIndex } from './types';
+import type { T1BridgeManifest, CiBounds, Ci95Value, ClusterCellStatus, DeltaCi, PairedBootstrap, FairnessLedger, Mds6AxisResult, Mds6Diagnostics, NoiseFloorInfo, LearningPoint, HealthSnapshot, CalibrationInfo, ParityCheckSummary, TripleAlignmentSummary, CoreTaskScore, IsoFlopRow, OptimizerRow, ParityRow, ScalingRung, ScalingModel, MuPWidthRow, MuPSlope, MuPData, RooflineRow, PrefillCrossoverRow, SpecDecodeRow, PdTurnRow, PdDisaggRow, ParallelismPlan, KvWallPoint, KvWallBlock, KernelCapabilities, T2WeightsCell, T2WeightsManifest, FixedTppScaleRung, FixedTppTrack, FixedTppCell, FixedTppLadderManifest, UniversalScheduleFit, UniversalScalingReference, MultimodalDemo, SystemsData, AblationArm, AblationSuite, ConjectureLab, DlmCurveSeries, VerticalTracks, BenchmarkData, PresetRecord, PluginRecord, DomainInfo, DesignMilestone, EngineeringRule, ResearchAtlas, T3BudgetSpec, T3Cell, T3ScalingManifest, ArenaCard, ArenaTrajectory, ArenaTrajectoryRound, CoreResults, AblationsPayload, LabsTracksPayload, ScalingSystemsPayload, LabSummary, SearchIndex } from './types';
 
 const ARXIV_ID_RE = /^\d{4}\.\d{4,5}(v\d+)?$/;
 
@@ -1358,4 +1358,51 @@ export function parseT3Scaling(raw: unknown): z.infer<typeof T3ScalingManifestSc
 export function parseT3LoopedR4Moe(raw: unknown): z.infer<typeof T3LoopedR4MoeManifestSchema> { return T3LoopedR4MoeManifestSchema.parse(raw); }
 export function parseFixedTppLadder(raw: unknown): z.infer<typeof FixedTppLadderManifestSchema> { return FixedTppLadderManifestSchema.parse(raw); }
 export function parseUniversalScalingReference(raw: unknown): z.infer<typeof UniversalScalingReferenceSchema> { return UniversalScalingReferenceSchema.parse(raw); }
+export const ArenaTrajectoryRoundSchema: z.ZodType<ArenaTrajectoryRound> = z.object({
+  round: z.number().finite(),
+  job_id: z.string(),
+  preset: z.string(),
+  profile: z.string(),
+  status: z.string(),
+  hypothesis: z.string().nullable(),
+  parent_job_id: z.string().nullable(),
+  target_step: z.number().finite(),
+  completed_step: z.number().finite(),
+  charged_flops: z.number().finite(),
+  cumulative_flops: z.number().finite(),
+  config_fingerprint: z.string().nullable(),
+  dev_bpb: z.number().finite().nullable(),
+  val_loss: z.number().finite().nullable(),
+  tok_per_sec: z.number().finite().nullable().optional(),
+  step_time_sec: z.number().finite().nullable().optional(),
+  achieved_mfu: z.number().finite().nullable().optional(),
+  kept_best: z.boolean(),
+  evidence_sha256: z.string().nullable(),
+}).passthrough();
+
+export const ArenaTrajectorySchema: z.ZodType<ArenaTrajectory> = z.object({
+  schema: z.string(),
+  id: z.string(),
+  title: z.string(),
+  profile: z.string(),
+  backend: z.string(),
+  tier: z.string(),
+  hardware: z.string(),
+  dataset: z.string(),
+  protocol_fingerprint: z.string(),
+  human_involvement: z.string(),
+  llms: z.array(z.string()),
+  frameworks: z.array(z.string()),
+  winner_job_id: z.string(),
+  winner_preset: z.string(),
+  winner_dev_bpb: z.number().finite(),
+  total_jobs: z.number().finite(),
+  completed_jobs: z.number().finite(),
+  total_search_flops: z.number().finite(),
+  noise_floor: z.record(z.string(), z.unknown()).nullable().optional(),
+  rounds: z.array(ArenaTrajectoryRoundSchema),
+  record_fingerprint: z.string().optional(),
+}).passthrough();
+
 export function parseArenaCards(raw: unknown): z.infer<typeof ArenaCardSchema>[] { return z.array(ArenaCardSchema).parse(raw); }
+export function parseArenaTrajectories(raw: unknown): z.infer<typeof ArenaTrajectorySchema>[] { return z.array(ArenaTrajectorySchema).parse(raw); }

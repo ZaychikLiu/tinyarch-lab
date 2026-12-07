@@ -1,0 +1,18 @@
+# Session config for any OpenAI-compatible API endpoint (OpenAI, DeepSeek, vLLM, etc.)
+schema = "tinyarch-lab-gym-agent-session-v1"
+
+[protocol]
+name = "local-micro-v1"
+execution_profile = "micro_synthetic"
+
+[budget]
+total_flops = 500000000000
+max_runs = 24
+max_wall_minutes = 30
+
+[isolation]
+mode = "subprocess_rlimit"
+network_disabled = true
+
+[agent]
+command = "{python} {repo_root}/tinyarch_lab/gym/examples/run_openai_agent.py"

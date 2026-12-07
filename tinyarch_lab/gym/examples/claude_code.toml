@@ -1,0 +1,20 @@
+# Session config for Claude Code via TinyArch Lab MCP / Gym HTTP bridge
+schema = "tinyarch-lab-gym-agent-session-v1"
+
+[protocol]
+name = "local-micro-v1"
+execution_profile = "micro_synthetic"
+
+[budget]
+total_flops = 500000000000
+max_runs = 24
+max_wall_minutes = 30
+
+[isolation]
+mode = "subprocess_rlimit"
+network_disabled = true
+
+[agent]
+# Assumes `claude` CLI is installed and ~/.claude or --mcp-config connects tinyarch-lab gym-serve.
+# For deterministic local verification, replace command or pass `--agent-cmd` on CLI.
+command = "claude -p \"$(cat {credential})\" --dangerously-skip-permissions"

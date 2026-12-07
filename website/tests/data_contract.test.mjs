@@ -11,6 +11,7 @@ import {
   isVerifiedArxivId,
   parseAblationsPayload,
   parseArenaCards,
+  parseArenaTrajectories,
   parseBenchmarkData,
   parseCoreResults,
   parseFixedTppLadder,
@@ -51,6 +52,9 @@ test('benchmark_data, research_atlas, t3_scaling, and arena_cards satisfy strict
   const atlas = parseResearchAtlas(readJson('research_atlas.json'));
   const t3 = parseT3Scaling(readJson('t3_scaling.json'));
   const arena = parseArenaCards(readJson('arena_cards.json'));
+  const trajectories = parseArenaTrajectories(readJson('arena_trajectories.json'));
+  assert.ok(trajectories.length >= 1);
+  assert.ok(trajectories.every((tr) => tr.rounds.length >= 1 && Number.isFinite(tr.winner_dev_bpb)));
 
   assert.equal(benchmark.isoflop.tier, 'T0-v2');
   assert.ok(benchmark.isoflop.results.length > 0);
@@ -420,7 +424,7 @@ test('production build emits all required runtime JSON assets under data/', asyn
   const files = new Set(bundle.output.map((entry) => entry.fileName));
   for (const name of [
     'core_results', 'ablations_data', 'labs_tracks_data', 'scaling_systems_data',
-    'search_index', 'research_atlas', 'arena_cards', 'fixed_tpp_ladder',
+    'search_index', 'research_atlas', 'arena_cards', 'arena_trajectories', 'fixed_tpp_ladder',
     't1_bridge', 't2_50b', 't3_scaling', 't3_looped_r4_moe',
   ]) {
     assert.ok(files.has(`data/${name}.json`), `missing runtime asset data/${name}.json`);

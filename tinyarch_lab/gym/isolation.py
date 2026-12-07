@@ -507,3 +507,98 @@ def validate_gpu_resources(spec: Mapping[str, Any]) -> dict[str, Any]:
         "max_concurrent_workers": max_workers_sum,
         "devices": normalized,
     }
+
+
+_VALID_TPU_TYPES = frozenset({"v4", "v5e", "v5p", "v6e"})
+
+
+def validate_tpu_resources(spec: Mapping[str, Any]) -> dict[str, Any]:
+    """Validate and summarize a Cloud TPU worker resource placement manifest."""
+    if not isinstance(spec, Mapping):
+        raise ValueError("TPU resource manifest must be a mapping")
+    if spec.get("schema") != "tinyarch-lab-gym-tpu-resources-v1":
+        raise ValueError("TPU resource manifest requires schema 'tinyarch-lab-gym-tpu-resources-v1'")
+    tpu_type = spec.get("tpu_type")
+    if not isinstance(tpu_type, str) or tpu_type.strip().lower() not in _VALID_TPU_TYPES:
+        raise ValueError(f"tpu_type must be one of {sorted(_VALID_TPU_TYPES)}")
+    raw_chips_per_host = spec.get("chips_per_host")
+    raw_num_hosts = spec.get("num_hosts", 1)
+    raw_data_parallel = spec.get("data_parallel", 1)
+    raw_fsdp_parallel = spec.get("fsdp_parallel", raw_chips_per_host)
+    for label, val in (
+        ("chips_per_host", raw_chips_per_host),
+        ("num_hosts", raw_num_hosts),
+        ("data_parallel", raw_data_parallel),
+        ("fsdp_parallel", raw_fsdp_parallel),
+    ):
+        if isinstance(val, bool) or not isinstance(val, int) or val < 1:
+            raise ValueError(f"{label} must be a positive integer")
+    assert isinstance(raw_chips_per_host, int)
+    assert isinstance(raw_num_hosts, int)
+    assert isinstance(raw_data_parallel, int)
+    assert isinstance(raw_fsdp_parallel, int)
+    chips_per_host = raw_chips_per_host
+    num_hosts = raw_num_hosts
+    data_parallel = raw_data_parallel
+    fsdp_parallel = raw_fsdp_parallel
+    total_chips = chips_per_host * num_hosts
+    if data_parallel * fsdp_parallel != total_chips:
+        raise ValueError("data_parallel * fsdp_parallel must equal chips_per_host * num_hosts")
+    precision = spec.get("precision", "bf16")
+    if precision not in ("bf16", "fp32"):
+        raise ValueError("TPU precision must be 'bf16' or 'fp32'")
+    exclusive = spec.get("exclusive_workers", True)
+    if not isinstance(exclusive, bool):
+        raise ValueError("exclusive_workers must be a boolean")
+    xla_cache_dir = spec.get("xla_cache_dir")
+    if xla_cache_dir is not None and (
+        not isinstance(xla_cache_dir, str) or not xla_cache_dir.strip() or "\x00" in xla_cache_dir
+    ):
+        raise ValueError("xla_cache_dir must be a nonempty string without NUL")
+
+    hosts_raw = spec.get("hosts")
+    if not isinstance(hosts_raw, list) or len(hosts_raw) != num_hosts:
+        raise ValueError("hosts list length must equal num_hosts")
+    seen_ids: set[str] = set()
+    normalized_hosts: list[dict[str, Any]] = []
+    max_workers_sum = 0
+    for item in hosts_raw:
+        if not isinstance(item, Mapping):
+            raise ValueError("Each TPU host entry must be an object")
+        host_id = item.get("host_id")
+        if not isinstance(host_id, str) or not host_id.strip() or "\x00" in host_id:
+            raise ValueError("TPU host entry requires a nonempty host_id")
+        host_id = host_id.strip()
+        if host_id in seen_ids:
+            raise ValueError(f"Duplicate TPU host_id: {host_id}")
+        seen_ids.add(host_id)
+        chips = item.get("chips", list(range(chips_per_host)))
+        if (
+            not isinstance(chips, list)
+            or len(chips) != chips_per_host
+            or any(isinstance(c, bool) or not isinstance(c, int) or c < 0 for c in chips)
+            or len(set(chips)) != len(chips)
+        ):
+            raise ValueError(f"Host {host_id} chips must contain {chips_per_host} unique nonnegative integers")
+        max_w = item.get("max_workers", 1)
+        if isinstance(max_w, bool) or not isinstance(max_w, int) or max_w < 1:
+            raise ValueError(f"Host {host_id} requires integer max_workers >= 1")
+        if exclusive and max_w != 1:
+            raise ValueError(f"Host {host_id} has max_workers={max_w}, incompatible with exclusive_workers=True")
+        normalized_hosts.append({"host_id": host_id, "chips": list(chips), "max_workers": max_w})
+        max_workers_sum += max_w
+
+    return {
+        "schema": "tinyarch-lab-gym-tpu-resources-v1",
+        "tpu_type": tpu_type.strip().lower(),
+        "chips_per_host": chips_per_host,
+        "num_hosts": num_hosts,
+        "total_chips": total_chips,
+        "data_parallel": data_parallel,
+        "fsdp_parallel": fsdp_parallel,
+        "precision": precision,
+        "exclusive_workers": exclusive,
+        "xla_cache_dir": xla_cache_dir.strip() if isinstance(xla_cache_dir, str) else None,
+        "max_concurrent_workers": max_workers_sum,
+        "hosts": normalized_hosts,
+    }

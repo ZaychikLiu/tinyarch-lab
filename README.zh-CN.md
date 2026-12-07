@@ -72,11 +72,12 @@ print(cfg.fingerprint[:12], audit["flops_per_token"], audit["unknown_ops"])
 python3 -m tinyarch_lab list --family linear
 python3 -m tinyarch_lab audit --preset kda
 python3 -m tinyarch_lab doctor --determinism --preset dense_gqa
+python3 -m tinyarch_lab gym-trial --config tinyarch_lab/gym/examples/openai_compatible.toml --agent-cmd "python3 tinyarch_lab/gym/examples/run_reference_agent.py"
 OMP_NUM_THREADS=1 python3 examples/03_save_load_safetensors_and_generate.py
 OMP_NUM_THREADS=1 python3 benchmarks/bench_architectures.py --fast --markdown
 ```
 
-> 通过 `pip install -e ".[interop]"` 启用 `safetensors` 与 HuggingFace 生态互操作（内置兼容 EleutherAI `lm-evaluation-harness` 的 `TinyArchEvalAdapter`）。
+> 可通过 `python3 -m tinyarch_lab gym-serve`（MCP stdio / HTTP）接入 Claude Code、Codex CLI 或 OpenAI 兼容 Agent，支持 `micro_synthetic`、`local_shards`、`gpu_host` 与 `tpu_xla_host` 四档执行环境，并用 `gym-verify-submission` 离线校验提交包与轨迹回放。通过 `pip install -e ".[interop]"` 启用 `safetensors` 与 HuggingFace 生态互操作（内置兼容 EleutherAI `lm-evaluation-harness` 的 `TinyArchEvalAdapter`）。
 
 ## 10 大家族五轴可组合架构
 

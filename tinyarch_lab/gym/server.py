@@ -20,8 +20,9 @@ import sys
 import tempfile
 import threading
 import time
+import urllib.parse
 import zipfile
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from dataclasses import asdict
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -29,10 +30,47 @@ from typing import Any, Literal
 
 from tinyarch_lab.protocol.audit import safe_host_identities
 
-from .isolation import docker_image_available, probe_isolation_capabilities
+from .arena import (
+    cancel_job as _arena_cancel_job,
+)
+from .arena import (
+    describe_space as _arena_describe_space,
+)
+from .arena import (
+    finalize_submission as _arena_finalize,
+)
+from .arena import (
+    get_job as _arena_get_job,
+)
+from .arena import (
+    get_resources as _arena_get_resources,
+)
+from .arena import (
+    get_result as _arena_get_result,
+)
+from .arena import (
+    get_submission as _arena_get_submission,
+)
+from .arena import (
+    quote_experiment as _arena_quote_experiment,
+)
+from .arena import (
+    read_reference as _arena_read_reference,
+)
+from .arena import (
+    run_experiment as _arena_run_experiment,
+)
+from .isolation import (
+    docker_image_available,
+    probe_isolation_capabilities,
+    validate_gpu_resources,
+    validate_tpu_resources,
+)
 from .ledger import BudgetLedger
 from .packaging import package_candidate, sign_evidence, verify_evidence
+from .profiles import EXECUTION_PROFILES, ExecutionProfile, TrialExecutor
 from .sandbox import ExecutionSandbox
+from .store import ArenaStore
 
 _IN_WORKER_SUBPROCESS = False
 
@@ -120,6 +158,114 @@ _TOOLS = [
         "description": "Authenticate an evidence bundle.",
         "inputSchema": _schema({"signed_bundle": {"type": "object"}}, ("signed_bundle",)),
     },
+    {
+        "name": "describe_space",
+        "description": "Inspect the Arena protocol, execution profiles, resource topology, and workflow contract.",
+        "inputSchema": _schema(),
+    },
+    {
+        "name": "get_resources",
+        "description": "Inspect sandbox isolation capabilities, execution slots, GPU/TPU resources, and budget.",
+        "inputSchema": _schema(),
+    },
+    {
+        "name": "read_reference",
+        "description": "Read whitelisted task instructions, protocol details, or built-in preset configurations.",
+        "inputSchema": _schema(
+            {"topic": {"type": "string", "minLength": 1, "maxLength": 128}},
+            ("topic",),
+        ),
+    },
+    {
+        "name": "quote_experiment",
+        "description": "Calibrate and quote integer FLOPs for a candidate under an execution profile without spending budget.",
+        "inputSchema": _schema(
+            {
+                **_CANDIDATE,
+                "profile": {"type": "string", "minLength": 1, "maxLength": 64},
+                "target_step": {"type": "integer", "minimum": 1, "maximum": 100000},
+                "steps": {"type": "integer", "minimum": 1, "maximum": 100000},
+                "eval_batches": {"type": "integer", "minimum": 1, "maximum": 512},
+                "anchor_dims": {"type": "object"},
+                "validate_gates": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                    "minItems": 1,
+                    "maxItems": 16,
+                },
+            }
+        ),
+    },
+    {
+        "name": "run_experiment",
+        "description": "Idempotently reserve FLOPs and execute a calibrated candidate experiment (sync or async).",
+        "inputSchema": _schema(
+            {
+                **_CANDIDATE,
+                "idempotency_key": {"type": "string", "minLength": 1, "maxLength": 128},
+                "profile": {"type": "string", "minLength": 1, "maxLength": 64},
+                "target_step": {"type": "integer", "minimum": 1, "maximum": 100000},
+                "steps": {"type": "integer", "minimum": 1, "maximum": 100000},
+                "hypothesis": {"type": "string", "maxLength": 1024},
+                "parent_job_id": {"type": "string", "minLength": 1, "maxLength": 128},
+                "async_mode": {"type": "boolean"},
+                "seed": {"type": "integer", "minimum": 0, "maximum": 2147483647},
+                "eval_batches": {"type": "integer", "minimum": 1, "maximum": 512},
+                "timeout_s": {"type": "number", "minimum": 0.01, "maximum": 86400},
+                "files": {"type": "object"},
+                "anchor_dims": {"type": "object"},
+                "validate_gates": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                    "minItems": 1,
+                    "maxItems": 16,
+                },
+            },
+            ("idempotency_key",),
+        ),
+    },
+    {
+        "name": "get_job",
+        "description": "Poll the status and budget metadata of an Arena job.",
+        "inputSchema": _schema({"job_id": {"type": "string", "minLength": 1, "maxLength": 128}}, ("job_id",)),
+    },
+    {
+        "name": "get_result",
+        "description": "Fetch completed metrics and signed evidence for a finished Arena job.",
+        "inputSchema": _schema({"job_id": {"type": "string", "minLength": 1, "maxLength": 128}}, ("job_id",)),
+    },
+    {
+        "name": "cancel_job",
+        "description": "Cancel a queued or running Arena job and conservatively settle its reservation.",
+        "inputSchema": _schema({"job_id": {"type": "string", "minLength": 1, "maxLength": 128}}, ("job_id",)),
+    },
+    {
+        "name": "finalize",
+        "description": "Freeze a winning completed job and session trajectory into a signed Arena submission.",
+        "inputSchema": _schema(
+            {
+                "winner_job_id": {"type": "string", "minLength": 1, "maxLength": 128},
+                "submission_id": {"type": "string", "minLength": 1, "maxLength": 128},
+                "title": {"type": "string", "minLength": 1, "maxLength": 256},
+                "novelty_summary": {"type": "string", "maxLength": 1024},
+                "human_involvement": {"type": "string", "enum": ["L0", "L1", "L2", "L3"]},
+                "llms": {"type": "array", "items": {"type": "string"}, "maxItems": 16},
+                "frameworks": {"type": "array", "items": {"type": "string"}, "maxItems": 16},
+                "researchers": {"type": "array", "items": {"type": "string"}, "maxItems": 32},
+                "baseline_job_ids": {"type": "array", "items": {"type": "string"}, "maxItems": 64},
+                "dataset_label": {"type": "string", "maxLength": 256},
+                "hardware_label": {"type": "string", "maxLength": 256},
+                "tier": {"type": "string", "maxLength": 64},
+                "internet_used": {"type": "boolean"},
+            },
+            ("winner_job_id",),
+        ),
+    },
+    {
+        "name": "get_submission",
+        "description": "Fetch a finalized Arena submission card, trajectory, and signed bundle.",
+        "inputSchema": _schema({"submission_id": {"type": "string", "minLength": 1, "maxLength": 128}}),
+    },
 ]
 
 
@@ -196,6 +342,13 @@ class GymController:
         protocol=None,
         allow_unisolated: bool | None = None,
         auth_token: str | None = None,
+        execution_profiles: Mapping[str, ExecutionProfile] | None = None,
+        default_profile: str = "micro_synthetic",
+        gpu_resources: Mapping[str, Any] | None = None,
+        tpu_resources: Mapping[str, Any] | None = None,
+        executor_hooks: Mapping[str, TrialExecutor] | None = None,
+        state_dir: str | Path | None = None,
+        max_concurrent_jobs: int = 1,
     ):
         from tinyarch_lab.protocol.spec import PROTOCOLS
 
@@ -209,6 +362,8 @@ class GymController:
             if not isinstance(allow_unisolated, bool):
                 raise ValueError("allow_unisolated must be a boolean")
             self.allow_unisolated = allow_unisolated
+        if isinstance(max_concurrent_jobs, bool) or not isinstance(max_concurrent_jobs, int) or max_concurrent_jobs < 1:
+            raise ValueError("max_concurrent_jobs must be a positive integer")
         self.ledger = ledger if ledger is not None else BudgetLedger(db_path, total_flops, max_runs)
         self.secret_key = secret_key if secret_key is not None else secrets.token_hex(32)
         if not isinstance(self.secret_key, str) or not self.secret_key:
@@ -224,6 +379,30 @@ class GymController:
                 raise ValueError("ExecutionSandbox('none') requires allow_unisolated=True")
             self.sandbox = sandbox
         self.protocol = protocol if protocol is not None else PROTOCOLS["local-micro-v1"]
+        self.execution_profiles: dict[str, ExecutionProfile] = dict(EXECUTION_PROFILES)
+        if execution_profiles is not None:
+            self.execution_profiles.update(execution_profiles)
+        if default_profile not in self.execution_profiles:
+            raise ValueError(f"Unknown default_profile {default_profile!r}")
+        self.default_profile = default_profile
+        self.gpu_resources = validate_gpu_resources(gpu_resources) if gpu_resources is not None else None
+        self.tpu_resources = validate_tpu_resources(tpu_resources) if tpu_resources is not None else None
+        self.executor_hooks: dict[str, TrialExecutor] = dict(executor_hooks or {})
+        self.max_concurrent_jobs = max_concurrent_jobs
+        self._slot_semaphore = threading.BoundedSemaphore(max_concurrent_jobs)
+        if state_dir is not None:
+            self._owned_temp_state: tempfile.TemporaryDirectory[str] | None = None
+            self.state_dir = Path(state_dir)
+            self.state_dir.mkdir(parents=True, exist_ok=True)
+        else:
+            self._owned_temp_state = tempfile.TemporaryDirectory(prefix="tinyarch_arena_")
+            self.state_dir = Path(self._owned_temp_state.name)
+        db_conn = getattr(self.ledger, "_db", None)
+        db_lock = getattr(self.ledger, "_lock", None)
+        self.store: ArenaStore | None = (
+            ArenaStore(db_conn=db_conn, lock=db_lock) if db_conn is not None else ArenaStore()
+        )
+        self._async_threads: dict[str, threading.Thread] = {}
         self._worker_lock = threading.Lock()
         self._servers: list[tuple[Any, threading.Thread]] = []
 
@@ -477,11 +656,34 @@ class GymController:
         if name == "compare_against_noise_floor":
             return self.compare_against_noise_floor(**arguments)
         if name == "verify_evidence":
+            expected_schema = (
+                "tinyarch-lab-arena-submission-v1"
+                if arguments["signed_bundle"].get("payload", {}).get("schema") == "tinyarch-lab-arena-submission-v1"
+                else "tinyarch-lab-gym-evidence-v1"
+            )
             return {
-                "valid": verify_evidence(
-                    arguments["signed_bundle"], self.secret_key, expected_schema="tinyarch-lab-gym-evidence-v1"
-                )
+                "valid": verify_evidence(arguments["signed_bundle"], self.secret_key, expected_schema=expected_schema)
             }
+        if name == "describe_space":
+            return _arena_describe_space(self)
+        if name == "get_resources":
+            return _arena_get_resources(self)
+        if name == "read_reference":
+            return _arena_read_reference(self, arguments["topic"])
+        if name == "quote_experiment":
+            return _arena_quote_experiment(self, arguments)
+        if name == "run_experiment":
+            return _arena_run_experiment(self, arguments)
+        if name == "get_job":
+            return _arena_get_job(self, arguments["job_id"])
+        if name == "get_result":
+            return _arena_get_result(self, arguments["job_id"])
+        if name == "cancel_job":
+            return _arena_cancel_job(self, arguments["job_id"])
+        if name == "finalize":
+            return _arena_finalize(self, arguments)
+        if name == "get_submission":
+            return _arena_get_submission(self, arguments.get("submission_id"))
         if name == "submit_candidate_run":
             return self._submit(None, arguments)
         self._ensure_builtin_preset(arguments.get("preset", "dense_gqa"))
@@ -1842,7 +2044,70 @@ class GymController:
                     self._write_json_bytes(sec.status_code, sec.payload, sec.extra_headers, send_body=send_body)
 
             def do_GET(self):
-                self._method_not_allowed(send_body=True)
+                if getattr(self, "connection", None) is not None and hasattr(self.connection, "settimeout"):
+                    self.connection.settimeout(timeout_val)
+                try:
+                    self._validate_host_header()
+                    self._check_bearer_auth(required=(auth_policy == "all"))
+                    parsed = urllib.parse.urlsplit(self.path)
+                    path = parsed.path
+                    if path == "/v1/health":
+                        self._write_json_bytes(200, b'{"status":"ok","schema":"tinyarch-lab-gym-v1"}')
+                        return
+                    if path == "/v1/tools":
+                        self._write_json_bytes(200, json.dumps({"tools": controller.list_mcp_tools()}).encode())
+                        return
+                    if path == "/v1/space":
+                        self._write_json_bytes(
+                            200, json.dumps(controller.call("describe_space", {}), allow_nan=False).encode()
+                        )
+                        return
+                    if path == "/v1/resources":
+                        self._write_json_bytes(
+                            200, json.dumps(controller.call("get_resources", {}), allow_nan=False).encode()
+                        )
+                        return
+                    if path == "/v1/budget":
+                        self._write_json_bytes(
+                            200, json.dumps(controller.call("get_budget", {}), allow_nan=False).encode()
+                        )
+                        return
+                    if path.startswith("/v1/jobs/"):
+                        job_id = urllib.parse.unquote(path[len("/v1/jobs/") :])
+                        self._write_json_bytes(
+                            200, json.dumps(controller.call("get_job", {"job_id": job_id}), allow_nan=False).encode()
+                        )
+                        return
+                    if path.startswith("/v1/results/"):
+                        job_id = urllib.parse.unquote(path[len("/v1/results/") :])
+                        self._write_json_bytes(
+                            200, json.dumps(controller.call("get_result", {"job_id": job_id}), allow_nan=False).encode()
+                        )
+                        return
+                    if path == "/v1/submission":
+                        self._write_json_bytes(
+                            200, json.dumps(controller.call("get_submission", {}), allow_nan=False).encode()
+                        )
+                        return
+                    if path.startswith("/v1/submissions/"):
+                        sub_id = urllib.parse.unquote(path[len("/v1/submissions/") :])
+                        self._write_json_bytes(
+                            200,
+                            json.dumps(
+                                controller.call("get_submission", {"submission_id": sub_id}), allow_nan=False
+                            ).encode(),
+                        )
+                        return
+                    if path == "/v1/call":
+                        self._method_not_allowed(send_body=True)
+                        return
+                    self._write_json_bytes(404, b'{"error":"not_found"}')
+                except KeyError:
+                    self._write_json_bytes(404, b'{"error":"not_found"}')
+                except _HttpSecurityError as sec:
+                    self._write_json_bytes(sec.status_code, sec.payload, sec.extra_headers)
+                except (ValueError, TypeError):
+                    self._write_json_bytes(400, b'{"error":"invalid_request"}')
 
             def do_HEAD(self):
                 self._method_not_allowed(send_body=False)
@@ -1869,7 +2134,7 @@ class GymController:
                     # Check bearer auth BEFORE validating Content-Type or reading any body when auth is enforced.
                     self._check_bearer_auth(required=(auth_policy == "all"))
                     self._validate_content_type()
-                    if self.path != "/v1/call":
+                    if self.path not in ("/v1/call", "/mcp"):
                         code, result = 404, {"error": "not_found"}
                     else:
                         if _get_header(self.headers, "Transfer-Encoding"):
@@ -1897,37 +2162,50 @@ class GymController:
                         if len(raw_body) != size:
                             raise ValueError("incomplete request body")
                         body = json.loads(raw_body, parse_constant=_reject_json_constant)
-                        if not isinstance(body, dict) or set(body) - {"name", "arguments"}:
-                            raise ValueError("invalid request")
-                        tool_name = body.get("name")
-                        if "arguments" in body:
-                            call_args = body["arguments"]
-                            if not isinstance(call_args, dict):
-                                raise ValueError("invalid arguments")
+                        if self.path == "/mcp":
+                            self._check_bearer_auth(required=(auth_policy != "none"))
+                            mcp_resp = controller.handle_mcp_request(body)
+                            result = mcp_resp if mcp_resp is not None else {}
+                            data = json.dumps(result, allow_nan=False).encode()
                         else:
-                            call_args = {}
-                        is_protected = (auth_policy == "all") or (
-                            auth_policy == "mutating"
-                            and (
-                                tool_name
-                                in {
-                                    "audit_candidate",
-                                    "calibrate_candidate",
-                                    "submit_candidate_run",
-                                    "verify_evidence",
-                                    "list_runs",
-                                }
-                                or (
-                                    tool_name == "compare_against_noise_floor"
-                                    and (
-                                        call_args.get("candidate_run_ids") is not None
-                                        or call_args.get("baseline_run_ids") is not None
+                            if not isinstance(body, dict) or set(body) - {"name", "arguments"}:
+                                raise ValueError("invalid request")
+                            tool_name = body.get("name")
+                            if "arguments" in body:
+                                call_args = body["arguments"]
+                                if not isinstance(call_args, dict):
+                                    raise ValueError("invalid arguments")
+                            else:
+                                call_args = {}
+                            is_protected = (auth_policy == "all") or (
+                                auth_policy == "mutating"
+                                and (
+                                    tool_name
+                                    in {
+                                        "audit_candidate",
+                                        "calibrate_candidate",
+                                        "submit_candidate_run",
+                                        "verify_evidence",
+                                        "list_runs",
+                                        "quote_experiment",
+                                        "run_experiment",
+                                        "cancel_job",
+                                        "finalize",
+                                        "get_job",
+                                        "get_result",
+                                        "get_submission",
+                                    }
+                                    or (
+                                        tool_name == "compare_against_noise_floor"
+                                        and (
+                                            call_args.get("candidate_run_ids") is not None
+                                            or call_args.get("baseline_run_ids") is not None
+                                        )
                                     )
                                 )
                             )
-                        )
-                        self._check_bearer_auth(required=is_protected)
-                        result = controller.call(tool_name, call_args)
+                            self._check_bearer_auth(required=is_protected)
+                            result = controller.call(tool_name, call_args)
                     data = json.dumps(result, allow_nan=False).encode()
                 except _HttpSecurityError as sec:
                     code, data, extra_headers = sec.status_code, sec.payload, sec.extra_headers
@@ -1985,4 +2263,15 @@ class GymController:
             thread.join()
         self._servers.clear()
         with self._worker_lock:
+            threads = list(self._async_threads.values())
+            self._async_threads.clear()
+        for t in threads:
+            if t.is_alive():
+                t.join(timeout=5.0)
+        with self._worker_lock:
+            if self.store is not None:
+                self.store.close()
             self.ledger.close()
+        if self._owned_temp_state is not None:
+            self._owned_temp_state.cleanup()
+            self._owned_temp_state = None

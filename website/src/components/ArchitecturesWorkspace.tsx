@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import type {
   ArenaCard,
+  ArenaTrajectory,
   ConfigSummary,
   DesignMilestone,
   EngineeringRule,
@@ -32,6 +33,7 @@ interface ArchitecturesWorkspaceProps {
   designTimeline?: DesignMilestone[];
   runs: IsoFlopRow[];
   arenaCards: ArenaCard[];
+  arenaTrajectories?: ArenaTrajectory[];
   verticalTracks?: VerticalTracks | null;
   atlasLoading?: boolean;
   arenaLoading?: boolean;
@@ -61,6 +63,7 @@ export const ArchitecturesWorkspace: React.FC<ArchitecturesWorkspaceProps> = ({
   designTimeline = [],
   runs,
   arenaCards,
+  arenaTrajectories = [],
   verticalTracks,
   atlasLoading = false,
   arenaLoading = false,
@@ -468,6 +471,7 @@ export const ArchitecturesWorkspace: React.FC<ArchitecturesWorkspaceProps> = ({
         ) : (
           <ArenaGymView
             cards={arenaCards}
+            trajectories={arenaTrajectories}
             verticalTracks={verticalTracks}
             lang={lang}
             embedded

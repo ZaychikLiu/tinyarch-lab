@@ -3,6 +3,7 @@ import React, { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useStat
 import type {
   AblationsPayload,
   ArenaCard,
+  ArenaTrajectory,
   CoreResults,
   FixedTppLadderManifest,
   IsoFlopRow,
@@ -21,6 +22,7 @@ import type {
 import {
   parseAblationsPayload,
   parseArenaCards,
+  parseArenaTrajectories,
   parseCoreResults,
   parseFixedTppLadder,
   parseLabsTracksPayload,
@@ -105,6 +107,7 @@ export const App: React.FC = () => {
   const [t3Data, setT3Data] = useState<T3ScalingManifest | null>(null);
   const [fixedTppData, setFixedTppData] = useState<FixedTppLadderManifest | null>(null);
   const [arenaCards, setArenaCards] = useState<ArenaCard[]>([]);
+  const [arenaTrajectories, setArenaTrajectories] = useState<ArenaTrajectory[]>([]);
 
   const [atlasLoading, setAtlasLoading] = useState(false);
   const [labsLoading, setLabsLoading] = useState(false);
@@ -317,10 +320,14 @@ export const App: React.FC = () => {
     inFlightRef.current.add('arena');
     setErr('arena', null);
     setArenaLoading(true);
-    fetchDataJson('arena_cards.json', parseArenaCards, force ? { force: true } : undefined)
-      .then((res) => {
+    Promise.all([
+      fetchDataJson('arena_cards.json', parseArenaCards, force ? { force: true } : undefined),
+      fetchDataJson('arena_trajectories.json', parseArenaTrajectories, force ? { force: true } : undefined).catch(() => [] as ArenaTrajectory[]),
+    ])
+      .then(([cardsRes, trajRes]) => {
         loadedRef.current.add('arena');
-        setArenaCards(res);
+        setArenaCards(cardsRes);
+        setArenaTrajectories(trajRes);
       })
       .catch((err) => {
         failedRef.current.add('arena');
@@ -757,6 +764,7 @@ export const App: React.FC = () => {
                 designTimeline={atlasData?.design_timeline ?? []}
                 runs={runs}
                 arenaCards={arenaCards}
+                arenaTrajectories={arenaTrajectories}
                 verticalTracks={labsData?.vertical_tracks}
                 atlasLoading={atlasLoading}
                 arenaLoading={arenaLoading}

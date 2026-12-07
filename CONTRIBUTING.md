@@ -10,6 +10,7 @@ Welcome to TinyArch Lab (**Clean-Room Small-Scale LLM Architecture Workbench**)!
 | **Built-in Preset / Axis Variant** | `tinyarch_lab/models/`, unit & parity tests | `pytest`, `tinyarch-lab audit --preset <name>`, `tinyarch-lab doctor --preset <name>`, `docs/scripts/generate.py --check` |
 | **Ablation / Verification Lab** | `tinyarch_lab/experiments/{ablations,conjectures}.py`, tests | `pytest`, `tinyarch-lab conjectures --lab ...` / `tinyarch-lab ablate --suite ...` |
 | **Audited Training Result / Scaling Cell** | `evidence/audits/<run>.json`, `results/runs/<id>.json` (`T0`, `T2-50B`, or `T3`), Arena card if applicable | `tinyarch-lab audit-run`, `tinyarch-lab export-run --check`, `tinyarch-lab check-public` |
+| **Agent Arena Trajectory / Submission** | `results/arena/trajectories/<id>.json` (exported via `finalize` + `.github/ISSUE_TEMPLATE/arena_claim.yml`) | `tinyarch-lab gym-verify-submission <file>`, `tinyarch-lab check-public` |
 | **Shared Protocol / Core Runtime** | Linked GitHub Issue explaining motivation + updated tests | Full `pytest`, `tinyarch_lab.checks.golden`, `tinyarch-lab export-run --check` |
 | **Workbench / Docs** | `website/src/`, `docs/src/content/docs/{,zh-cn}/`, refreshed `docs/scripts/generate.py` outputs | `npm test && npm run typecheck && npm run build` (`website`), `npm run build` (`docs`) |
 

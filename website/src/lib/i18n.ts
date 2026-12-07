@@ -285,7 +285,7 @@ const DICT = {
     arenaDesc:
       'Every architecture—proposed by a lab or an autonomous coding agent—meets the same compute contract, disclosure levels (L0–L3), and HMAC-verified execution budget.',
     arenaOpenDisclosure: 'Disclosure',
-    arenaGymHeading: 'Signed Research Gym · 8 MCP Tools',
+    arenaGymHeading: 'Signed Research Arena · 18 MCP Tools',
 
     scaleEyebrow: 'SCALING & SYSTEMS',
     subSystemsRoofline: 'Systems & Roofline',
@@ -459,7 +459,7 @@ const DICT = {
     arenaDesc:
       '无论人工设计还是自主 Coding Agent 提出的架构，均须满足统一算力契约、L0–L3 介入等级披露以及 HMAC 签名的预算凭证。',
     arenaOpenDisclosure: '查看披露卡',
-    arenaGymHeading: '签名研究 Gym · 8 项 MCP 工具',
+    arenaGymHeading: '签名研究竞技场 · 18 项 MCP 工具',
 
     scaleEyebrow: '缩放与系统',
     subSystemsRoofline: '系统边界与 Roofline',

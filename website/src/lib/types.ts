@@ -1171,6 +1171,52 @@ export interface ArenaCard {
   };
 }
 
+export interface ArenaTrajectoryRound {
+  round: number;
+  job_id: string;
+  preset: string;
+  profile: string;
+  status: string;
+  hypothesis: string | null;
+  parent_job_id: string | null;
+  target_step: number;
+  completed_step: number;
+  charged_flops: number;
+  cumulative_flops: number;
+  config_fingerprint: string | null;
+  dev_bpb: number | null;
+  val_loss: number | null;
+  tok_per_sec?: number | null;
+  step_time_sec?: number | null;
+  achieved_mfu?: number | null;
+  kept_best: boolean;
+  evidence_sha256: string | null;
+}
+
+export interface ArenaTrajectory {
+  schema: string;
+  id: string;
+  title: string;
+  profile: string;
+  backend: string;
+  tier: string;
+  hardware: string;
+  dataset: string;
+  protocol_fingerprint: string;
+  human_involvement: string;
+  llms: string[];
+  frameworks: string[];
+  winner_job_id: string;
+  winner_preset: string;
+  winner_dev_bpb: number;
+  total_jobs: number;
+  completed_jobs: number;
+  total_search_flops: number;
+  noise_floor?: Record<string, unknown> | null;
+  rounds: ArenaTrajectoryRound[];
+  record_fingerprint?: string;
+}
+
 export interface ObservatoryMeta {
   version: string;
   preset_count: number;

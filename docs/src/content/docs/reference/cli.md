@@ -36,6 +36,9 @@ tinyarch-lab <command> --help
 | `tinyarch-lab export-site` | Write benchmark and research atlas JSON | `--fast`, `--workers`, `--out-dir` ([details ↓](#cmd-export-site)) |
 | `tinyarch-lab generate` | Generate token IDs with reference decoding | `--checkpoint`, `--preset`, `--prompt`, `--tokens`, `--max-new-tokens`, `--temperature` ([all 7 below ↓](#cmd-generate)) |
 | `tinyarch-lab gym-demo` | Submit a bounded micro run and verify signed evidence | — |
+| `tinyarch-lab gym-serve` | Start the TinyArch Lab Arena MCP stdio or HTTP server | `--transport`, `--host`, `--port`, `--db`, `--profile`, `--resources` ([all 9 below ↓](#cmd-gym-serve)) |
+| `tinyarch-lab gym-trial` | Run an end-to-end Agent Arena trial from a TOML session spec | `--config`, `--dry-run`, `--profile`, `--resources`, `--data-dir`, `--output-dir` ([all 7 below ↓](#cmd-gym-trial)) |
+| `tinyarch-lab gym-verify-submission` | Verify an exported Arena submission bundle, trajectory, or card | `<path>`, `--secret-key` ([details ↓](#cmd-gym-verify-submission)) |
 | `tinyarch-lab lenses` | Run 4-in-1 mechanistic lenses (LogitLens, TunedLens, CodaLens, JLens) | `--preset`, `--checkpoint`, `--mode`, `--seq-len`, `--top-k`, `--fit-steps` ([all 11 below ↓](#cmd-lenses)) |
 | `tinyarch-lab list` | List architecture presets | `--family`, `--format`, `--json` ([details ↓](#cmd-list)) |
 | `tinyarch-lab megatron-export` | Export a Megatron-Core TransformerConfig recipe for a preset or config | `--preset`, `--config`, `--tp`, `--pp`, `--ep`, `--cp` ([all 9 below ↓](#cmd-megatron-export)) |
@@ -299,6 +302,48 @@ tinyarch-lab <command> --help
 | `--max-new-tokens` | — | `16` | Maximum tokens to generate |
 | `--temperature` | — | `0.0` | Sampling temperature (0 for greedy) |
 | `--seed` | — | `42` | PRNG seed for sampling |
+
+</details>
+
+<details id="cmd-gym-serve">
+<summary><code>tinyarch-lab gym-serve</code> — all 9 arguments &amp; options</summary>
+
+| Argument / Flag | Choices | Default | Help |
+|---|---|---|---|
+| `--transport` | `stdio`, `http` | `stdio` | Server transport mode |
+| `--host` | — | `127.0.0.1` | Loopback HTTP bind host |
+| `--port` | — | `0` | HTTP port (0 chooses an ephemeral port) |
+| `--db` | — | `:memory:` | SQLite ledger and Arena store path |
+| `--profile` | — | `micro_synthetic` | Default Arena execution profile |
+| `--resources` | — | — | Optional GPU or TPU resource manifest JSON |
+| `--data-dir` | — | — | Optional tokenized dataset directory |
+| `--auth-token` | — | — | Optional explicit HTTP bearer token |
+| `--isolation` | `auto`, `subprocess_rlimit`, `bwrap`, `docker`, `none` | `auto` | Sandbox isolation mode |
+
+</details>
+
+<details id="cmd-gym-trial">
+<summary><code>tinyarch-lab gym-trial</code> — all 7 arguments &amp; options</summary>
+
+| Argument / Flag | Choices | Default | Help |
+|---|---|---|---|
+| `--config` | — | — | TOML session config path |
+| `--dry-run` | — | `False` | Inspect resolved trial configuration without running |
+| `--profile` | — | — | Override execution profile |
+| `--resources` | — | — | Optional GPU or TPU resource manifest JSON |
+| `--data-dir` | — | — | Optional tokenized dataset directory |
+| `--output-dir` | — | — | Directory for trial ledger and artifacts |
+| `--agent-cmd` | — | — | Override coding-agent command |
+
+</details>
+
+<details id="cmd-gym-verify-submission">
+<summary><code>tinyarch-lab gym-verify-submission</code> — all 2 arguments &amp; options</summary>
+
+| Argument / Flag | Choices | Default | Help |
+|---|---|---|---|
+| `<path>` | — | — | Path to submission bundle, trajectory, or card JSON |
+| `--secret-key` | — | — | Optional HMAC secret key for bundle verification |
 
 </details>
 

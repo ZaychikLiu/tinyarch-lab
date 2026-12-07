@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "tinyarch-lab-gym": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "tinyarch_lab",
+        "gym-serve",
+        "--transport",
+        "stdio",
+        "--profile",
+        "micro_synthetic"
+      ],
+      "env": {
+        "OMP_NUM_THREADS": "1"
+      }
+    }
+  }
+}

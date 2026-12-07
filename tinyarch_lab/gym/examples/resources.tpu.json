@@ -1,0 +1,18 @@
+{
+  "schema": "tinyarch-lab-gym-tpu-resources-v1",
+  "tpu_type": "v5p",
+  "chips_per_host": 4,
+  "num_hosts": 1,
+  "data_parallel": 2,
+  "fsdp_parallel": 2,
+  "precision": "bf16",
+  "exclusive_workers": true,
+  "xla_cache_dir": "/tmp/tinyarch_xla_cache",
+  "hosts": [
+    {
+      "host_id": "tpu-host-0",
+      "chips": [0, 1, 2, 3],
+      "max_workers": 1
+    }
+  ]
+}

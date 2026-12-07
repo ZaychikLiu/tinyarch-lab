@@ -1,0 +1,18 @@
+# Session config for OpenAI Codex CLI via TinyArch Lab Gym HTTP / MCP bridge
+schema = "tinyarch-lab-gym-agent-session-v1"
+
+[protocol]
+name = "local-micro-v1"
+execution_profile = "micro_synthetic"
+
+[budget]
+total_flops = 500000000000
+max_runs = 24
+max_wall_minutes = 30
+
+[isolation]
+mode = "subprocess_rlimit"
+network_disabled = true
+
+[agent]
+command = "codex exec \"Read credentials at {credential} and complete the TinyArch Lab Arena task.\""

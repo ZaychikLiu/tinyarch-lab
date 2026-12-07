@@ -1,0 +1,18 @@
+schema = "tinyarch-lab-arena-task-v1"
+name = "architecture-research"
+version = "0.1.0"
+default_profile = "micro_synthetic"
+human_involvement_default = "L1"
+selection_metric = "dev_bpb"
+lower_is_better = true
+isoflop_tolerance = 0.01
+
+[budget]
+default_total_flops = 1000000000000
+default_max_runs = 32
+min_baseline_anchors = 2
+
+[verification]
+require_signed_evidence = true
+require_public_hygiene = true
+require_noise_floor_check = false

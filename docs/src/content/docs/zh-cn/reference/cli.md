@@ -36,6 +36,9 @@ tinyarch-lab <command> --help
 | `tinyarch-lab export-site` | 导出基准评测与架构图谱 JSON 数据 | `--fast`, `--workers`, `--out-dir` ([参数详情 ↓](#cmd-export-site)) |
 | `tinyarch-lab generate` | 使用参考解码器生成 Token ID 序列 | `--checkpoint`, `--preset`, `--prompt`, `--tokens`, `--max-new-tokens`, `--temperature` ([全量 7 项 ↓](#cmd-generate)) |
 | `tinyarch-lab gym-demo` | 提交受限微型运行并核验签名证据回执 | — |
+| `tinyarch-lab gym-serve` | 启动 TinyArch Lab Arena 的 MCP stdio 或 HTTP 服务端 | `--transport`, `--host`, `--port`, `--db`, `--profile`, `--resources` ([全量 9 项 ↓](#cmd-gym-serve)) |
+| `tinyarch-lab gym-trial` | 基于 TOML 会话配置启动端到端 Agent Arena 实验 | `--config`, `--dry-run`, `--profile`, `--resources`, `--data-dir`, `--output-dir` ([全量 7 项 ↓](#cmd-gym-trial)) |
+| `tinyarch-lab gym-verify-submission` | 离线校验导出的 Arena 提交包、轨迹回放与条目卡 | `<path>`, `--secret-key` ([参数详情 ↓](#cmd-gym-verify-submission)) |
 | `tinyarch-lab lenses` | 运行四合一机理探针（LogitLens、TunedLens、CodaLens、JLens） | `--preset`, `--checkpoint`, `--mode`, `--seq-len`, `--top-k`, `--fit-steps` ([全量 11 项 ↓](#cmd-lenses)) |
 | `tinyarch-lab list` | 列出已注册架构预设 | `--family`, `--format`, `--json` ([参数详情 ↓](#cmd-list)) |
 | `tinyarch-lab megatron-export` | 为预设或配置导出 Megatron-Core TransformerConfig 配方 | `--preset`, `--config`, `--tp`, `--pp`, `--ep`, `--cp` ([全量 9 项 ↓](#cmd-megatron-export)) |
@@ -299,6 +302,48 @@ tinyarch-lab <command> --help
 | `--max-new-tokens` | — | `16` | 最多生成的 Token 数 |
 | `--temperature` | — | `0.0` | 采样温度（0 表示贪心解码） |
 | `--seed` | — | `42` | 采样伪随机种子 |
+
+</details>
+
+<details id="cmd-gym-serve">
+<summary><code>tinyarch-lab gym-serve</code> — 展开全部 9 项参数与选项</summary>
+
+| 参数 / 选项 | 可选值 | 默认值 | 说明 |
+|---|---|---|---|
+| `--transport` | `stdio`, `http` | `stdio` | 服务端传输模式（stdio 或 http） |
+| `--host` | — | `127.0.0.1` | 回环 HTTP 监听地址 |
+| `--port` | — | `0` | HTTP 监听端口（0 表示自动分配临时端口） |
+| `--db` | — | `:memory:` | SQLite 账本与竞技场状态库路径 |
+| `--profile` | — | `micro_synthetic` | 默认竞技场执行档位 |
+| `--resources` | — | — | 可选的 GPU 或 TPU 资源清单 JSON 文件 |
+| `--data-dir` | — | — | 可选的已分词分片数据集目录 |
+| `--auth-token` | — | — | 可选的显式 HTTP Bearer 认证令牌 |
+| `--isolation` | `auto`, `subprocess_rlimit`, `bwrap`, `docker`, `none` | `auto` | 沙箱隔离后端模式 |
+
+</details>
+
+<details id="cmd-gym-trial">
+<summary><code>tinyarch-lab gym-trial</code> — 展开全部 7 项参数与选项</summary>
+
+| 参数 / 选项 | 可选值 | 默认值 | 说明 |
+|---|---|---|---|
+| `--config` | — | — | TOML 会话配置文件路径 |
+| `--dry-run` | — | `False` | 仅预览解析后的试验配置但不实际启动执行 |
+| `--profile` | — | — | 覆盖默认的执行档位 |
+| `--resources` | — | — | 可选的 GPU 或 TPU 资源清单 JSON 文件 |
+| `--data-dir` | — | — | 可选的已分词分片数据集目录 |
+| `--output-dir` | — | — | 保存试验账本与产物的输出目录 |
+| `--agent-cmd` | — | — | 覆盖配置中的 Coding Agent 启动命令 |
+
+</details>
+
+<details id="cmd-gym-verify-submission">
+<summary><code>tinyarch-lab gym-verify-submission</code> — 展开全部 2 项参数与选项</summary>
+
+| 参数 / 选项 | 可选值 | 默认值 | 说明 |
+|---|---|---|---|
+| `<path>` | — | — | 待校验的提交包、轨迹或条目卡 JSON 路径 |
+| `--secret-key` | — | — | 用于签名校验的可选 HMAC 密钥 |
 
 </details>
 
