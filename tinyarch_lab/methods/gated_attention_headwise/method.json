@@ -1,0 +1,16 @@
+{
+  "name": "gated_attention_headwise",
+  "family": "others",
+  "title": "Gated Attention \u00b7 headwise",
+  "options": {
+    "granularity": "headwise"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free",
+    "url": "https://arxiv.org/abs/2505.06708"
+  },
+  "config_fields": {
+    "granularity": "output_gate"
+  }
+}

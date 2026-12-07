@@ -1,0 +1,12 @@
+# Protect immutable protocol, security, CI, and scaling contracts
+/tinyarch_lab/protocol/                @ZaychikLiu
+/tinyarch_lab/checks/                  @ZaychikLiu
+/tinyarch_lab/gym/                     @ZaychikLiu
+/tinyarch_lab/runtime/checkpoint.py    @ZaychikLiu
+/configs/scaling/               @ZaychikLiu
+/results/runs/                  @ZaychikLiu
+/evidence/                      @ZaychikLiu
+/.github/                       @ZaychikLiu
+/pyproject.toml                 @ZaychikLiu
+/CITATION.cff                   @ZaychikLiu
+/THIRD_PARTY_NOTICES.md         @ZaychikLiu

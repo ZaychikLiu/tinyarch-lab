@@ -1,0 +1,11 @@
+{
+  "name": "iha_interleaved",
+  "family": "baseline",
+  "title": "Interleaved Head Attention",
+  "options": {"pseudo_heads": 2},
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Interleaved Head Attention",
+    "url": "https://arxiv.org/abs/2602.21371"
+  }
+}

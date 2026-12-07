@@ -1,0 +1,15 @@
+{
+  "name": "lla_local_linear",
+  "family": "linear",
+  "title": "Local Linear Attention",
+  "options": {
+    "bandwidth": 1.0,
+    "ridge": 0.1,
+    "chunk_size": 16
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Local Linear Attention: An Optimal Interpolation of Linear and Softmax Attention For Test-Time Regression",
+    "url": "https://arxiv.org/abs/2510.01450"
+  }
+}

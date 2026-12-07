@@ -1,0 +1,36 @@
+# Template configuration for autonomous coding-agent sessions targeting TinyArch Lab Gym.
+schema = "tinyarch-lab-gym-agent-session-v1"
+
+[protocol]
+name = "local-micro-v1"
+disclosure_level = "L1"
+anchor_preset = "dense_gqa"
+preflight_flops_tol = 0.01
+
+[budget]
+total_flops = 1000000000000
+max_runs = 64
+max_wall_minutes = 45
+max_agent_turns = 80
+
+[isolation]
+# Recommended order on Linux: "docker" -> "bwrap" -> "subprocess_rlimit"
+mode = "docker"
+docker_image = "tinyarch-lab-gym-worker:local"
+network_disabled = true
+read_only_rootfs = true
+memory_bytes = 2147483648
+cpus = 2.0
+pids_limit = 128
+
+[mcp]
+allowed_tools = [
+  "list_methods",
+  "audit_candidate",
+  "calibrate_candidate",
+  "submit_candidate_run",
+  "get_budget",
+  "list_runs",
+  "compare_against_noise_floor",
+  "verify_evidence",
+]

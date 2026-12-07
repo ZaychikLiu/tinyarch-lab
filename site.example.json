@@ -1,0 +1,8 @@
+{
+  "runtime_dir": "./runs/runtime",
+  "data_dir": "./data",
+  "output_dir": "./runs/train",
+  "hf_cache_dir": "./runs/cache/huggingface",
+  "wandb_mode": "offline",
+  "backend": "cpu"
+}

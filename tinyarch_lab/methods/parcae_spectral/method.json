@@ -1,0 +1,18 @@
+{
+  "name": "parcae_spectral",
+  "family": "looped",
+  "title": "Parcae Spectral Recurrence",
+  "options": {
+    "repeats": 3, "sample_depth": true, "state_init_std": 0.02,
+    "prelude_layers": 0, "coda_layers": 0
+  },
+  "config_fields": {
+    "repeats": "loop_repeats", "prelude_layers": "loop_prelude_layers",
+    "coda_layers": "loop_coda_layers"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Parcae: Scaling Laws For Stable Looped Language Models",
+    "url": "https://arxiv.org/abs/2604.12946v1"
+  }
+}

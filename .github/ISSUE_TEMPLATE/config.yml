@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Research & Engineering Discussions
+    url: https://github.com/ZaychikLiu/tinyarch-lab/discussions
+    about: Ask questions, propose ablation hypotheses, or discuss scaling protocols.
+  - name: Live Workbench
+    url: https://zaychikliu.github.io/tinyarch-lab/
+    about: Inspect benchmark curves, systems boundaries, and verification labs interactively.
+  - name: Documentation
+    url: https://zaychikliu.github.io/tinyarch-lab/docs/
+    about: Read the protocol contract, cost-audit specification, and plugin guide.

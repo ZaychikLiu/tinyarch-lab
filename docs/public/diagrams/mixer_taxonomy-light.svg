@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Sequence Mixer Memory and Compute Mechanics">
+  <defs>
+    <clipPath id="clip-m1"><rect x="0" y="0" width="218" height="356" rx="12"/></clipPath>
+    <clipPath id="clip-m2"><rect x="0" y="0" width="218" height="356" rx="12"/></clipPath>
+    <clipPath id="clip-m3"><rect x="0" y="0" width="218" height="356" rx="12"/></clipPath>
+    <clipPath id="clip-m4"><rect x="0" y="0" width="218" height="356" rx="12"/></clipPath>
+    <clipPath id="clip-m5"><rect x="0" y="0" width="218" height="356" rx="12"/></clipPath>
+    <style>
+      .t { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', sans-serif; font-weight: 700; fill: #131820; }
+      .s { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', sans-serif; font-weight: 500; fill: #525B68; }
+      .hdr { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11.5px; font-weight: 700; fill: #FAF8F4; }
+      .metric { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; font-weight: 700; }
+      .body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', sans-serif; font-size: 11.5px; font-weight: 500; fill: #131820; }
+      .rule { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', sans-serif; font-size: 11px; font-weight: 600; }
+      .diag { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="470" rx="16" fill="#FAF8F4" stroke="rgba(19,24,32,0.12)" stroke-width="1.2"/>
+  <text x="26" y="40" class="t" font-size="20">Sequence Mixer Memory &amp; Compute Mechanics</text>
+  <text x="26" y="64" class="s" font-size="12.5">Structural trade-offs between O(T) KV cache, O(1) FP32 recurrent state, latent absorption, sparse indexing, and cross-layer reuse.</text>
+
+  <!-- Card 1: Softmax MHA/GQA -->
+  <g transform="translate(26, 86)">
+    <rect width="218" height="356" rx="12" fill="#FFFFFF" stroke="rgba(19,24,32,0.24)" stroke-width="1.2"/>
+    <g clip-path="url(#clip-m1)"><rect width="218" height="34" fill="#1C5B9E"/></g>
+    <text x="14" y="22" class="hdr">01 · SOFTMAX GQA / MHA</text>
+    <g transform="translate(18, 50)">
+      <rect width="182" height="106" rx="8" fill="#EFF5FC" stroke="rgba(28,91,158,0.28)"/>
+      <polygon points="22,16 22,90 156,90" fill="#1C5B9E" opacity="0.18"/>
+      <line x1="22" y1="16" x2="156" y2="90" stroke="#1C5B9E" stroke-width="1.8"/>
+      <circle cx="38" cy="80" r="4.5" fill="#A83650"/>
+      <text x="48" y="84" class="diag" fill="#A83650">BOS Sink</text>
+      <text x="170" y="32" class="diag" text-anchor="end" fill="#525B68">O(T²d) masked</text>
+    </g>
+    <text x="16" y="182" class="metric" fill="#131820">KV Cache: O(2 L H_kv d T)</text>
+    <text x="16" y="204" class="body">• Exact lossless retrieval</text>
+    <text x="16" y="224" class="body">• Softmax-1: σ(LSE − b<tspan baseline-shift="sub" font-size="76%">h</tspan>)·O</text>
+    <text x="16" y="244" class="body">• XSA: o − proj_v(o)</text>
+    <text x="16" y="264" class="body">• QK-Norm ceiling √d_k = 11.3</text>
+    <rect x="14" y="284" width="190" height="54" rx="8" fill="#EFF5FC"/>
+    <text x="24" y="306" class="rule" fill="#1C5B9E">Design rule: align GQA params</text>
+    <text x="24" y="324" class="rule" fill="#1C5B9E">via SwiGLU Δd_ff = 2/3 ΔKV</text>
+  </g>
+
+  <!-- Card 2: GDN / KDA -->
+  <g transform="translate(258, 86)">
+    <rect width="218" height="356" rx="12" fill="#FFFFFF" stroke="rgba(21,112,86,0.28)" stroke-width="1.3"/>
+    <g clip-path="url(#clip-m2)"><rect width="218" height="34" fill="#157056"/></g>
+    <text x="14" y="22" class="hdr">02 · GDN / KDA (WY CHUNK)</text>
+    <g transform="translate(18, 50)">
+      <rect width="182" height="106" rx="8" fill="#EEF7F4" stroke="rgba(21,112,86,0.28)"/>
+      <rect x="18" y="18" width="52" height="46" rx="6" fill="#157056" opacity="0.16" stroke="#157056"/>
+      <text x="44" y="45" class="diag" text-anchor="middle" fill="#157056">S<tspan baseline-shift="sub" font-size="76%">t-1</tspan></text>
+      <path d="M 76 41 L 102 41" stroke="#157056" stroke-width="1.8"/>
+      <polygon points="100,37 108,41 100,45" fill="#157056"/>
+      <rect x="112" y="18" width="52" height="46" rx="6" fill="#157056" opacity="0.26" stroke="#157056"/>
+      <text x="138" y="45" class="diag" text-anchor="middle" fill="#157056">S<tspan baseline-shift="sub" font-size="76%">t</tspan></text>
+      <text x="91" y="88" class="diag" text-anchor="middle" fill="#157056">α·S(I−βkkᵀ)+βvkᵀ</text>
+    </g>
+    <text x="16" y="182" class="metric" fill="#157056">State: O(L H d_k d_v) FP32</text>
+    <text x="16" y="204" class="body">• Erase-then-write Delta</text>
+    <text x="16" y="224" class="body">• KDA: channel α, C = 16</text>
+    <text x="16" y="244" class="body">• K/V ShortConv (no Q)</text>
+    <text x="16" y="264" class="body">• Crossover vs FA @ 8K–16K</text>
+    <rect x="14" y="284" width="190" height="54" rx="8" fill="#EEF7F4"/>
+    <text x="24" y="306" class="rule" fill="#157056">Design rule: β &lt; 1.95; state</text>
+    <text x="24" y="324" class="rule" fill="#157056">&amp; cumsum MUST stay FP32</text>
+  </g>
+
+  <!-- Card 3: MLA Latent -->
+  <g transform="translate(490, 86)">
+    <rect width="218" height="356" rx="12" fill="#FFFFFF" stroke="rgba(100,72,181,0.28)" stroke-width="1.3"/>
+    <g clip-path="url(#clip-m3)"><rect width="218" height="34" fill="#6448B5"/></g>
+    <text x="14" y="22" class="hdr">03 · MLA LATENT ABSORB</text>
+    <g transform="translate(18, 50)">
+      <rect width="182" height="106" rx="8" fill="#F3F0FA" stroke="rgba(100,72,181,0.28)"/>
+      <rect x="14" y="18" width="40" height="70" rx="5" fill="#6448B5" opacity="0.20" stroke="#6448B5"/>
+      <text x="34" y="57" class="diag" text-anchor="middle" fill="#6448B5">h<tspan baseline-shift="sub" font-size="76%">t</tspan></text>
+      <line x1="54" y1="53" x2="72" y2="53" stroke="#6448B5" stroke-width="1.5"/>
+      <rect x="72" y="33" width="38" height="40" rx="5" fill="#6448B5"/>
+      <text x="91" y="57" class="diag" text-anchor="middle" fill="#FAF8F4">c<tspan baseline-shift="super" font-size="76%">KV</tspan></text>
+      <line x1="110" y1="43" x2="124" y2="31" stroke="#6448B5" stroke-width="1.5"/>
+      <line x1="110" y1="63" x2="124" y2="75" stroke="#6448B5" stroke-width="1.5"/>
+      <rect x="124" y="16" width="44" height="28" rx="5" fill="#FFFFFF" stroke="#6448B5"/>
+      <text x="146" y="34" class="diag" text-anchor="middle" fill="#6448B5">W_UK</text>
+      <rect x="124" y="60" width="44" height="28" rx="5" fill="#FFFFFF" stroke="#6448B5"/>
+      <text x="146" y="78" class="diag" text-anchor="middle" fill="#6448B5">W_UV</text>
+    </g>
+    <text x="16" y="182" class="metric" fill="#6448B5">Cache: d_c+d_r ≈ 1.8% MHA</text>
+    <text x="16" y="204" class="body">• Mandatory post-LoRA Norm</text>
+    <text x="16" y="224" class="body">• Decoupled shared k<tspan baseline-shift="super" font-size="76%">R</tspan></text>
+    <text x="16" y="244" class="body">• Absorb W_UK into Q decode</text>
+    <text x="16" y="264" class="body">• High decode AI (~242 @ 128h)</text>
+    <rect x="14" y="284" width="190" height="54" rx="8" fill="#F3F0FA"/>
+    <text x="24" y="306" class="rule" fill="#6448B5">Systems caveat: low-reg</text>
+    <text x="24" y="324" class="rule" fill="#6448B5">GPUs prefer GVA (K=V) / 64h</text>
+  </g>
+
+  <!-- Card 4: DSA / NSA Sparse -->
+  <g transform="translate(722, 86)">
+    <rect width="218" height="356" rx="12" fill="#FFFFFF" stroke="rgba(168,54,80,0.34)" stroke-width="1.3"/>
+    <g clip-path="url(#clip-m4)"><rect width="218" height="34" fill="#A83650"/></g>
+    <text x="14" y="22" class="hdr">04 · DSA / NSA SPARSE</text>
+    <g transform="translate(18, 50)">
+      <rect width="182" height="106" rx="8" fill="#FBF1F3" stroke="rgba(168,54,80,0.34)"/>
+      <rect x="14" y="14" width="154" height="24" rx="5" fill="#FFFFFF" stroke="#A83650"/>
+      <text x="91" y="30" class="diag" text-anchor="middle" fill="#A83650">Lightning Indexer</text>
+      <g transform="translate(22, 52)">
+        <rect x="0" y="0" width="18" height="26" rx="3" fill="#A83650"/>
+        <rect x="24" y="0" width="18" height="26" rx="3" fill="#FFFFFF" stroke="rgba(19,24,32,0.24)"/>
+        <rect x="48" y="0" width="18" height="26" rx="3" fill="#A83650"/>
+        <rect x="72" y="0" width="18" height="26" rx="3" fill="#FFFFFF" stroke="rgba(19,24,32,0.24)"/>
+        <rect x="96" y="0" width="18" height="26" rx="3" fill="#FFFFFF" stroke="rgba(19,24,32,0.24)"/>
+        <rect x="120" y="0" width="18" height="26" rx="3" fill="#A83650"/>
+      </g>
+      <text x="91" y="96" class="diag" text-anchor="middle" fill="#A83650">Top-K exact attend</text>
+    </g>
+    <text x="16" y="182" class="metric" fill="#A83650">Cost: O(T·k_top·d) + Idx</text>
+    <text x="16" y="204" class="body">• DSA: KL-distilled indexer</text>
+    <text x="16" y="224" class="body">• NSA: 3-branch gated mix</text>
+    <text x="16" y="244" class="body">• MoBA: block mean + K-Conv</text>
+    <text x="16" y="264" class="body">• Pairs w/ KDA / GDN + Cache</text>
+    <rect x="14" y="284" width="190" height="54" rx="8" fill="#FBF1F3"/>
+    <text x="24" y="306" class="rule" fill="#A83650">Design rule: measure idx</text>
+    <text x="24" y="324" class="rule" fill="#A83650">cost &amp; LSE mask stability</text>
+  </g>
+
+  <!-- Card 5: 3:1 Hybrid & YOCO -->
+  <g transform="translate(954, 86)">
+    <rect width="218" height="356" rx="12" fill="#FFFFFF" stroke="rgba(154,69,35,0.28)" stroke-width="1.3"/>
+    <g clip-path="url(#clip-m5)"><rect width="218" height="34" fill="#9A4523"/></g>
+    <text x="14" y="22" class="hdr">05 · 3:1 HYBRID &amp; YOCO</text>
+    <g transform="translate(18, 50)">
+      <rect width="182" height="106" rx="8" fill="#FBF2EE" stroke="rgba(154,69,35,0.28)"/>
+      <rect x="14" y="12" width="154" height="18" rx="4" fill="#EFF5FC" stroke="rgba(28,91,158,0.28)"/>
+      <text x="91" y="25" class="diag" text-anchor="middle" fill="#1C5B9E">L1: GDN / KDA / SWA</text>
+      <rect x="14" y="34" width="154" height="18" rx="4" fill="#EFF5FC" stroke="rgba(28,91,158,0.28)"/>
+      <text x="91" y="47" class="diag" text-anchor="middle" fill="#1C5B9E">L2: GDN / KDA / SWA</text>
+      <rect x="14" y="56" width="154" height="18" rx="4" fill="#EFF5FC" stroke="rgba(28,91,158,0.28)"/>
+      <text x="91" y="69" class="diag" text-anchor="middle" fill="#1C5B9E">L3: GDN / KDA / SWA</text>
+      <rect x="14" y="78" width="154" height="18" rx="4" fill="#FBF2EE" stroke="#9A4523"/>
+      <text x="91" y="91" class="diag" text-anchor="middle" fill="#9A4523">L4: Global Full / MLA</text>
+    </g>
+    <text x="16" y="182" class="metric" fill="#9A4523">75% State + 25% Global KV</text>
+    <text x="16" y="204" class="body">• 3:1 &amp; 7:1 layer ratios</text>
+    <text x="16" y="224" class="body">• Global NoPE + Local Decay</text>
+    <text x="16" y="244" class="body">• YOCO: 1 shared global KV</text>
+    <text x="16" y="264" class="body">• Inter-layer &gt; Intra-layer</text>
+    <rect x="14" y="284" width="190" height="54" rx="8" fill="#FBF2EE"/>
+    <text x="24" y="306" class="rule" fill="#9A4523">Design rule: never share SWA</text>
+    <text x="24" y="324" class="rule" fill="#9A4523">KV; balance competing LRs</text>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "name": "kha_knocking_heads",
+  "family": "baseline",
+  "title": "Knocking-Heads Attention (Linear Q/K/V)",
+  "options": {"epsilon": 0.01},
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Knocking-Heads Attention",
+    "url": "https://arxiv.org/abs/2510.23052"
+  }
+}

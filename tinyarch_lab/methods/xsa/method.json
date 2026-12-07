@@ -1,0 +1,11 @@
+{
+  "name": "xsa",
+  "family": "others",
+  "title": "Exclusive Self Attention",
+  "options": {},
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Exclusive Self Attention",
+    "url": "https://arxiv.org/abs/2603.09078v1"
+  }
+}

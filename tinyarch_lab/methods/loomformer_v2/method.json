@@ -1,0 +1,14 @@
+{
+  "name": "loomformer_v2",
+  "family": "residual",
+  "title": "LoomFormer v2",
+  "options": {
+    "memory_slots": 0,
+    "port_width": 0
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Rewirable Circuits in Transformers with Loom Attention",
+    "url": "https://arxiv.org/abs/2611.30634v2"
+  }
+}

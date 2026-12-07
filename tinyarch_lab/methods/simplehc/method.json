@@ -1,0 +1,18 @@
+{
+  "name": "simplehc",
+  "family": "residual",
+  "title": "SimpleHC",
+  "options": {
+    "streams": 4,
+    "group": 4
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "On the Design of Hyper-Connections: Simplification, Stability, and Scalability",
+    "url": "https://arxiv.org/abs/2611.05984"
+  },
+  "config_fields": {
+    "streams": "hc_streams",
+    "group": "simplehc_group"
+  }
+}

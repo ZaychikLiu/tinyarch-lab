@@ -1,0 +1,9 @@
+{
+  "name": "demo_rms_residual",
+  "family": "residual",
+  "summary": "External PEP 621 demo residual block plugin scaling the post-block delta residual stream before residual addition.",
+  "options": {
+    "residual_gain": 1.0
+  },
+  "layer_multiple": 1
+}

@@ -1,0 +1,15 @@
+{
+  "name": "hla2_paper",
+  "family": "linear",
+  "title": "Higher-order Linear Attention (Second Order)",
+  "options": {
+    "learned_forgetting": false,
+    "normalize": true,
+    "normalizer_eps": 0.01
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Higher-order Linear Attention",
+    "url": "https://arxiv.org/abs/2510.27258"
+  }
+}

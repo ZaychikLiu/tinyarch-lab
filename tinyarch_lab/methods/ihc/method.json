@@ -1,0 +1,16 @@
+{
+  "name": "ihc",
+  "family": "residual",
+  "title": "Identity Hyper-Connections (Hy4)",
+  "options": {
+    "streams": 4
+  },
+  "config_fields": {
+    "streams": "hc_streams"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Hyper-Connections (Identity-Initialized Multi-Stream Residual)",
+    "url": "https://arxiv.org/abs/2409.19606"
+  }
+}

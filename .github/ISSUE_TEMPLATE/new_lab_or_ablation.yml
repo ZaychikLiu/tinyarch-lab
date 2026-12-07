@@ -1,0 +1,27 @@
+name: Propose a Verification Lab or Ablation Suite
+description: Propose a deterministic hypothesis verification lab or controlled single-axis ablation suite.
+title: "[Lab / Ablation] "
+labels: ["experiment"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Verification Lab (tinyarch_lab/experiments/conjectures.py)
+        - Controlled Ablation Suite (tinyarch_lab/experiments/ablations.py)
+        - Vertical Track / Systems Sweep
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Falsifiable Hypothesis & Failure Mode
+    validations:
+      required: true
+  - type: textarea
+    id: controls
+    attributes:
+      label: Controlled Variables, Anchor Arm & Pass/Fail Criterion
+    validations:
+      required: true

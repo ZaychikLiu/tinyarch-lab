@@ -1,0 +1,19 @@
+{
+  "name": "inkling_rel",
+  "family": "others",
+  "title": "Inkling Relative Position Bias",
+  "options": {
+    "d_rel": 16,
+    "rel_extent": 2048,
+    "rel_init_std": 0.02
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Inkling: content-dependent relative position logits",
+    "url": "https://huggingface.co/thinkingmachines/Inkling"
+  },
+  "config_fields": {
+    "d_rel": "inkling_d_rel",
+    "rel_extent": "inkling_rel_extent"
+  }
+}

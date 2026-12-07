@@ -1,0 +1,16 @@
+{
+  "name": "ttt_e2e",
+  "family": "memory",
+  "title": "End-to-End Test-Time Training",
+  "options": {
+    "chunk_size": 4,
+    "inner_lr": 0.1,
+    "adapt_layers": 1,
+    "inner_steps": 1
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "End-to-End Test-Time Training for Long Context",
+    "url": "https://arxiv.org/abs/2512.23675"
+  }
+}

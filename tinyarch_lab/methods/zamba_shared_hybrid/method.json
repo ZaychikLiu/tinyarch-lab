@@ -1,0 +1,14 @@
+{
+  "name": "zamba_shared_hybrid",
+  "family": "hybrid",
+  "title": "Zamba Weight-Tied Shared Attention Hybrid",
+  "options": {
+    "share_every": 2,
+    "lora_rank": 4
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Zamba: A Compact 7B SSM Hybrid Model",
+    "url": "https://arxiv.org/abs/2405.16712"
+  }
+}

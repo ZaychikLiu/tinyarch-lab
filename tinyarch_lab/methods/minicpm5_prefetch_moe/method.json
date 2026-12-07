@@ -1,0 +1,14 @@
+{
+  "name": "minicpm5_prefetch_moe",
+  "family": "moe",
+  "title": "MiniCPM5 PrefetchMoE",
+  "options": {
+    "predictor_rank": 16,
+    "prefetch_aux_loss_coef": 0.01
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "MiniCPM5-15B-A2.5B model card",
+    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+  }
+}

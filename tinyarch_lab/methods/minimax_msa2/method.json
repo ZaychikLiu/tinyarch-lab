@@ -1,0 +1,17 @@
+{
+  "name": "minimax_msa2",
+  "family": "sparse",
+  "title": "MiniMax Sparse Attention 2",
+  "options": {
+    "block_size": 4,
+    "top_blocks": 3,
+    "index_pool_size": 2,
+    "index_heads": 2,
+    "index_dim": 8
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "MiniMax-M4 Technical Report",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf"
+  }
+}

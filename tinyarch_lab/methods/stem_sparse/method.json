@@ -1,0 +1,24 @@
+{
+  "name": "stem_sparse",
+  "family": "sparse",
+  "title": "Stem Sparse Attention",
+  "layer_multiple": 1,
+  "options": {
+    "top_k": 16,
+    "beta": 0.2,
+    "position_decay": 0.7,
+    "sink_tokens": 1,
+    "local_window": 2
+  },
+  "config_fields": {
+    "top_k": "sparse_topk"
+  },
+  "debug_options": {
+    "top_k": 2,
+    "local_window": 1
+  },
+  "paper": {
+    "title": "Stem: Rethinking Causal Information Flow in Sparse Attention",
+    "url": "https://arxiv.org/abs/2603.06274"
+  }
+}

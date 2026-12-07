@@ -1,0 +1,11 @@
+{
+  "name": "mla_nope_qknorm",
+  "family": "kv_friendly",
+  "title": "MLA NoPE QK Norm",
+  "options": {},
+  "layer_multiple": 1,
+  "paper": {
+    "title": "NoPE Multi-Head Latent Attention with QK RMSNorm",
+    "url": "https://arxiv.org/abs/2405.04434"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "molt_strict_prefix",
+  "family": "looped",
+  "title": "Mixture-of-Loops Transformer",
+  "options": {
+    "variant": "kv",
+    "loops": 2,
+    "block_size": 1
+  },
+  "config_fields": {
+    "loops": "loop_repeats",
+    "block_size": "loop_block_coarsen"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Mixture-of-Loops Transformer",
+    "url": "https://arxiv.org/abs/2611.34923"
+  }
+}

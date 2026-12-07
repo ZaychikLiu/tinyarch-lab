@@ -1,0 +1,15 @@
+{
+  "name": "inkling_terminal_share",
+  "family": "looped",
+  "title": "Inkling Terminal KV and ShortConv Sharing",
+  "options": {"repeats": 3, "kernel_size": 4, "prelude_layers": 0, "coda_layers": 0},
+  "config_fields": {
+    "repeats": "loop_repeats", "kernel_size": "conv_kernel_size",
+    "prelude_layers": "loop_prelude_layers", "coda_layers": "loop_coda_layers"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Inkling 2 Mini model integration and variable-loop inference",
+    "url": "https://github.com/vllm-project/vllm/pull/69028"
+  }
+}

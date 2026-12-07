@@ -1,0 +1,11 @@
+{
+  "name": "gdn2_diag_ellipsoid",
+  "family": "linear",
+  "title": "GDN2 with Diagonal Ellipsoid Guard",
+  "options": {},
+  "layer_multiple": 1,
+  "paper": {
+    "title": "How to Make GDN2 More Stable? (2)",
+    "url": "https://kexue.fm/archives/12029"
+  }
+}

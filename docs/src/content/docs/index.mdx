@@ -1,0 +1,44 @@
+---
+title: TinyArch Lab — Independent Small-Scale LLM Architecture Workbench
+description: Independent clean-room PyTorch workbench for small-scale LLM architecture composition, controlled ablations, and iso-FLOP accounting across 298 core presets, 47 plugins (329 registered presets), 41 core + 21 frontier optimizers, 24 + 6 ablation suites, 45 + 13 numerical verification labs, and 16 hardware profiles.
+template: splash
+hero:
+  title: TinyArch Lab
+  tagline: Independent clean-room PyTorch workbench for small-scale LLM architecture composition, controlled ablations, and iso-FLOP accounting · 298 core presets, 47 plugins (329 registered presets), 41 core + 21 frontier optimizers, 24 + 6 ablation suites, 45 + 13 labs, and 16 hardware profiles.
+  image:
+    light: ../../assets/hero-light.svg
+    dark: ../../assets/hero-dark.svg
+    alt: TinyArch Lab v0.1 clean-room small-scale architecture workbench
+  actions:
+    - text: Open Interactive Workbench
+      link: /tinyarch-lab/
+      icon: external
+      variant: primary
+    - text: Quick Start
+      link: ./getting-started/quick-start/
+      icon: right-arrow
+      variant: secondary
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+:::note[Scope & Attribution]
+**Independent research engineering & ablation workbench:** `TinyArch Lab` is not a competing official release or a frontier-scale benchmark. Every architecture block, optimizer, and diagnostic idea re-implemented in clean-room PyTorch here credits its original paper authors and upstream open-source implementations (`Flash Linear Attention`, `nanochat`, `nanogpt`, `OLMo-core`, `TorchTitan`, `LitGPT`, `TransformerLens`, `Megatron-LM`, and `lm-evaluation-harness`)—see [Method Sources](./methods/sources/) and [`THIRD_PARTY_NOTICES.md`](https://github.com/ZaychikLiu/tinyarch-lab/blob/main/THIRD_PARTY_NOTICES.md). Bundled `T0-v2` (`d=32`) numbers are tiny CPU sanity and comparison controls; all `130` cluster cells across `T1-Bridge`, `T2-50B`, `T3`, and `Fixed-TPP` remain `status: "open"`, never extrapolated to large-scale claims.
+:::
+
+## Core Architecture & Protocol Pillars
+
+<CardGrid>
+  <Card title="Fail-Closed FLOPs & Parity" icon="approve-check-circle">
+    Binds 298 core presets, 47 plugins (329 registered presets), and 62 optimizers (`41` core incl. `Pion`, `MuonH` + `21` frontier) to one frozen SHA-256 `LMConfig`, zero-miss `FakeTensorMode` accounting, and FP32 chunkwise/recurrent parity (`< 1e-4`).
+  </Card>
+  <Card title="45 + 13 Verification Labs & MDS-6" icon="magnifier">
+    Deterministic CPU hypothesis tests across 24 + 6 ablation suites and 45 + 13 labs, paired with `MDS-6` (`tinyarch-lab-diag-v1`), per-role Frobenius norm telemetry, doc-packing isolation, and KV quantization fidelity.
+  </Card>
+  <Card title="T0-v2 Reference Matrix → Open Scaling" icon="rocket">
+    Separates deterministic T0 / T0-v2 (`d=32`) Micro-CPU sanity controls (`110` IsoFLOP candidates gated by `FairnessLedger`, zero cluster extrapolation) from `130` `status: "open"` `T1-Bridge`, `T2-50B`, `T3`, and `Fixed-TPP` cluster cells.
+  </Card>
+  <Card title="Arena, RLVR & Signed Gym" icon="setting">
+    Ships RLVR, PEFT, and Eagle-3 toolkits alongside an 8-tool MCP/HTTP sandbox with a SQLite FLOPs ledger, AST safety checks, HMAC-SHA256 receipts, and L0–L3 autonomy disclosure cards.
+  </Card>
+</CardGrid>

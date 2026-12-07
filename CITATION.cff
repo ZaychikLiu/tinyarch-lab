@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use TinyArch Lab in your research or engineering benchmarks, please cite it as below."
+title: "TinyArch Lab: Independent Clean-Room PyTorch Workbench for Small-Scale LLM Architecture Ablations"
+authors:
+  - family-names: "Liu"
+    given-names: "Zaychik"
+type: software
+license: MIT
+version: 0.1.0
+date-released: "2026-12-07"
+repository-code: "https://github.com/ZaychikLiu/tinyarch-lab"
+url: "https://zaychikliu.github.io/tinyarch-lab/"
+keywords:
+  - transformer
+  - linear-attention
+  - sparse-attention
+  - looped-transformer
+  - moe
+  - benchmark
+  - scaling-laws
+  - ml-systems

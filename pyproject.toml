@@ -1,0 +1,165 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinyarch-lab"
+version = "0.1.0"
+description = "Independent, clean-room PyTorch workbench for small-scale LLM architecture composition and iso-FLOP ablations."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [{ name = "TinyArch Lab Contributors" }]
+requires-python = ">=3.10,<3.14"
+keywords = [
+    "llm",
+    "pytorch",
+    "transformer",
+    "linear-attention",
+    "sparse-attention",
+    "moe",
+    "looped-transformer",
+    "scaling-laws",
+    "benchmark",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Typing :: Typed",
+]
+dependencies = [
+    "torch>=2.5.0",
+    "numpy>=1.24.0",
+]
+
+[project.urls]
+Homepage = "https://zaychikliu.github.io/tinyarch-lab/"
+Repository = "https://github.com/ZaychikLiu/tinyarch-lab"
+Documentation = "https://zaychikliu.github.io/tinyarch-lab/docs/"
+Issues = "https://github.com/ZaychikLiu/tinyarch-lab/issues"
+Changelog = "https://github.com/ZaychikLiu/tinyarch-lab/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+gpu = ["torch>=2.6.0", "triton>=3.0; platform_system == 'Linux'"]
+distributed = ["torch>=2.6.0", "accelerate>=1.0"]
+tpu = ["torch-xla>=2.6; platform_system == 'Linux'"]
+data = ["pyarrow>=15.0", "tiktoken>=0.7", "transformers>=4.40"]
+interop = ["safetensors>=0.4.3", "transformers>=4.40"]
+tracking = ["wandb>=0.16", "swanlab>=0.3", "tensorboard>=2.15"]
+dev = [
+    "pytest>=8.0",
+    "pytest-xdist>=3.5",
+    "pytest-cov>=5.0",
+    "ruff>=0.8",
+    "mypy>=1.10",
+    "build>=1.2",
+    "twine>=5.0",
+    "safetensors>=0.4.3",
+]
+
+[project.scripts]
+tinyarch-lab = "tinyarch_lab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tinyarch_lab*"]
+
+[tool.setuptools.package-data]
+"tinyarch_lab" = ["py.typed"]
+"tinyarch_lab.methods" = ["*/method.json", "*.md"]
+"tinyarch_lab.gym" = ["Dockerfile", "README.md", "examples/*"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "PLE0604", "PLE0605", "UP"]
+# B905: zip(..., strict=...) intentionally omitted where unequal or bounded sequences are zipped.
+ignore = ["E501", "B905"]
+
+[tool.ruff.format]
+# Frozen reference Triton kernel preserved verbatim
+exclude = ["tinyarch_lab/backends/depth_attention_triton.py"]
+quote-style = "double"
+line-ending = "lf"
+
+[tool.mypy]
+python_version = "3.10"
+files = ["tinyarch_lab"]
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_return_any = true
+no_implicit_optional = true
+strict_equality = true
+ignore_missing_imports = false
+check_untyped_defs = true
+follow_imports_for_stubs = true
+
+[[tool.mypy.overrides]]
+module = [
+    "torch",
+    "torch.*",
+    "numpy",
+    "numpy.*",
+    "safetensors",
+    "safetensors.*",
+    "transformers",
+    "transformers.*",
+    "lm_eval",
+    "lm_eval.*",
+    "triton",
+    "triton.*",
+    "jax",
+    "jax.*",
+    "torch_xla",
+    "torch_xla.*",
+    "flax",
+    "flax.*",
+    "optax",
+    "optax.*",
+    "orbax",
+    "orbax.*",
+    "wandb",
+    "wandb.*",
+    "mlflow",
+    "mlflow.*",
+    "tiktoken",
+    "tiktoken.*",
+    "scipy",
+    "scipy.*",
+    "yaml",
+    "psutil",
+    "pyarrow",
+    "pyarrow.*",
+    "datasets",
+    "huggingface_hub",
+    "pytest",
+    "setuptools",
+    "tomli",
+    "tpu_info",
+]
+ignore_missing_imports = true
+follow_imports = "skip"
+
+[tool.coverage.run]
+source = ["tinyarch_lab"]
+branch = true
+# Frozen reference Triton kernel preserved verbatim
+omit = ["tinyarch_lab/backends/depth_attention_triton.py"]
+
+[tool.coverage.report]
+skip_empty = true
+show_missing = true
+fail_under = 75
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers --strict-config"
+markers = ["slow: longer integration tests", "gpu: requires CUDA", "tpu: requires TPU runtime"]
+norecursedirs = [".agent-work", "local", "scratch", "website", "docs", "node_modules", ".venv"]

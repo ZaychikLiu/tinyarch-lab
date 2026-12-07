@@ -1,0 +1,16 @@
+{
+  "name": "dlcm_concept_moe",
+  "family": "moe",
+  "title": "Dynamic Latent Concept MoE",
+  "options": {
+    "boundary_threshold": 0.5,
+    "concept_layers": 2,
+    "moe_experts": 4,
+    "moe_top_k": 2,
+    "boundary_loss_coef": 0.01
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Dynamic Latent Concept Modeling (ConceptMoE)"
+  }
+}

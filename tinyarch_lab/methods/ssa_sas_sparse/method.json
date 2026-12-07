@@ -1,0 +1,28 @@
+{
+  "name": "ssa_sas_sparse",
+  "family": "sparse",
+  "title": "SSA + SAS Sparse Attention",
+  "layer_multiple": 1,
+  "options": {
+    "top_k": 2,
+    "selector_dim": 8,
+    "alignment_weight": 0.1,
+    "uniform_gate": false
+  },
+  "config_fields": {
+    "top_k": "sparse_topk"
+  },
+  "debug_options": {
+    "uniform_gate": true
+  },
+  "paper": {
+    "title": "SSA: Sparse Sparse Attention by Aligning Full and Sparse Attention Outputs in Feature Space",
+    "url": "https://arxiv.org/abs/2511.20102"
+  },
+  "related_papers": [
+    {
+      "title": "SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking",
+      "url": "https://arxiv.org/abs/2609.13141"
+    }
+  ]
+}

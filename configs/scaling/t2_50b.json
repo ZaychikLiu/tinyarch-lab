@@ -1,0 +1,115 @@
+{
+  "schema": "tinyarch-lab-t2-50b-v1",
+  "tier": "T2",
+  "protocol": "tinyarch-reference-50b-v1",
+  "tokens": 49152000000,
+  "seq_len": 2048,
+  "vocab_size": 32768,
+  "global_batch_tokens": 1048576,
+  "optimizer": "muon_hybrid",
+  "lr_schedule": "constant",
+  "alignment_basis": "executed_reference_flops_per_token",
+  "tp_divisibility_note": "Tensor parallelism (tp) requires n_heads % tp == 0, d_model % n_heads == 0, and n_kv_heads % tp == 0 (or explicit KV replication). Select power-of-2 head counts (e.g., 16, 24, 32) at T2 scale so tp in {1, 2, 4, 8} divides heads cleanly.",
+  "status": "open",
+  "dataset": {
+    "name": "karpathy/climbmix-400b-shuffle",
+    "revision": "915333b4f8b8684f39aeaafea600fea6f43fb703"
+  },
+  "evaluation": "CORE-22",
+  "weights_registry": {
+    "status": "open",
+    "entries": []
+  },
+  "cells": [
+    {
+      "id": "dense_gqa",
+      "preset": "dense_gqa",
+      "status": "open",
+      "core_score": null,
+      "val_bpb": null,
+      "hf_weights": null
+    },
+    {
+      "id": "gdn",
+      "preset": "gdn",
+      "status": "open",
+      "core_score": null,
+      "val_bpb": null,
+      "hf_weights": null
+    },
+    {
+      "id": "kda",
+      "preset": "kda",
+      "status": "open",
+      "core_score": null,
+      "val_bpb": null,
+      "hf_weights": null
+    },
+    {
+      "id": "precond_gdn",
+      "preset": "precond_gdn",
+      "status": "open",
+      "core_score": null,
+      "val_bpb": null,
+      "hf_weights": null
+    },
+    {
+      "id": "hybrid_kda_mla_3_1",
+      "preset": "hybrid_kda_mla_3_1",
+      "status": "open",
+      "core_score": null,
+      "val_bpb": null,
+      "hf_weights": null
+    },
+    {
+      "id": "dsa_moe",
+      "preset": "dsa_moe",
+      "status": "open",
+      "core_score": null,
+      "val_bpb": null,
+      "hf_weights": null
+    },
+    {
+      "id": "attnres_canon_abcd",
+      "preset": "attnres_canon_abcd",
+      "status": "open",
+      "core_score": null,
+      "val_bpb": null,
+      "hf_weights": null
+    },
+    {
+      "id": "loop_prc_moe",
+      "preset": "loop_prc_moe",
+      "status": "open",
+      "core_score": null,
+      "val_bpb": null,
+      "hf_weights": null
+    },
+    {
+      "id": "k3",
+      "preset": "k3",
+      "status": "open",
+      "core_score": null,
+      "val_bpb": null,
+      "hf_weights": null
+    },
+    {
+      "id": "nanogpt_speedrun",
+      "preset": "nanogpt_speedrun",
+      "status": "open",
+      "core_score": null,
+      "val_bpb": null,
+      "hf_weights": null
+    }
+  ],
+  "core22_schema": "tinyarch_core22",
+  "long_context_eval": {
+    "seq_lengths": [8192, 32768],
+    "tasks": ["multikey3", "long_ppl_filtered", "mrcr_probe"],
+    "strict_length": true
+  },
+  "coding_math_eval": {
+    "tasks": ["gsm8k_em", "humaneval", "mbpp"],
+    "report_pass_pow_k": true
+  }
+}

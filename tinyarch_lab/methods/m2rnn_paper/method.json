@@ -1,0 +1,11 @@
+{
+  "name": "m2rnn_paper",
+  "family": "linear",
+  "title": "Matrix-to-Matrix RNN",
+  "options": {},
+  "layer_multiple": 1,
+  "paper": {
+    "title": "M²RNN: Non-Linear RNNs with Matrix-Valued States for Scalable Language Modeling",
+    "url": "https://arxiv.org/abs/2603.14360"
+  }
+}

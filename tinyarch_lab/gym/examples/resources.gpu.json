@@ -1,0 +1,14 @@
+{
+  "schema": "tinyarch-lab-gym-gpu-resources-v1",
+  "exclusive_workers": true,
+  "devices": [
+    { "index": 0, "vram_gib": 80, "max_workers": 1, "mig_profile": null },
+    { "index": 1, "vram_gib": 80, "max_workers": 1, "mig_profile": null },
+    { "index": 2, "vram_gib": 80, "max_workers": 1, "mig_profile": null },
+    { "index": 3, "vram_gib": 80, "max_workers": 1, "mig_profile": null },
+    { "index": 4, "vram_gib": 80, "max_workers": 1, "mig_profile": null },
+    { "index": 5, "vram_gib": 80, "max_workers": 1, "mig_profile": null },
+    { "index": 6, "vram_gib": 80, "max_workers": 1, "mig_profile": null },
+    { "index": 7, "vram_gib": 80, "max_workers": 1, "mig_profile": null }
+  ]
+}

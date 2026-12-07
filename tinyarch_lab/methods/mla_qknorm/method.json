@@ -1,0 +1,11 @@
+{
+  "name": "mla_qknorm",
+  "family": "kv_friendly",
+  "title": "MLA QK Norm",
+  "options": {},
+  "layer_multiple": 1,
+  "paper": {
+    "title": "DeepSeek-V2 Multi-Head Latent Attention with QK RMSNorm",
+    "url": "https://arxiv.org/abs/2405.04434"
+  }
+}

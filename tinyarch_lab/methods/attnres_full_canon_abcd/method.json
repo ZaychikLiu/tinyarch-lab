@@ -1,0 +1,11 @@
+{
+  "name": "attnres_full_canon_abcd",
+  "family": "residual",
+  "title": "Full AttnRes with Canon layers A-D",
+  "options": {},
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Physics of Language Models: Part 4.1, Architecture Design and the Magic of Canon Layers",
+    "url": "https://arxiv.org/abs/2512.17351"
+  }
+}

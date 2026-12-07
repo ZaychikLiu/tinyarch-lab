@@ -1,0 +1,12 @@
+{
+  "name": "attnres_canon_abcd",
+  "family": "residual",
+  "title": "Attnres Canon Abcd",
+  "options": {
+    "groups": 4
+  },
+  "layer_multiple": 1,
+  "config_fields": {
+    "groups": "attnres_blocks"
+  }
+}
