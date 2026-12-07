@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Research & Engineering Discussions
+    url: https://github.com/ZaychikLiu/microlm-lab/discussions
+    about: Ask questions, propose ablation hypotheses, or discuss scaling protocols.
+  - name: Live Observatory
+    url: https://zaychikliu.github.io/microlm-lab/
+    about: Inspect benchmark curves, systems boundaries, and verification labs interactively.
+  - name: Documentation
+    url: https://zaychikliu.github.io/microlm-lab/docs/
+    about: Read the protocol contract, cost-audit specification, and plugin guide.

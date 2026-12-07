@@ -1,0 +1,11 @@
+# accelerate launch --config_file launch/accelerate.yaml -m microlm_lab train --backend ddp
+# The trainer owns wrapping; use train_fsdp2.sh for native FSDP2.
+compute_environment: LOCAL_MACHINE
+distributed_type: MULTI_GPU
+mixed_precision: 'no'
+num_machines: 1
+num_processes: 2
+machine_rank: 0
+main_training_function: main
+same_network: true
+use_cpu: false

@@ -1,0 +1,16 @@
+{
+  "name": "qwen4_hybrid_moe",
+  "family": "moe",
+  "title": "Qwen4 Hybrid MoE",
+  "options": {
+    "qsa_index_dim": 16,
+    "qsa_top_blocks": 1,
+    "qsa_aux_loss_coef": 0.01,
+    "residual_rank": 16
+  },
+  "layer_multiple": 4,
+  "paper": {
+    "title": "Qwen4-35B-A3B model card",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  }
+}

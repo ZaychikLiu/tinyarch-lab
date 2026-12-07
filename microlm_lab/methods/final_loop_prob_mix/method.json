@@ -1,0 +1,18 @@
+{
+  "name": "final_loop_prob_mix",
+  "family": "looped",
+  "title": "Final-Loop Probability Mixture",
+  "options": {
+    "repeats": 2,
+    "branches": 2,
+    "offset_rms": 0.1
+  },
+  "config_fields": {
+    "repeats": "loop_repeats"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models",
+    "url": "https://arxiv.org/abs/2612.04683"
+  }
+}

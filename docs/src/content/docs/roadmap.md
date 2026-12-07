@@ -1,0 +1,13 @@
+---
+title: Roadmap
+description: Public milestones from the T0 micro-scale architecture workbench and isolated plugin execution to open multi-node scaling cells.
+---
+
+- **Current Release (`v0.1.0`)**:
+  - **5-Axis Composable Workbench**: 298 core presets across `mixer`, `pe`, `residual`, `norm`, and `ffn`/`moe`, 47 manifest-only method plugins (`microlm_lab/methods/`), PEP 621 third-party entry points (`microlm_lab.methods`, plus `examples/external_plugin_template/`), 62 registered optimizers, and 16 analytical accelerator roofline profiles.
+  - **Iso-FLOP & Verification Protocol**: SHA-256 `LMConfig` canonicalization, pre-training `FakeTensorMode` compute admission (`1%` / `1.5%` / `2%` tolerances), FP32/FP64 chunkwise-recurrent parity checks, backward Jacobian causality verification, immutable `FairnessLedger` export, `MDS-6` mechanistic diagnostics, logit/tuned/coda/Jacobian interpretability lenses, `MonitorSuite`, 24 core + 6 extended controlled ablation suites, and 45 deterministic CPU verification labs.
+  - **Interoperability, Signed Gym & Docs**: Safe `safetensors` / `weights_only=True` serialization (`ModularLM.save_pretrained` / `from_pretrained`), deterministic `ModularLM.generate(...)`, zero-dependency `MicroLMEvalAdapter` (`lm-evaluation-harness`) & HuggingFace config export, non-root Signed Research Gym (`8` MCP/HTTP tools), runnable `examples/` (`01..06`), `benchmarks/`, Starlight bilingual documentation (`/docs/`), and Zod-validated interactive web Workbench.
+- **Next Milestones (`v0.2+`)**:
+  - Populate open `T1-Bridge`, `T2-50B`, and `T3` (`10²⁰` FLOPs) scaling cells via reproducible multi-node GPU/TPU runs (`status: "open"`, never extrapolated from `T0-v2` micro-CPU checks).
+  - Expand optional CUDA/Triton/TPU accelerated linear & sparse kernel backends while preserving FP64/FP32 parity gates.
+  - Preregistered multi-scale scaling forecasts under `evidence/forecasts/`.

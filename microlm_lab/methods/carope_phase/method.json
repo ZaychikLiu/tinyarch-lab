@@ -1,0 +1,11 @@
+{
+  "name": "carope_phase",
+  "family": "baseline",
+  "title": "Context-aware Rotary Position Embedding",
+  "options": {},
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Context-aware Rotary Position Embedding",
+    "url": "https://arxiv.org/abs/2507.23083"
+  }
+}

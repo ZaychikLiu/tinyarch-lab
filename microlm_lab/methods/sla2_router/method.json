@@ -1,0 +1,16 @@
+{
+  "name": "sla2_router",
+  "family": "hybrid",
+  "title": "SLA2 Sparse-Linear Router with QAT",
+  "options": {
+    "sparse_block_size": 4,
+    "sparse_topk": 2,
+    "qat_bits": 8,
+    "router_temp": 1.0
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "SLA2: Sparse-Linear Attention with Learnable Router and QAT",
+    "url": "https://arxiv.org/abs/2602.12675"
+  }
+}

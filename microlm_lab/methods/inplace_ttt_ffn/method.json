@@ -1,0 +1,14 @@
+{
+  "name": "inplace_ttt_ffn",
+  "family": "linear",
+  "title": "In-Place Test-Time Training FFN",
+  "options": {
+    "inner_lr": 0.1,
+    "chunk_size": 2
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "In-Place Test-Time Training",
+    "url": "https://arxiv.org/abs/2604.06169"
+  }
+}

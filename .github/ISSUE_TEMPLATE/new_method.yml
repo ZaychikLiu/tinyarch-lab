@@ -1,0 +1,44 @@
+name: Propose a Method / Plugin
+description: Propose a new sequence mixer, residual highway, optimizer, or drop-in method.json plugin.
+title: "[Method] "
+labels: ["method"]
+body:
+  - type: input
+    id: method_name
+    attributes:
+      label: Method Identifier
+      placeholder: "e.g. my_sparse_mixer"
+    validations:
+      required: true
+  - type: input
+    id: paper
+    attributes:
+      label: Primary Reference (arXiv ID or Public URL)
+      placeholder: "https://arxiv.org/abs/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: integration
+    attributes:
+      label: Integration Surface
+      options:
+        - Drop-in plugin under microlm_lab/methods/<name>/ (recommended)
+        - Core preset & axis option
+        - Optimizer / Precision strategy
+    validations:
+      required: true
+  - type: textarea
+    id: mechanism
+    attributes:
+      label: Core Mechanism & State/KV Accounting
+      description: Summarize the state update, KV/recurrent footprint, and any multi-stage training assumptions.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Verification Checklist
+      options:
+        - label: Passes FakeTensor cost audit with zero unknown_ops
+        - label: Matches FP32 chunkwise vs recurrent parity (< 1e-4) where applicable
+        - label: Verified deterministic forward/backward gradients and causality

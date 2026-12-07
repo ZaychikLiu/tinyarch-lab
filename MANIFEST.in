@@ -1,0 +1,6 @@
+include LICENSE
+include THIRD_PARTY_NOTICES.md
+include CHANGELOG.md
+include CITATION.cff
+include README.md
+include README.zh-CN.md

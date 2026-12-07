@@ -1,0 +1,19 @@
+{
+  "name": "benice_kv_share",
+  "family": "looped",
+  "title": "BeNice! KV sharing",
+  "options": {
+    "repeats": 3,
+    "gamma": 0.01,
+    "stochastic_depth": false,
+    "depth_seed": 0
+  },
+  "config_fields": {
+    "repeats": "loop_repeats"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "BeNice! Closing Looping’s Inference-Memory Gap via KV-Sharing",
+    "url": "https://arxiv.org/abs/2610.31633"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "memory_caching_rnn",
+  "family": "memory",
+  "title": "Memory Caching RNN",
+  "options": {
+    "snapshot_stride": 2,
+    "max_snapshots": 8,
+    "retrieval": "gated",
+    "top_k": 2
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Memory Caching: RNNs with Growing Memory",
+    "url": "https://arxiv.org/abs/2602.24281"
+  }
+}

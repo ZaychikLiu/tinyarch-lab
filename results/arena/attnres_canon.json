@@ -1,0 +1,51 @@
+{
+  "artifacts": {
+    "audit": "results/methods/index.json",
+    "code": "microlm_lab/methods/attnres_canon_abcd/",
+    "config": "results/methods/index.json",
+    "result": "website/src/data/benchmark_data.json"
+  },
+  "candidatesTrained": 1,
+  "cpuHours": null,
+  "designCaveat": "T0-v2 micro-CPU synthetic measurement (not cluster pretraining parity). Human involvement is conservatively disclosed as L3.",
+  "formalAttempts": 3,
+  "frameworks": [
+    "MicroLM Lab"
+  ],
+  "gpuHours": null,
+  "humanInvolvement": "L3",
+  "humanInvolvementLevels": {
+    "L0": "No intervention",
+    "L1": "Task specification",
+    "L2": "Guided iteration",
+    "L3": "Direct implementation or unrecorded historical involvement"
+  },
+  "id": "attnres_canon_abcd",
+  "internetUsed": false,
+  "llms": [],
+  "methodId": "attnres_canon_abcd",
+  "modelHash": "99a1daba4e4ac3ad",
+  "noveltySummary": "Grouped block attention over depth with causal Canon A/B/C/D filters.",
+  "protocolHash": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
+  "record_fingerprint": "223c8b1d3b9bd65d08cc628f22888048ceda2194bbd5347a4221a76ff40b3451",
+  "researchers": [],
+  "runIds": [
+    "t0_v2_attnres_canon_abcd"
+  ],
+  "schema": "microlm-lab-arena-card-v2",
+  "selectionSignal": "t0_v2_isoflop_crn",
+  "status": "t0-verified",
+  "tier": "T0-v2",
+  "title": "Attnres Canon Abcd",
+  "track": "dense",
+  "verification": "t0-measured",
+  "verificationMetrics": {
+    "dev_bpb": 2.16922,
+    "fairness_badge": "WITHIN_NOISE",
+    "flops_per_token": 526113.6666666667,
+    "induction_acc": 0.130208,
+    "mds6_composite": 0.251306,
+    "mqar_acc": 0.138889,
+    "params_total": 45896
+  }
+}

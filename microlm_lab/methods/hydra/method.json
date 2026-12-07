@@ -1,0 +1,16 @@
+{
+  "name": "hydra",
+  "family": "residual",
+  "title": "Hydra",
+  "options": {
+    "experts": 0
+  },
+  "config_fields": {
+    "experts": "moe_num_experts"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Full AttnRes with Canon A-D, Depth N-gram Hash Memory, and Shared Canon-D MoE",
+    "url": "https://arxiv.org/abs/2512.17351"
+  }
+}

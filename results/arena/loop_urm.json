@@ -1,0 +1,44 @@
+{
+  "artifacts": {
+    "audit": "results/methods/index.json",
+    "code": "microlm_lab/models/lm.py",
+    "config": "results/methods/index.json",
+    "result": null
+  },
+  "candidatesTrained": 0,
+  "cpuHours": null,
+  "designCaveat": "Cost verification only. No training run or development score is claimed for this configuration. Human involvement is conservatively disclosed as L3; historical authorship and resource time are unrecorded.",
+  "formalAttempts": 0,
+  "frameworks": [
+    "MicroLM Lab"
+  ],
+  "gpuHours": null,
+  "humanInvolvement": "L3",
+  "humanInvolvementLevels": {
+    "L0": "No intervention",
+    "L1": "Task specification",
+    "L2": "Guided iteration",
+    "L3": "Direct implementation or unrecorded historical involvement"
+  },
+  "id": "loop_urm",
+  "internetUsed": false,
+  "llms": [],
+  "methodId": "loop_urm",
+  "modelHash": "833515bcfb25bad1",
+  "noveltySummary": "Native executable mechanism with independently traced forward/backward and optimizer cost.",
+  "protocolHash": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
+  "record_fingerprint": "c8a2cad877006e736f975533390b015b440f9499d86ba77f0b67f2e2d02d903b",
+  "researchers": [],
+  "runIds": [],
+  "schema": "microlm-lab-arena-card-v1",
+  "selectionSignal": "none",
+  "status": "cost-audited",
+  "tier": "T0",
+  "title": "Loop Urm",
+  "verification": "cost-only",
+  "verificationMetrics": {
+    "dev_bpb": null,
+    "flops_per_token": 27758157.359375,
+    "params_total": 777088
+  }
+}

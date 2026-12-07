@@ -1,0 +1,44 @@
+---
+title: MicroLM Lab — 独立轻量级大模型架构研究实验台
+description: 面向小尺度大模型架构组合、受控变量消融与等算力（Iso-FLOP）核算的独立净室 PyTorch 实验台，覆盖 298 核心预设、47 个插件（共 329 项注册预设）、41 核心 + 21 前沿优化器、24 + 6 组消融、45 + 13 项数值验证实验与 16 套硬件配置。
+template: splash
+hero:
+  title: MicroLM Lab
+  tagline: 面向小尺度大模型架构组合、受控变量消融与等算力（Iso-FLOP）核算的独立净室 PyTorch 实验台 · 覆盖 298 个核心预设、47 个插件（共 329 项注册预设）、41 核心 + 21 前沿优化器、24 + 6 组消融、45 + 13 项验证实验与 16 套硬件配置。
+  image:
+    light: ../../../assets/hero-zh-light.svg
+    dark: ../../../assets/hero-zh-dark.svg
+    alt: MicroLM Lab v0.1 等算力架构实验台
+  actions:
+    - text: 打开交互式实验台
+      link: /microlm-lab/?lang=zh
+      icon: external
+      variant: primary
+    - text: 快速上手
+      link: ./getting-started/quick-start/
+      icon: right-arrow
+      variant: secondary
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+:::note[定位与归属声明]
+**独立研究工程与消融实验台：** `MicroLM Lab` 并非官方模型发布或前沿大模型榜单。仓库内以净室 PyTorch 重新实现的每一项架构机制、优化器与诊断探针，均明确归功于原论文作者及上游开源项目（包括 `Flash Linear Attention`、`nanochat`、`nanogpt`、`OLMo-core`、`TorchTitan`、`LitGPT`、`TransformerLens`、`Megatron-LM` 与 `lm-evaluation-harness`）——详见[方法来源与适配说明](./methods/sources/)与 [`THIRD_PARTY_NOTICES.md`](https://github.com/ZaychikLiu/microlm-lab/blob/main/THIRD_PARTY_NOTICES.md)。内置 `T0-v2`（`d=32`）结果仅用于微型 CPU 健全性与机制对照；跨越 `T1-Bridge`、`T2-50B`、`T3` 与 `Fixed-TPP` 的 `130` 个集群扩展单元均保持 `status: "open"`，绝不外推为大规模预训练结论。
+:::
+
+## 核心工程支柱
+
+<CardGrid>
+  <Card title="闭环算力与数值一致性" icon="approve-check-circle">
+    覆盖 298 个核心预设、47 个插件（共 329 项注册预设）与 62 种优化器（`41` 核心含 `Pion`/`MuonH` + `21` 前沿）：全部绑定单一冻结 SHA-256 `LMConfig`、`FakeTensorMode` 零遗漏算力追踪与 FP32 分块/递归等价门禁（`< 1e-4`）。
+  </Card>
+  <Card title="45 + 13 项验证实验室与 MDS-6" icon="magnifier">
+    包含 24 + 6 组消融实验与 45 + 13 项确定性 CPU 假设验证，配合 `MDS-6` 六维诊断（`microlm-lab-diag-v1`）、分角色权重范数遥测、文档边界隔离及 KV 量化保真度检查。
+  </Card>
+  <Card title="T0-v2 受控对照矩阵 → 开放扩展单元" icon="rocket">
+    严格隔离确定性 T0 / T0-v2（`d=32`）微型 CPU 对照套（`FairnessLedger` 把关的 `110` 条 IsoFLOP 运行，绝不外推集群排名）与 `130` 个 `status: "open"` 的 `T1-Bridge`、`T2-50B`、`T3` 与 `Fixed-TPP` 单元。
+  </Card>
+  <Card title="Arena、RLVR 与签名 Gym" icon="setting">
+    内置 RLVR、PEFT 与 Eagle-3 工具链，配套基于 SQLite 算力账本、AST 安全审查、HMAC-SHA256 证据回执及 L0–L3 人类参与度披露卡的 8 工具受限沙箱。
+  </Card>
+</CardGrid>

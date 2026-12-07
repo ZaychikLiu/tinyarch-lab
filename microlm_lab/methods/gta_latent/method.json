@@ -1,0 +1,11 @@
+{
+  "name": "gta_latent",
+  "family": "kv_friendly",
+  "title": "Grouped-head Latent Attention",
+  "options": {"latent_dim": 0, "latent_groups": 1, "absorbed": true},
+  "layer_multiple": 1,
+  "paper": {
+    "title": "GTA: Grouped-head latenT Attention",
+    "url": "https://arxiv.org/abs/2506.17286"
+  }
+}

@@ -1,0 +1,38 @@
+name: Bug Report
+description: Report a bug in models, cost auditing, parity, runtime training, CLI, or Observatory UI.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Model / Mixer / Macro
+        - Protocol / Cost Audit / Calibration
+        - Runtime / Trainer / Checkpointing
+        - Verification Labs / Ablations
+        - Gym / Sandbox / Checks
+        - Observatory UI / Docs Site
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal Reproduction Command
+      placeholder: |
+        python3 -m microlm_lab audit --preset ...
+        python3 -m pytest -q ...
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed vs Expected Behavior
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment (OS, Python, PyTorch, Device)
+      placeholder: "macOS 15 / Ubuntu 24.04 · Python 3.10 · PyTorch 2.x · CPU / CUDA"

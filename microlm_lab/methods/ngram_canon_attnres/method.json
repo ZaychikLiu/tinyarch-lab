@@ -1,0 +1,18 @@
+{
+  "name": "ngram_canon_attnres",
+  "family": "residual",
+  "title": "N-gram Canon AttnRes",
+  "options": {
+    "gain": 0.1,
+    "logit_softcap": 15.0
+  },
+  "config_fields": {
+    "gain": "ngram_gain",
+    "logit_softcap": "logit_softcap"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "N-gram Canon AttnRes: Signed Bigram Memory with Full AttnRes and Canon Taps",
+    "url": "https://arxiv.org/abs/2512.17351"
+  }
+}

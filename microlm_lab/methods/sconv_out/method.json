@@ -1,0 +1,15 @@
+{
+  "name": "sconv_out",
+  "family": "others",
+  "title": "Static ShortConv Out",
+  "options": {
+    "kernel_size": 4
+  },
+  "config_fields": {
+    "kernel_size": "conv_kernel_size"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Inkling: Static Short Convolutions on Keys, Values, and Block Outputs"
+  }
+}

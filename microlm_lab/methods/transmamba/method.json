@@ -1,0 +1,15 @@
+{
+  "name": "transmamba",
+  "family": "hybrid",
+  "title": "TransMamba",
+  "options": {
+    "transpoint_frac": 0.5,
+    "transpoint_idx": -1,
+    "layerwise": false
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "TransMamba: A Sequence-Level Hybrid Transformer-Mamba Language Model",
+    "url": "https://arxiv.org/abs/2503.24067"
+  }
+}

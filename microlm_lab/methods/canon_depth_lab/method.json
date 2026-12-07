@@ -1,0 +1,20 @@
+{
+  "name": "canon_depth_lab",
+  "family": "residual",
+  "title": "Gated AttnRes-Canon",
+  "options": {
+    "depth_heads": 2,
+    "granularity": "sublayer",
+    "zero_init_gate": true
+  },
+  "config_fields": {
+    "depth_heads": "attnres_depth_heads",
+    "granularity": "attnres_granularity",
+    "zero_init_gate": "attn_head_gate_zero_init"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Gated AttnRes-Canon: Multi-Head Depth Attention with Canon A-D and Headwise Gates",
+    "url": "https://arxiv.org/abs/2603.15031"
+  }
+}

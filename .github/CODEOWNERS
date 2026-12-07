@@ -1,0 +1,12 @@
+# Protect immutable protocol, security, CI, and scaling contracts
+/microlm_lab/protocol/                @ZaychikLiu
+/microlm_lab/checks/                  @ZaychikLiu
+/microlm_lab/gym/                     @ZaychikLiu
+/microlm_lab/runtime/checkpoint.py    @ZaychikLiu
+/configs/scaling/               @ZaychikLiu
+/results/runs/                  @ZaychikLiu
+/evidence/                      @ZaychikLiu
+/.github/                       @ZaychikLiu
+/pyproject.toml                 @ZaychikLiu
+/CITATION.cff                   @ZaychikLiu
+/THIRD_PARTY_NOTICES.md         @ZaychikLiu

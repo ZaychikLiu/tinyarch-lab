@@ -1,0 +1,17 @@
+{
+  "name": "tnt_atlas_memory",
+  "family": "memory",
+  "title": "TNT-ATLAS Two-Stage Omega Memory",
+  "options": {
+    "chunk_size": 4,
+    "omega_window": 2,
+    "ns_iters": 3,
+    "poly_degree": 2,
+    "inner_lr": 0.1
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "TNT & ATLAS: Two-Stage Chunk-Reset Global Memory with Omega-Window Newton-Schulz Updates",
+    "url": "https://arxiv.org/abs/2511.07343"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "vattention_verified",
+  "family": "sparse",
+  "title": "vAttention · Verified Sparse Attention",
+  "layer_multiple": 1,
+  "options": {
+    "heavy_k": 2,
+    "eps": 0.5,
+    "delta": 0.1,
+    "sample_seed": 0
+  },
+  "paper": {
+    "title": "vAttention: Verified Sparse Attention",
+    "url": "https://arxiv.org/abs/2510.05688"
+  }
+}

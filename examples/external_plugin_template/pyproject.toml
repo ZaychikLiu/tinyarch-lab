@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "microlm-lab-demo-plugin"
+version = "0.1.0"
+description = "Reference external PEP 621 plugin package for MicroLM Lab."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["microlm-lab>=0.1.0"]
+
+[project.entry-points."microlm_lab.methods"]
+demo_rms_residual = "microlm_demo_plugin.demo_rms_residual"
+
+[tool.setuptools.packages.find]
+include = ["microlm_demo_plugin*"]
+
+[tool.setuptools.package-data]
+"microlm_demo_plugin" = ["*/method.json"]

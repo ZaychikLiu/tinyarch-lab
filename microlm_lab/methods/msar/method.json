@@ -1,0 +1,16 @@
+{
+  "name": "msar",
+  "family": "residual",
+  "title": "Multi-Stream Attention Residuals (MSAR)",
+  "options": {
+    "block_size_layers": 3
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Multi-Stream Attention Residuals",
+    "url": "https://arxiv.org/abs/2610.13630"
+  },
+  "config_fields": {
+    "block_size_layers": "msar_block_size_layers"
+  }
+}

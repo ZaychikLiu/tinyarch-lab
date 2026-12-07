@@ -1,0 +1,51 @@
+{
+  "artifacts": {
+    "audit": "results/methods/index.json",
+    "code": "microlm_lab/models/lm.py",
+    "config": "results/methods/index.json",
+    "result": "website/src/data/benchmark_data.json"
+  },
+  "candidatesTrained": 1,
+  "cpuHours": null,
+  "designCaveat": "T0-v2 micro-CPU synthetic measurement (not cluster pretraining parity). Human involvement is conservatively disclosed as L3.",
+  "formalAttempts": 3,
+  "frameworks": [
+    "MicroLM Lab"
+  ],
+  "gpuHours": null,
+  "humanInvolvement": "L3",
+  "humanInvolvementLevels": {
+    "L0": "No intervention",
+    "L1": "Task specification",
+    "L2": "Guided iteration",
+    "L3": "Direct implementation or unrecorded historical involvement"
+  },
+  "id": "loop_circle",
+  "internetUsed": false,
+  "llms": [],
+  "methodId": "loop_circle",
+  "modelHash": "1177ea6007a319ee",
+  "noveltySummary": "Cyclic layer-order ring recurrence with delta-magnitude halting gates.",
+  "protocolHash": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
+  "record_fingerprint": "36dc573fe673af4b90f137cbfcf4272c4b252f8da05f36be663f666229beb857",
+  "researchers": [],
+  "runIds": [
+    "t0_v2_loop_circle"
+  ],
+  "schema": "microlm-lab-arena-card-v2",
+  "selectionSignal": "t0_v2_isoflop_crn",
+  "status": "t0-verified",
+  "tier": "T0-v2",
+  "title": "Loop Circle",
+  "track": "dense",
+  "verification": "t0-measured",
+  "verificationMetrics": {
+    "dev_bpb": 2.85865,
+    "fairness_badge": "WITHIN_NOISE",
+    "flops_per_token": 523927.48828125,
+    "induction_acc": 0.09375,
+    "mds6_composite": 0.232358,
+    "mqar_acc": 0.100694,
+    "params_total": 17809
+  }
+}

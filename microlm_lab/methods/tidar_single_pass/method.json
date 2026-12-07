@@ -1,0 +1,14 @@
+{
+  "name": "tidar_single_pass",
+  "family": "hybrid",
+  "title": "TiDAR Single-Pass Think-in-Diffusion Talk-in-AR",
+  "options": {
+    "draft_len": 4,
+    "diff_loss_weight": 0.5
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "TiDAR: Think in Diffusion, Talk in Autoregression",
+    "url": "https://arxiv.org/abs/2511.08923"
+  }
+}

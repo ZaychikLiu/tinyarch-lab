@@ -1,0 +1,17 @@
+{
+  "name": "cubit_kernel",
+  "family": "linear",
+  "title": "Cubit Kernel Ridge Attention",
+  "options": {
+    "kernel": "rbf",
+    "bandwidth": 1.0,
+    "ridge": 0.1,
+    "rescale_min": 0.5,
+    "rescale_max": 1.5
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Cubit: Token Mixer with Kernel Ridge Regression",
+    "url": "https://arxiv.org/abs/2605.06501"
+  }
+}

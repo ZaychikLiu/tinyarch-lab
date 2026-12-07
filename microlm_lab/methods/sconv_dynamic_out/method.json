@@ -1,0 +1,15 @@
+{
+  "name": "sconv_dynamic_out",
+  "family": "others",
+  "title": "Dynamic-KV ShortConv Out",
+  "options": {
+    "kernel_size": 4
+  },
+  "config_fields": {
+    "kernel_size": "conv_kernel_size"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Inkling 2: Dynamic-KV Short Convolutions and Output ShortConv"
+  }
+}

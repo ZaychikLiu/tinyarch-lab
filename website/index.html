@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="theme-color" content="#FAF8F4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0D1117" media="(prefers-color-scheme: dark)" />
+    <title>MicroLM Lab V0.1.0 Workbench · 298 Architectures, 41 Optimizers, 45 Labs</title>
+    <meta
+      name="description"
+      content="MicroLM Lab V0.1.0 Workbench: independent clean-room PyTorch architecture & composition workbench with T0-v2 micro-CPU iso-FLOP baselines across 298 presets, 41 optimizers, 24 ablation suites, 45 diagnostic labs, 47 plugins, and 16-accelerator rooflines."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MicroLM Lab Workbench" />
+    <meta property="og:url" content="https://zaychikliu.github.io/microlm-lab/" />
+    <meta property="og:title" content="MicroLM Lab V0.1.0 Workbench · 298 Architectures, 41 Optimizers, 45 Labs" />
+    <meta
+      property="og:description"
+      content="Independent clean-room PyTorch architecture & composition workbench with T0-v2 micro-CPU iso-FLOP baselines across 298 presets, 41 optimizers, 24 ablation suites, 45 diagnostic labs, 47 plugins, and 16-accelerator rooflines."
+    />
+    <meta property="og:image" content="https://zaychikliu.github.io/microlm-lab/og-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MicroLM Lab V0.1.0 Workbench · 298 Architectures, 41 Optimizers, 45 Labs" />
+    <meta
+      name="twitter:description"
+      content="Independent clean-room PyTorch architecture & composition workbench with T0-v2 micro-CPU iso-FLOP baselines across 298 presets, 41 optimizers, 24 ablation suites, 45 diagnostic labs, 47 plugins, and 16-accelerator rooflines."
+    />
+    <meta name="twitter:image" content="https://zaychikliu.github.io/microlm-lab/og-card.png" />
+    <script>
+      (function () {
+        try {
+          var saved = window.localStorage.getItem('microlm_lab_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'dark' || saved === 'light' ? saved : prefersDark ? 'dark' : 'light';
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

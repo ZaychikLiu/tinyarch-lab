@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 280" width="1280" height="280" role="img" aria-label="MicroLM Lab — 小规模 LLM 架构组合与等算力消融实验台 v0.1">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(242,245,249,0.045)" stroke-width="0.8"/>
+    </pattern>
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="280" rx="16" fill="#0D1117" stroke="rgba(242,245,249,0.14)" stroke-width="1.2"/>
+  <rect width="1280" height="280" rx="16" fill="url(#grid)"/>
+
+  <g transform="translate(40, 38)">
+    <g transform="scale(1.333333)">
+      <rect x="1" y="1" width="34" height="34" rx="8" fill="#DF8E9D" stroke="#C77586" stroke-width="1"/><path d="M18 6v4M18 26v4M6 18h4M26 18h4" stroke="#0D1117" stroke-opacity="0.38" stroke-width="1.35" stroke-linecap="round"/><text x="18" y="21.8" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="-0.4" fill="#0D1117">μL</text>
+    </g>
+
+    <text x="64" y="39" class="sans" font-size="42" font-weight="700" letter-spacing="-0.8" fill="#F2F5F9">MicroLM Lab</text>
+    <text x="2" y="78" class="sans" font-size="18" font-weight="600" fill="#F2F5F9">小规模 LLM 架构组合与等算力消融实验台 · v0.1</text>
+    <text x="2" y="106" class="sans" font-size="13.5" font-weight="500" fill="#93A0B2">独立复现的五轴 PyTorch 架构库、FakeTensor 算力审计与 FP32 一致性实验室。</text>
+
+    <rect x="0" y="150" width="644" height="46" rx="10" fill="#141A22" stroke="rgba(242,245,249,0.14)" stroke-width="1.2"/>
+    <rect x="9" y="159" width="3.5" height="28" rx="1.75" fill="#DF8E9D"/>
+    <text x="24" y="178" class="sans" font-size="12.5" font-weight="600" fill="#F2F5F9"><tspan class="mono" font-weight="700">298</tspan> 核心 · <tspan class="mono" font-weight="700">47</tspan> 插件（<tspan class="mono" font-weight="700">329</tspan> 预设）· <tspan class="mono" font-weight="700">62</tspan> 优化器 · <tspan class="mono" font-weight="700">45+13</tspan> 实验室 · <tspan class="mono" font-weight="700">110</tspan> 运行</text>
+  </g>
+
+  <g transform="translate(716, 24)">
+    <rect x="0" y="0" width="524" height="232" rx="14" fill="#141A22" stroke="rgba(242,245,249,0.14)" stroke-width="1.2"/>
+    <text x="20" y="28" class="sans" font-size="12" font-weight="700" fill="#93A0B2">零权重分配公平评测协议</text>
+    <line x1="20" y1="40" x2="504" y2="40" stroke="rgba(242,245,249,0.14)" stroke-width="1"/>
+
+    <rect x="18" y="58" width="140" height="54" rx="9" fill="#142336" stroke="rgba(105,177,248,0.36)" stroke-width="1.2"/>
+    <text x="88" y="81" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#69B1F8">5-Axis Mixers</text>
+    <text x="88" y="99" text-anchor="middle" class="sans" font-size="11.5" font-weight="500" fill="#93A0B2">SHA-256 LMConfig</text>
+
+    <line x1="158" y1="85" x2="170" y2="85" stroke="rgba(242,245,249,0.34)" stroke-width="1.5"/>
+    <polygon points="168,81 176,85 168,89" fill="rgba(242,245,249,0.34)"/>
+
+    <rect x="176" y="58" width="144" height="54" rx="9" fill="#2A1A22" stroke="rgba(223,142,157,0.40)" stroke-width="1.2"/>
+    <text x="248" y="81" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#DF8E9D">FakeTensor ±1%</text>
+    <text x="248" y="99" text-anchor="middle" class="sans" font-size="11.5" font-weight="500" fill="#93A0B2">0-Miss Cost Ledger</text>
+
+    <line x1="320" y1="85" x2="332" y2="85" stroke="rgba(242,245,249,0.34)" stroke-width="1.5"/>
+    <polygon points="330,81 338,85 330,89" fill="rgba(242,245,249,0.34)"/>
+
+    <rect x="338" y="58" width="168" height="54" rx="9" fill="#122721" stroke="rgba(76,212,170,0.36)" stroke-width="1.2"/>
+    <text x="422" y="81" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#4CD4AA">FP32 Parity &lt; 1e-4</text>
+    <text x="422" y="99" text-anchor="middle" class="sans" font-size="11.5" font-weight="500" fill="#93A0B2">Chunk ≡ Recurrent</text>
+
+    <path d="M 248 112 V 133 H 422 V 112" fill="none" stroke="rgba(242,245,249,0.34)" stroke-width="1.4"/>
+    <path d="M 248 133 H 164 V 150" fill="none" stroke="rgba(242,245,249,0.34)" stroke-width="1.4"/>
+    <polygon points="160,148 164,156 168,148" fill="rgba(242,245,249,0.34)"/>
+
+    <rect x="64" y="156" width="196" height="54" rx="9" fill="#1E1933" stroke="rgba(173,149,250,0.36)" stroke-width="1.2"/>
+    <text x="162" y="179" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#AD95FA">FairnessLedger</text>
+    <text x="162" y="197" text-anchor="middle" class="sans" font-size="11.5" font-weight="500" fill="#93A0B2">CRN · MDS-6 · 公平准入</text>
+
+    <line x1="260" y1="183" x2="278" y2="183" stroke="rgba(242,245,249,0.34)" stroke-width="1.5"/>
+    <polygon points="276,179 284,183 276,187" fill="rgba(242,245,249,0.34)"/>
+
+    <rect x="284" y="156" width="182" height="54" rx="9" fill="#292115" stroke="rgba(232,169,78,0.36)" stroke-width="1.2"/>
+    <text x="375" y="179" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#E8A94E"><tspan class="mono">16</tspan> 硬件屋顶线</text>
+    <text x="375" y="197" text-anchor="middle" class="sans" font-size="11.5" font-weight="500" fill="#93A0B2">KV 内存墙 · 3D+ 并行</text>
+  </g>
+</svg>

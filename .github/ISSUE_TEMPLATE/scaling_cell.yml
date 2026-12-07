@@ -1,0 +1,39 @@
+name: Claim a Scaling Cell
+description: Preregister intent to run an open T1-Bridge, T2-50B, T3 (10^20 FLOPs), or Fixed-TPP scaling cell before launching cluster compute.
+title: "[Scaling] "
+labels: ["scaling"]
+body:
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Scaling Matrix Tier
+      options:
+        - "T1-Bridge (configs/scaling/t1_bridge.json · 24 cells)"
+        - "T2-50B (configs/scaling/t2_50b.json · 10 cells)"
+        - "T3 (configs/scaling/t3.json · 16 cells · 10^20 FLOPs)"
+        - "Fixed-TPP (configs/scaling/fixed_tpp_ladder.json · 80 cells)"
+    validations:
+      required: true
+  - type: input
+    id: cell_id
+    attributes:
+      label: Scaling Cell ID
+      description: Exact cell identifier from the selected matrix under configs/scaling/.
+      placeholder: "e.g. t1_bridge__gdn__85M, dense_gqa, dense_L16, or tpp_20__dense_gqa__125M"
+    validations:
+      required: true
+  - type: input
+    id: protocol
+    attributes:
+      label: Protocol / Schema Identifier
+      description: Protocol or schema tag pinned in the target scaling matrix config.
+      placeholder: "e.g. t1-bridge-real-corpus-v1, microlm-reference-50b-v1, microlm-scale-2k-v1, or microlm-lab-t3-scaling-v1"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Planned Training Setup & Checksum Verification
+      description: Confirm pinned dataset/tokenizer manifests, hardware tier, and planned resume checkpoints (do not include private hostnames or local paths).
+    validations:
+      required: true

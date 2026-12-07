@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-label="MicroLM Lab">
+  <rect x="1" y="1" width="34" height="34" rx="8" fill="#A83650" stroke="#8C2A40" stroke-width="1"/>
+  <path d="M18 6v4M18 26v4M6 18h4M26 18h4" stroke="#FAF8F4" stroke-opacity="0.38" stroke-width="1.35" stroke-linecap="round"/>
+  <text x="18" y="22.4" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="-0.4" fill="#FAF8F4">LM</text>
+</svg>

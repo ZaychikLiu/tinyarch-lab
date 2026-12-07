@@ -1,0 +1,14 @@
+{
+  "name": "simplicial2_attn",
+  "family": "others",
+  "title": "2-Simplicial Trilinear Attention",
+  "options": {
+    "window_1": 8,
+    "window_2": 8
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Fast and Simplex: 2-Simplicial Attention in Triton",
+    "url": "https://arxiv.org/abs/2507.02754"
+  }
+}

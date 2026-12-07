@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.py text diff=python
+*.sh text eol=lf
+Makefile text eol=tab
+*.png binary
+*.ico binary
+*.woff2 binary

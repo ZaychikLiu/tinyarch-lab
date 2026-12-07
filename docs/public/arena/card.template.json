@@ -1,0 +1,46 @@
+{
+  "schema": "microlm-lab-arena-card-v2",
+  "id": "example-method-card",
+  "title": "Human-readable Method Title",
+  "tier": "T0-v2",
+  "status": "t0-verified",
+  "verification": "t0-measured",
+  "track": "dense",
+  "methodId": "my_method_id",
+  "runIds": ["t0_v2_my_method_id"],
+  "modelHash": "<16-hex-or-64-hex-sha256>",
+  "protocolHash": "<16-hex-or-64-hex-sha256>",
+  "humanInvolvement": "L2",
+  "humanInvolvementLevels": {
+    "L0": "No intervention",
+    "L1": "Task specification",
+    "L2": "Guided iteration",
+    "L3": "Direct implementation or unrecorded historical involvement"
+  },
+  "researchers": ["Contributor Name or GitHub Handle"],
+  "llms": ["Model Name & Version"],
+  "frameworks": ["Agent Harness / Framework"],
+  "candidatesTrained": 8,
+  "formalAttempts": 1,
+  "gpuHours": 0.0,
+  "cpuHours": 0.02,
+  "selectionSignal": "t0_v2_isoflop_crn",
+  "internetUsed": false,
+  "noveltySummary": "Concise 1-2 sentence summary of the proposed architectural or optimization mechanism.",
+  "designCaveat": "Candid note on failure boundaries, memory footprint, or synthetic scope.",
+  "verificationMetrics": {
+    "dev_bpb": 2.1,
+    "flops_per_token": 525344.71875,
+    "params_total": 47456,
+    "mqar_acc": 0.15,
+    "induction_acc": 0.14,
+    "mds6_composite": 0.25,
+    "fairness_badge": "ADMITTED"
+  },
+  "artifacts": {
+    "config": "configs/<family>/<method>.json",
+    "audit": "evidence/audits/<run>.json",
+    "result": "results/runs/<run>.json",
+    "code": "microlm_lab/methods/<method>/"
+  }
+}
