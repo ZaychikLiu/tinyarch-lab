@@ -84800,7 +84800,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "e42b08098a59534f6dacc2c67c504591d695aa839dc64f9d7a32381476ca6ee2",
+      "source_fingerprint": "20750a653ba55411d5ac20c4717b9dc250efff0608bbfd856d4773f3263f8cb5",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -219299,6 +219299,6 @@
       "track": "dense"
     }
   ],
-  "record_fingerprint": "974d4dec0c26d46019780ee304e655fa48c0c17bc707cfefb5f8daa7b14d4b05",
+  "record_fingerprint": "7b37a9e8f4d929992ac8d1971058d884bf1cda8ca840b6ec1fce677564dc633f",
   "schema": "tinyarch-lab-method-index-v1"
 }

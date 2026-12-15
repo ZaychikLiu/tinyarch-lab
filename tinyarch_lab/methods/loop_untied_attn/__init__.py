@@ -25,7 +25,7 @@ def config_overrides(config: Any) -> dict[str, Any]:
     )
 
 
-def check(config: LMConfig) -> None:
+def check(config: Any) -> None:
     repeats = config.option("repeats")
     pre = config.option("prelude_layers")
     coda = config.option("coda_layers")
