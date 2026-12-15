@@ -22,7 +22,7 @@ if TYPE_CHECKING:
     from tinyarch_lab.models.serialization import load_pretrained, save_pretrained
     from tinyarch_lab.protocol.compute import audit_model_cost
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 _LAZY_EXPORTS: dict[str, tuple[str, str]] = {
     "LMConfig": ("tinyarch_lab.models.config", "LMConfig"),

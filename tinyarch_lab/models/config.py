@@ -517,6 +517,10 @@ class LMConfig:
     titans_variant: str = "memory"
     rwkv7_full_gates: bool = False
     hnet_dynamic_boundary: bool = False
+    attnres_scale_sqrt_d: bool = False
+    loop_untie_norm1: bool = True
+    loop_untie_norm2: bool = False
+    loop_untie_target: Literal["attn", "ffn_down", "none"] = "attn"
 
     def resolved_layer_mixers(self) -> tuple[str, ...]:
         """Return the concrete mixer type for each transformer layer."""
@@ -595,6 +599,10 @@ class LMConfig:
             "titans_variant": "memory",
             "rwkv7_full_gates": False,
             "hnet_dynamic_boundary": False,
+            "attnres_scale_sqrt_d": False,
+            "loop_untie_norm1": True,
+            "loop_untie_norm2": False,
+            "loop_untie_target": "attn",
         }
         for _k, _def_val in _default_omitted.items():
             if d.get(_k) == _def_val:

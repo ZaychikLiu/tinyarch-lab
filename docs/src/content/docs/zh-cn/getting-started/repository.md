@@ -5,8 +5,8 @@ description: 核心框架、插件、协议、运行时、Gym、检查门禁、�
 
 | 路径 | 职责 |
 |---|---|
-| `tinyarch_lab/models/` | 五轴 `LMConfig`、`ModularLM`、序列混合器、残差连接、MoE、循环深度、记忆、298 核心预设（含插件共 329 项注册预设）与插件加载器 |
-| `tinyarch_lab/methods/` | 零改动即插即用架构插件（`method.json` 清单 + 9 项钩子；内置 47 个插件） |
+| `tinyarch_lab/models/` | 五轴 `LMConfig`、`ModularLM`、序列混合器、残差连接、MoE、循环深度、记忆、298 核心预设（含插件共 330 项注册预设）与插件加载器 |
+| `tinyarch_lab/methods/` | 零改动即插即用架构插件（`method.json` 清单 + 9 项钩子；内置 48 个插件） |
 | `tinyarch_lab/protocol/` | 协议版本、`FakeTensorMode` 算力账本、校准、单方法源码指纹、`FairnessLedger`（`tinyarch-lab-fairness-ledger-v1`）与审计器 |
 | `tinyarch_lab/runtime/` | 站点路径解析、带 SHA-256 校验的原子检查点、JSONL 日志与断点回卷 |
 | `tinyarch_lab/train.py`, `tinyarch_lab/evaluate.py` | 支持 `cpu`/`ddp`/`fsdp2`/`tpu_xla` 的可断点续训引擎与检查点评估 |

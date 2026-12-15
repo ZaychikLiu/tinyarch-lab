@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import contextlib
 import csv
 import importlib.util
 import io
@@ -284,10 +285,13 @@ def test_bench_compile_parity_never_masks_model_bugs_and_fullgraph(
             torch._dynamo.graph_break()
             return {"logits": self.head(hidden)}
 
-    with monkeypatch.context() as ctx:
-        dynamo_cfg = getattr(getattr(torch, "_dynamo", None), "config", None)
-        if dynamo_cfg is not None:
-            ctx.setattr(dynamo_cfg, "disable", False)
+    dynamo_cfg = getattr(getattr(torch, "_dynamo", None), "config", None)
+    dynamo_patch = (
+        dynamo_cfg.patch(disable=False)
+        if dynamo_cfg is not None and hasattr(dynamo_cfg, "patch")
+        else contextlib.nullcontext()
+    )
+    with monkeypatch.context() as ctx, dynamo_patch:
         ctx.setattr(mod, "build_model", lambda cfg: GraphBreakModule(cfg.vocab_size))
         ctx.setattr(
             sys,

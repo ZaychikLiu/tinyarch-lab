@@ -39,6 +39,31 @@ def _should_collect_telemetry(module: nn.Module, x: Tensor) -> bool:
     return x.device.type != "xla" or bool(getattr(module, "_collect_telemetry", False))
 
 
+_XLA_FLASH_READY: bool | None = None
+
+
+def _has_xla_flash_attention() -> bool:
+    global _XLA_FLASH_READY
+    if _XLA_FLASH_READY is None:
+        import importlib.util
+
+        try:
+            _XLA_FLASH_READY = (
+                importlib.util.find_spec("torch_xla.experimental.custom_kernel") is not None
+                and importlib.util.find_spec("jax") is not None
+                and callable(
+                    getattr(
+                        __import__("torch_xla.experimental.custom_kernel", fromlist=["flash_attention"]),
+                        "flash_attention",
+                        None,
+                    )
+                )
+            )
+        except (ImportError, OSError, RuntimeError, ValueError):
+            _XLA_FLASH_READY = False
+    return _XLA_FLASH_READY
+
+
 def _build_qk_norm(config: LMConfig, dim: int) -> nn.Module:
     if getattr(config, "qk_norm_param_free", False):
         return ParamFreeRMSNorm(dim, config.norm_eps)
@@ -816,7 +841,20 @@ class StandardAttentionMixer(nn.Module):
             dropout_p = cfg.dropout if self.training else 0.0
             k_sdpa = k.to(q.dtype) if k.dtype != q.dtype else k
             v_sdpa = v.to(q.dtype) if v.dtype != q.dtype else v
-            if self.mixer_type in {"mha", "gqa", "mqa"} and t == s:
+            if (
+                x.device.type == "xla"
+                and dropout_p == 0.0
+                and t == s
+                and self.mixer_type in {"mha", "gqa", "mqa"}
+                and t >= 128
+                and q.shape[-1] >= 64
+                and q.shape[-1] % 64 == 0
+                and _has_xla_flash_attention()
+            ):
+                from ...backends.tpu_kernels import tpu_splash_attention
+
+                out = tpu_splash_attention(q, k_sdpa, v_sdpa, causal=True)
+            elif self.mixer_type in {"mha", "gqa", "mqa"} and t == s:
                 out = F.scaled_dot_product_attention(q, k_sdpa, v_sdpa, dropout_p=dropout_p, is_causal=True)
             else:
                 row = torch.arange(t, device=x.device) + s - t

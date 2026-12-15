@@ -1,0 +1,514 @@
+{
+  "schema_version": "tinyarch-lab-tpu-studies-v1",
+  "release": "0.2.0",
+  "date": "2026-12-15",
+  "scope_note": "Independent Cloud TPU 2B-token empirical mechanism studies on public open corpora only (FineWeb-Edu, Dolma 3, ClimbMix, DCLM, Atlantic-CC v1.0). Strictly separated from T0-v2 (d=32 CPU sanity suite). All 130 formal scaling matrix cells across T1-Bridge, T2-50B, T3, and Fixed-TPP remain status='open'. Within each study, BPB is compared only on the fixed held-out split and exact byte denominator of that corpus and hardware track.",
+  "formal_scaling_cells": {
+    "t1_bridge": 24,
+    "t2_50b": 10,
+    "t3": 16,
+    "fixed_tpp": 80,
+    "total": 130,
+    "status": "open"
+  },
+  "open_corpora": [
+    "FineWeb-Edu",
+    "Dolma 3",
+    "ClimbMix",
+    "DCLM",
+    "Atlantic-CC v1.0"
+  ],
+  "studies": [
+    {
+      "id": "dense_v5e_dolma3_2b",
+      "title": "Pure Dense 2B-Token Architectural Controls & Scaled BlockAttnRes Causal Fix (Dolma 3)",
+      "hardware": "Cloud TPU v5e",
+      "precision": "bf16",
+      "training_schedule": {
+        "steps": 7629,
+        "batch_size": 32,
+        "grad_accum": 4,
+        "notes": "attnres MHAR4 and K3+UntiedAttn+MHAR4 runs used (bs=16, ga=8) to match global batch while staying within v5e HBM."
+      },
+      "corpus": "Dolma 3",
+      "heldout_eval": {
+        "tokens": 9961472,
+        "bytes": 40892522,
+        "metric": "heldout_bpb"
+      },
+      "runs": [
+        {
+          "variant": "Dense L12 + Scaled BlockAttnRes (H=1, scale_sqrt_d=True)",
+          "feature": "attnres_scale_sqrt_d",
+          "seeds": {
+            "47": 1.012694,
+            "48": 1.012718
+          },
+          "mean_bpb": 1.012706,
+          "seed_spread_mbpb": 0.024,
+          "delta_vs_dense_l12_mbpb": -20.23,
+          "mfu_range": [0.2569, 0.2699],
+          "tok_per_sec_range": [223300, 231700]
+        },
+        {
+          "variant": "Dense K3 + UntiedAttn + MHAR4 (H=4)",
+          "feature": "loop_untied_attn",
+          "micro_batch_override": "bs=16, ga=8",
+          "params_millions": 140.23,
+          "seeds": {
+            "47": 1.014746,
+            "48": 1.013823
+          },
+          "mean_bpb": 1.014285,
+          "seed_spread_mbpb": 0.923,
+          "delta_vs_dense_l12_mbpb": -18.65,
+          "mfu_range": [0.1171, 0.1456],
+          "tok_per_sec_range": [80600, 100100]
+        },
+        {
+          "variant": "Dense K3 + UntiedAttn + GV (Gate + VRes)",
+          "feature": "loop_untied_attn",
+          "params_millions": 140.35,
+          "seeds": {
+            "47": 1.014687,
+            "48": 1.015026
+          },
+          "mean_bpb": 1.014857,
+          "seed_spread_mbpb": 0.339,
+          "delta_vs_dense_l12_mbpb": -18.08,
+          "mfu_range": [0.168, 0.188],
+          "tok_per_sec_range": [115800, 129300]
+        },
+        {
+          "variant": "Dense L12 + MHAR4 (H=4)",
+          "micro_batch_override": "bs=16, ga=8",
+          "params_millions": 152.80,
+          "seeds": {
+            "47": 1.017924,
+            "48": 1.015409
+          },
+          "mean_bpb": 1.016667,
+          "delta_vs_dense_l12_mbpb": -16.27,
+          "mfu_range": [0.126, 0.158]
+        },
+        {
+          "variant": "Dense L16 (16 physical layers)",
+          "params_millions": 177.96,
+          "seeds": {
+            "47": 1.018471,
+            "48": 1.019529
+          },
+          "mean_bpb": 1.019000,
+          "delta_vs_dense_l12_mbpb": -13.94,
+          "mfu_range": [0.303, 0.337]
+        },
+        {
+          "variant": "Dense L12 + VRes",
+          "params_millions": 152.79,
+          "seeds": {
+            "47": 1.020199,
+            "48": 1.019407
+          },
+          "mean_bpb": 1.019803,
+          "delta_vs_dense_l12_mbpb": -13.14,
+          "mfu_range": [0.322, 0.323]
+        },
+        {
+          "variant": "Dense K3 + MHAR4 (H=4)",
+          "micro_batch_override": "bs=16, ga=8",
+          "params_millions": 127.64,
+          "seeds": {
+            "47": 1.019536,
+            "48": 1.020972
+          },
+          "mean_bpb": 1.020254,
+          "seed_spread_mbpb": 1.436,
+          "delta_vs_dense_l12_mbpb": -12.68,
+          "mfu_range": [0.1304, 0.1315]
+        },
+        {
+          "variant": "Dense L12 + GV (Gate + VRes)",
+          "params_millions": 152.86,
+          "seeds": {
+            "47": 1.020063,
+            "48": 1.021636
+          },
+          "mean_bpb": 1.020850,
+          "delta_vs_dense_l12_mbpb": -12.09,
+          "mfu_range": [0.297, 0.335]
+        },
+        {
+          "variant": "Dense L12 + BlockAttnRes (H=1, unscaled)",
+          "seeds": {
+            "47": 1.021533
+          },
+          "mean_bpb": 1.021533,
+          "delta_vs_dense_l12_mbpb": -11.41,
+          "mfu_range": [0.259, 0.261]
+        },
+        {
+          "variant": "Dense K3 + GV (Gate + VRes)",
+          "params_millions": 127.69,
+          "seeds": {
+            "47": 1.023322,
+            "48": 1.022318
+          },
+          "mean_bpb": 1.022820,
+          "delta_vs_dense_l12_mbpb": -10.12,
+          "mfu_range": [0.220, 0.250]
+        },
+        {
+          "variant": "Dense K3 + UntiedAttn",
+          "feature": "loop_untied_attn",
+          "params_millions": 140.21,
+          "seeds": {
+            "47": 1.025078,
+            "48": 1.025474
+          },
+          "mean_bpb": 1.025276,
+          "seed_spread_mbpb": 0.396,
+          "delta_vs_dense_l12_mbpb": -7.66,
+          "mfu_range": [0.2804]
+        },
+        {
+          "variant": "Dense K3 + UntiedAttn (norm1 shared baseline)",
+          "feature": "loop_untied_attn (loop_untie_norm1=False)",
+          "params_millions": 140.20,
+          "seeds": {
+            "47": 1.024883,
+            "48": 1.025718
+          },
+          "mean_bpb": 1.025300,
+          "delta_vs_dense_l12_mbpb": -7.64,
+          "mfu_range": [0.3251]
+        },
+        {
+          "variant": "Dense L12 + XSA",
+          "seeds": {
+            "47": 1.030271
+          },
+          "mean_bpb": 1.030271,
+          "delta_vs_dense_l12_mbpb": -2.67,
+          "mfu_range": [0.321, 0.344]
+        },
+        {
+          "variant": "Dense L12 (12-layer anchor)",
+          "params_millions": 152.79,
+          "seeds": {
+            "47": 1.033188,
+            "48": 1.032688
+          },
+          "mean_bpb": 1.032938,
+          "delta_vs_dense_l12_mbpb": 0.0,
+          "mfu_range": [0.3510]
+        },
+        {
+          "variant": "Dense K3 (4-layer x 3 loops)",
+          "params_millions": 127.61,
+          "seeds": {
+            "47": 1.033378,
+            "48": 1.034645
+          },
+          "mean_bpb": 1.034012,
+          "delta_vs_dense_l12_mbpb": 1.07,
+          "mfu_range": [0.349, 0.354]
+        },
+        {
+          "variant": "Dense L12 + CED (upper-half KV sharing)",
+          "seeds": {
+            "47": 1.037192
+          },
+          "mean_bpb": 1.037192,
+          "delta_vs_dense_l12_mbpb": 4.25
+        },
+        {
+          "variant": "Dense L12 + CLA (adjacent KV sharing)",
+          "seeds": {
+            "47": 1.042790
+          },
+          "mean_bpb": 1.042790,
+          "delta_vs_dense_l12_mbpb": 9.85,
+          "mfu_range": [0.3493]
+        }
+      ]
+    },
+    {
+      "id": "dense_v5e_fineweb_edu_2b",
+      "title": "Pure Dense 2B-Token Architectural Controls (FineWeb-Edu)",
+      "hardware": "Cloud TPU v5e",
+      "precision": "bf16",
+      "training_schedule": {
+        "steps": 7629,
+        "batch_size": 32,
+        "grad_accum": 4
+      },
+      "corpus": "FineWeb-Edu",
+      "heldout_eval": {
+        "tokens": 8126464,
+        "bytes": 37472620,
+        "metric": "heldout_bpb"
+      },
+      "runs": [
+        {
+          "variant": "Dense L16",
+          "seeds": {
+            "47": 0.945225
+          },
+          "delta_vs_dense_l12_mbpb": -13.70
+        },
+        {
+          "variant": "Dense L12 + MHAR4",
+          "seeds": {
+            "47": 0.946039
+          },
+          "delta_vs_dense_l12_mbpb": -12.88
+        },
+        {
+          "variant": "Dense K3 + GV",
+          "seeds": {
+            "47": 0.950493
+          },
+          "delta_vs_dense_l12_mbpb": -8.43
+        },
+        {
+          "variant": "Dense L12 + GV",
+          "seeds": {
+            "47": 0.951751
+          },
+          "delta_vs_dense_l12_mbpb": -7.17
+        },
+        {
+          "variant": "Dense L12 + VRes",
+          "seeds": {
+            "47": 0.952217
+          },
+          "delta_vs_dense_l12_mbpb": -6.70
+        },
+        {
+          "variant": "Dense L12 + BlockAttnRes (H=1, unscaled)",
+          "seeds": {
+            "47": 0.952785
+          },
+          "delta_vs_dense_l12_mbpb": -6.14
+        },
+        {
+          "variant": "Dense K3 + UntiedAttn",
+          "feature": "loop_untied_attn",
+          "seeds": {
+            "47": 0.953497,
+            "48": 0.954101
+          },
+          "mean_bpb": 0.953799,
+          "seed_spread_mbpb": 0.604,
+          "delta_vs_dense_l12_mbpb": -5.12
+        },
+        {
+          "variant": "Dense L12 (anchor)",
+          "seeds": {
+            "47": 0.958920
+          },
+          "delta_vs_dense_l12_mbpb": 0.0
+        },
+        {
+          "variant": "Dense K3",
+          "seeds": {
+            "47": 0.959004
+          },
+          "delta_vs_dense_l12_mbpb": 0.08
+        },
+        {
+          "variant": "Dense L12 + CED",
+          "seeds": {
+            "47": 0.962567
+          },
+          "delta_vs_dense_l12_mbpb": 3.65
+        },
+        {
+          "variant": "Dense L12 + CLA",
+          "seeds": {
+            "47": 0.968461
+          },
+          "delta_vs_dense_l12_mbpb": 9.54
+        }
+      ]
+    },
+    {
+      "id": "moe_v5p_open_corpora_sensitivity_2b",
+      "title": "Corpus Sensitivity & Multi-Seed Variance in MoE 2B Pretraining (5 Open Corpora)",
+      "hardware": "Cloud TPU v5p",
+      "precision": "bf16",
+      "training_schedule": {
+        "steps": 7629,
+        "batch_size": 64,
+        "grad_accum": 2
+      },
+      "corpora": {
+        "FineWeb-Edu": {
+          "heldout_tokens": 8126464,
+          "runs": [
+            { "variant": "Deep (MoE L16)", "seeds": { "42": 0.954993, "43": 0.956223 } },
+            { "variant": "Deep + BlockAttnRes (H=1, unscaled)", "seeds": { "42": 0.948456, "43": 0.950073 }, "paired_delta_mbpb": { "42": -6.54, "43": -6.15 } },
+            { "variant": "Deep + MHAR4 (H=4)", "seeds": { "42": 0.944162, "43": 0.943780 }, "paired_delta_mbpb": { "42": -10.83, "43": -12.44 } },
+            { "variant": "Deep + XSA", "seeds": { "42": 0.954460, "43": 0.954583 }, "paired_delta_mbpb": { "42": -0.53, "43": -1.64 } },
+            { "variant": "Loop K3", "seeds": { "42": 0.952110 }, "paired_delta_mbpb": { "42": -2.88 } },
+            { "variant": "Loop K3 + GV", "seeds": { "42": 0.944542 }, "paired_delta_mbpb": { "42": -10.45 } }
+          ]
+        },
+        "ClimbMix": {
+          "heldout_tokens": 9961472,
+          "runs": [
+            { "variant": "Deep (MoE L16)", "seeds": { "42": 0.907159, "43": 0.906057, "44": 0.907073 } },
+            { "variant": "Deep + BlockAttnRes (H=1, unscaled)", "seeds": { "42": 0.907872, "43": 0.901477, "44": 0.900773 }, "paired_delta_mbpb": { "42": 0.71, "43": -4.58, "44": -6.30 }, "note": "Bimodal seed instability without sqrt(d) scaling (spread 7.01 mBPB)" },
+            { "variant": "Deep + MHAR4 (H=4)", "seeds": { "42": 0.893252, "43": 0.892791, "44": 0.895048 }, "paired_delta_mbpb": { "42": -13.91, "43": -13.27, "44": -12.03 } },
+            { "variant": "Deep + VRes", "seeds": { "42": 0.899478, "43": 0.899718 }, "paired_delta_mbpb": { "42": -7.68, "43": -6.34 } },
+            { "variant": "Deep + XSA", "seeds": { "42": 0.903993, "43": 0.904450 }, "paired_delta_mbpb": { "42": -3.17, "43": -1.61 } },
+            { "variant": "Loop K3 + GV", "seeds": { "42": 0.895966, "43": 0.896158 }, "paired_delta_mbpb": { "42": -11.19, "43": -9.90 } }
+          ]
+        },
+        "DCLM": {
+          "heldout_tokens": 9961472,
+          "runs": [
+            { "variant": "Deep (MoE L16)", "seeds": { "42": 1.112601, "43": 1.113050 } },
+            { "variant": "Deep + BlockAttnRes (H=1, unscaled)", "seeds": { "42": 1.109047, "43": 1.104746 }, "paired_delta_mbpb": { "42": -3.55, "43": -8.30 } },
+            { "variant": "Deep + MHAR4 (H=4)", "seeds": { "42": 1.099617 }, "paired_delta_mbpb": { "42": -12.98 } },
+            { "variant": "Deep + XSA", "seeds": { "42": 1.111057, "43": 1.111368 }, "paired_delta_mbpb": { "42": -1.54, "43": -1.68 } },
+            { "variant": "Loop K3", "seeds": { "42": 1.108820, "43": 1.108544 }, "paired_delta_mbpb": { "42": -3.78, "43": -4.51 } },
+            { "variant": "Loop K3 + GV", "seeds": { "42": 1.099478, "43": 1.101134 }, "paired_delta_mbpb": { "42": -13.12, "43": -11.92 } }
+          ]
+        },
+        "Dolma 3": {
+          "heldout_tokens": 9961472,
+          "runs": [
+            { "variant": "Deep (MoE L16)", "seeds": { "42": 1.030137, "43": 1.030275, "44": 1.030582 } },
+            { "variant": "Deep + BlockAttnRes (H=1, unscaled)", "seeds": { "42": 1.037095, "43": 1.023951, "44": 1.020858 }, "paired_delta_mbpb": { "42": 6.96, "43": -6.32, "44": -9.72 }, "note": "Strong bimodal variance without sqrt(d) scaling (spread 16.68 mBPB)" },
+            { "variant": "Deep + MHAR4 (H=4)", "seeds": { "42": 1.013988, "43": 1.013965, "44": 1.013991 }, "paired_delta_mbpb": { "42": -16.15, "43": -16.31, "44": -16.59 } },
+            { "variant": "Deep + VRes", "seeds": { "42": 1.016845, "43": 1.016602 }, "paired_delta_mbpb": { "42": -13.29, "43": -13.67 } },
+            { "variant": "Deep + XSA", "seeds": { "42": 1.025945, "43": 1.026650 }, "paired_delta_mbpb": { "42": -4.19, "43": -3.63 } },
+            { "variant": "Loop K3", "seeds": { "42": 1.026798, "43": 1.026585 }, "paired_delta_mbpb": { "42": -3.34, "43": -3.69 } },
+            { "variant": "Loop K3 + GV", "seeds": { "42": 1.018158, "43": 1.018508 }, "paired_delta_mbpb": { "42": -11.98, "43": -11.77 } }
+          ]
+        },
+        "Atlantic-CC v1.0": {
+          "heldout_tokens": 9961472,
+          "heldout_bytes": 38500000,
+          "runs": [
+            { "variant": "Deep (MoE L16)", "seeds": { "42": 1.081175, "43": 1.081088 } },
+            { "variant": "Deep + MHAR4 (H=4)", "seeds": { "42": 1.061308 }, "paired_delta_mbpb": { "42": -19.87 }, "mfu": 0.174 },
+            { "variant": "Loop K3 + GV", "seeds": { "42": 1.063796 }, "paired_delta_mbpb": { "42": -17.38 }, "mfu": 0.281 },
+            { "variant": "Deep + BlockAttnRes (H=1, unscaled)", "seeds": { "42": 1.075283, "43": 1.072066 }, "paired_delta_mbpb": { "42": -5.89, "43": -9.02 }, "mfu": [0.184, 0.178] },
+            { "variant": "Loop K3", "seeds": { "42": 1.072646 }, "paired_delta_mbpb": { "42": -8.53 }, "mfu": 0.321 },
+            { "variant": "Deep + CLA", "seeds": { "42": 1.089350 }, "paired_delta_mbpb": { "42": 8.17 }, "mfu": 0.254 }
+          ]
+        }
+      }
+    },
+    {
+      "id": "stratified_probe_dolma3_v2",
+      "title": "Stratified 6-Domain & Synthetic Behavioral Microscope (Dolma 3 Seed-47 Dense Checkpoints)",
+      "eval_mode": "CPU FP32 exact logits (128 stratified windows, 262,144 tokens across 6 Dolma 3 domains with EOT state reset + synthetic probes)",
+      "highlights": [
+        {
+          "variant": "K3 + UntiedAttn + GV",
+          "weighted_bpb": 1.0301,
+          "common_crawl_bpb": 1.0507,
+          "science_pdf_bpb": 0.9435,
+          "code_bpb": 1.0691,
+          "copy_4gram_bpb": 0.1910,
+          "novel_in_ctx_bpb": 1.3996,
+          "pk1280_key0_acc": 0.458,
+          "spam_x_div_to_rep": [0.500, 0.625]
+        },
+        {
+          "variant": "K3 + UntiedAttn + MHAR4",
+          "weighted_bpb": 1.0307,
+          "common_crawl_bpb": 1.0505,
+          "science_pdf_bpb": 0.9458,
+          "code_bpb": 1.0750,
+          "copy_4gram_bpb": 0.1916,
+          "novel_in_ctx_bpb": 1.4019,
+          "pk1280_key0_acc": 0.375,
+          "spam_x_div_to_rep": [0.625, 0.438]
+        },
+        {
+          "variant": "Dense L12 + MHAR4",
+          "weighted_bpb": 1.0334,
+          "common_crawl_bpb": 1.0527,
+          "science_pdf_bpb": 0.9492,
+          "code_bpb": 1.0827,
+          "copy_4gram_bpb": 0.2014,
+          "novel_in_ctx_bpb": 1.3987,
+          "pk1280_key0_acc": 0.333,
+          "spam_x_div_to_rep": [0.625, 0.562]
+        },
+        {
+          "variant": "Dense L12 + VRes",
+          "weighted_bpb": 1.0347,
+          "common_crawl_bpb": 1.0546,
+          "science_pdf_bpb": 0.9499,
+          "code_bpb": 1.0768,
+          "copy_4gram_bpb": 0.1902,
+          "novel_in_ctx_bpb": 1.4036,
+          "pk1280_key0_acc": 0.458,
+          "spam_x_div_to_rep": [0.625, 0.062],
+          "note": "Strongest copy_4gram and code among untied-free L12 variants, but vulnerable to periodic repeat_spam_middle (0.625 -> 0.062)."
+        },
+        {
+          "variant": "K3 + UntiedAttn",
+          "weighted_bpb": 1.0415,
+          "common_crawl_bpb": 1.0614,
+          "science_pdf_bpb": 0.9558,
+          "code_bpb": 1.0858,
+          "copy_4gram_bpb": 0.1946,
+          "novel_in_ctx_bpb": 1.4111,
+          "pk1280_key0_acc": 0.625,
+          "spam_x_div_to_rep": [0.375, 0.438]
+        },
+        {
+          "variant": "Dense L12 + XSA",
+          "weighted_bpb": 1.0447,
+          "common_crawl_bpb": 1.0632,
+          "science_pdf_bpb": 0.9626,
+          "code_bpb": 1.0968,
+          "copy_4gram_bpb": 0.1986,
+          "novel_in_ctx_bpb": 1.4102,
+          "pk1280_key0_acc": 0.458,
+          "spam_x_div_to_rep": [0.688, 0.188]
+        },
+        {
+          "variant": "Dense L12",
+          "weighted_bpb": 1.0475,
+          "common_crawl_bpb": 1.0661,
+          "science_pdf_bpb": 0.9645,
+          "code_bpb": 1.0981,
+          "copy_4gram_bpb": 0.2023,
+          "novel_in_ctx_bpb": 1.4172,
+          "pk1280_key0_acc": 0.292,
+          "spam_x_div_to_rep": [0.312, 0.750]
+        },
+        {
+          "variant": "Dense K3",
+          "weighted_bpb": 1.0496,
+          "common_crawl_bpb": 1.0690,
+          "science_pdf_bpb": 0.9651,
+          "code_bpb": 1.0957,
+          "copy_4gram_bpb": 0.1990,
+          "novel_in_ctx_bpb": 1.4213,
+          "pk1280_key0_acc": 0.333,
+          "spam_x_div_to_rep": [0.625, 0.500]
+        },
+        {
+          "variant": "K3 + r2dgrid (2D-RoPE Grid64)",
+          "weighted_bpb": 1.0505,
+          "common_crawl_bpb": 1.0702,
+          "science_pdf_bpb": 0.9645,
+          "code_bpb": 1.0973,
+          "copy_4gram_bpb": 0.1992,
+          "novel_in_ctx_bpb": 1.4244,
+          "pk1280_key0_acc": 0.625,
+          "spam_x_div_to_rep": [0.750, 0.875],
+          "note": "Maintains spam robustness (0.750 -> 0.875) and high pk1280 retrieval (0.625), with elevated overwrite lock-in (ov2_F=0.250 vs <=0.062 for most baselines)."
+        }
+      ]
+    }
+  ]
+}

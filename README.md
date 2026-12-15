@@ -20,10 +20,10 @@
 </p>
 
 <p>
-<a href="CHANGELOG.md"><img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-A83650?style=flat-square&labelColor=242B35" height="20"></a>&nbsp;
+<a href="CHANGELOG.md"><img alt="Version 0.2.0" src="https://img.shields.io/badge/version-0.2.0-A83650?style=flat-square&labelColor=242B35" height="20"></a>&nbsp;
 <a href="https://github.com/ZaychikLiu/tinyarch-lab/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ZaychikLiu/tinyarch-lab/ci.yml?branch=main&style=flat-square&label=CI&color=157056&labelColor=242B35" height="20"></a>&nbsp;
 <a href="https://zaychikliu.github.io/tinyarch-lab/#benchmarks?sub=leaderboard"><img alt="T0-v2 Runs" src="https://img.shields.io/badge/T0--v2%20Runs-110-1C5B9E?style=flat-square&labelColor=242B35" height="20"></a>&nbsp;
-<a href="https://zaychikliu.github.io/tinyarch-lab/#architectures?sub=atlas"><img alt="Presets" src="https://img.shields.io/badge/Presets-298%20%2B%2047%20Plugins-A83650?style=flat-square&labelColor=242B35" height="20"></a>&nbsp;
+<a href="https://zaychikliu.github.io/tinyarch-lab/#architectures?sub=atlas"><img alt="Presets" src="https://img.shields.io/badge/Presets-298%20%2B%2048%20Plugins-A83650?style=flat-square&labelColor=242B35" height="20"></a>&nbsp;
 <img alt="Python 3.10–3.13" src="https://img.shields.io/badge/Python-3.10--3.13-157056?style=flat-square&labelColor=242B35" height="20">&nbsp;
 <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-525B68?style=flat-square&labelColor=242B35" height="20"></a>
 </p>
@@ -81,7 +81,7 @@ OMP_NUM_THREADS=1 python3 benchmarks/bench_architectures.py --fast --markdown
 
 ## 10-Family Composable Architecture
 
-Every architecture binds a frozen SHA-256 `LMConfig` across 5 orthogonal axes (`mixer`, `pe`, `residual`, `norm`, `ffn`) plus looped depth and memory controls, executed inside `ModularLM` with zero-allocation `FakeTensorMode` cost auditing across **298 core presets**, **47 `method.json` plugins (329 registered presets)**, **41 core + 21 frontier optimizers**, **24 + 6 ablation suites**, **45 + 13 verification labs**, and **16 hardware profiles**.
+Every architecture binds a frozen SHA-256 `LMConfig` across 5 orthogonal axes (`mixer`, `pe`, `residual`, `norm`, `ffn`) plus looped depth and memory controls, executed inside `ModularLM` with zero-allocation `FakeTensorMode` cost auditing across **298 core presets**, **48 `method.json` plugins (330 registered presets)**, **41 core + 21 frontier optimizers**, **24 + 6 ablation suites**, **45 + 13 verification labs**, and **16 hardware profiles**.
 
 <p align="center">
 <picture>
@@ -142,13 +142,28 @@ Every architecture binds a frozen SHA-256 `LMConfig` across 5 orthogonal axes (`
 [Full 110-run T0-v2 reference runs](docs/src/content/docs/results/leaderboard.md) · [Online Docs](https://zaychikliu.github.io/tinyarch-lab/docs/results/leaderboard/) · [Interactive Results](https://zaychikliu.github.io/tinyarch-lab/#benchmarks?sub=leaderboard)
 <!-- /generated:leaderboard -->
 
+## Cloud TPU 2B Empirical Case Studies (`v0.2.0`)
+
+Separate from the synthetic `T0-v2` CPU controls above (while all `130` `T1-Bridge` / `T2-50B` / `T3` / `Fixed-TPP` scaling cells remain `status: "open"`), `v0.2.0` adds curated Cloud TPU `v5e`/`v5p` `2B-token` (`7,629` steps) mechanism studies across **five public open corpora** (`FineWeb-Edu`, `Dolma 3`, `ClimbMix`, `DCLM`, and `Atlantic-CC v1.0`). Selected `Dolma 3` Pure Dense (`v5e`, `bs=32, ga=4`, fixed `9.96M` held-out tokens) results:
+
+| Variant (`Dolma 3` Pure Dense `v5e`) | Seeds `47 / 48` BPB ↓ | Mean BPB ↓ | Δ vs `Dense L12` (mBPB) | `MFU` |
+|---|---:|---:|---:|---:|
+| `Dense L12 + Scaled BlockAttnRes` (`attnres_scale_sqrt_d=True`) | `1.012694 / 1.012718` | **`1.012706`** | **`-20.23`** | `0.257–0.270` |
+| `Dense K3 + UntiedAttn + GV` (`loop_untied_attn`) | `1.014687 / 1.015026` | `1.014857` | `-18.08` | `0.168–0.188` |
+| `Dense L12 + MHAR4` (`H=4`, `bs=16, ga=8`) | `1.017924 / 1.015409` | `1.016667` | `-16.27` | `0.126–0.158` |
+| `Dense L16` (16 physical layers) | `1.018471 / 1.019529` | `1.019000` | `-13.94` | `0.303–0.337` |
+| `Dense L12` (**anchor**) | `1.033188 / 1.032688` | `1.032938` | `0.00` | `~0.351` |
+| `Dense K3` (`4L x 3 loops`) | `1.033378 / 1.034645` | `1.034012` | `+1.07` | `0.349–0.354` |
+
+Cross-corpus `MoE 2B` (`v5p`) controls also show unscaled `BlockAttnRes (H=1)` exhibits strong bimodal seed variance on multi-domain mixes (`+6.96 / -6.32 / -9.72 mBPB` across seeds `42/43/44` on `Dolma 3`), which `attnres_scale_sqrt_d=True` eliminates cleanly (`0.024 mBPB` spread). Full tables and stratified 6-domain behavioral probes: [Cloud TPU 2B Case Studies](docs/src/content/docs/results/tpu-case-studies.md) · [Online Docs](https://zaychikliu.github.io/tinyarch-lab/docs/results/tpu-case-studies/) · [JSON Ledger](results/tpu_studies/v020_tpu_2b_empirical_studies.json).
+
 ## Where TinyArch Lab Fits
 
 TinyArch Lab complements large-scale pretraining engines and downstream eval suites by isolating **5-axis architecture comparisons** under matched `±1%` `FakeTensorMode` FLOPs and FP32 parity gates.
 
 | OSS Project | Primary Role | Where TinyArch Lab Complements & Connects |
 |---|---|---|
-| **TorchTitan** | Native PyTorch 4D pretraining (`FSDP2`, TP/PP/CP/EP) | Compares 298+ non-standard architectures (`GDN`, `KDA`, `mHC`, `LoopLM`, `MLA`, `DSA`) under matched FLOPs before cluster runs |
+| **TorchTitan** | Native PyTorch 4D pretraining (`FSDP2`, TP/PP/CP/EP) | Compares 298+ non-standard architectures (`GDN`, `KDA`, `mHC`, `LoopLM`, `MLA`, `DSA`, + 48 plugins) under matched FLOPs before cluster runs |
 | **OLMo-core** | End-to-end open pretraining & immutable manifests | Isolates single-axis ablations (`24 + 6` suites) and `45 + 13` falsification labs prior to multi-node training |
 | **LitGPT** | Clean Python API, checkpoints & fine-tuning CLI | Ships clean-room `safetensors` + SHA-256 verification and zero-alloc `FakeTensorMode` op-level cost audits |
 | **`lm-evaluation-harness`** | Standardized downstream evaluation benchmarks | Exposes `TinyArchEvalAdapter` (`loglikelihood`, `loglikelihood_rolling`, `generate_until`) and `[project.entry-points."tinyarch_lab.methods"]` |
@@ -172,7 +187,7 @@ Full 7-project matrix & interop recipes: [Ecosystem Comparison (Docs)](https://z
   title   = {TinyArch Lab: Independent Clean-Room PyTorch Workbench for Small-Scale LLM Architecture Composition and Iso-FLOP Ablations},
   author  = {{TinyArch Lab contributors}},
   year    = {2026},
-  version = {0.1.0},
+  version = {0.2.0},
   url     = {https://github.com/ZaychikLiu/tinyarch-lab}
 }
 ```

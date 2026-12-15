@@ -3,7 +3,7 @@
     "ablation_suite_count": 24,
     "atlas_preset_count": 298,
     "optimizer_count": 41,
-    "plugin_count": 47,
+    "plugin_count": 48,
     "t0_preset_count": 110
   },
   "methods": [
@@ -663,7 +663,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -1324,7 +1324,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -2006,7 +2006,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -2695,7 +2695,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -3365,7 +3365,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -4061,7 +4061,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -4736,7 +4736,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -5410,7 +5410,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -6104,7 +6104,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -6766,7 +6766,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -7430,7 +7430,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -8094,7 +8094,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -8765,7 +8765,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "dd13e2656cd18cc2db3a8aaf89bc3d4d462166a96432f9b5a45b4da7988f1ad8",
+      "source_fingerprint": "5742256e460e27504ae0afe25cec7baffcae9d1136f873407220951a6ae51846",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -9441,7 +9441,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -10114,7 +10114,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -10779,7 +10779,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -11440,7 +11440,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -12120,7 +12120,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -12822,7 +12822,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -13515,7 +13515,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -14204,7 +14204,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -14908,7 +14908,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -15611,7 +15611,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -16309,7 +16309,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -17015,7 +17015,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -17747,7 +17747,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -18481,7 +18481,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -19143,7 +19143,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -19806,7 +19806,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -20467,7 +20467,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -21135,7 +21135,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -21834,7 +21834,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -22526,7 +22526,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -23223,7 +23223,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -23922,7 +23922,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -24622,7 +24622,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -25300,7 +25300,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -25981,7 +25981,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -26642,7 +26642,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -27307,7 +27307,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "b9cc9f06c537baace96815c492d82a6e7b835a214076ee6ea46a27c5810343df",
+      "source_fingerprint": "a4c465b132bed0c26d31bf03d2e38f774f551b96cba7a3e57e6dddc22fe8a105",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -27971,7 +27971,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -28684,7 +28684,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -29393,7 +29393,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -30102,7 +30102,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -30811,7 +30811,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -31520,7 +31520,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -32263,7 +32263,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -32973,7 +32973,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -33691,7 +33691,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -34437,7 +34437,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -35102,7 +35102,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -35806,7 +35806,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -36480,7 +36480,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -37145,7 +37145,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -37809,7 +37809,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -38501,7 +38501,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -39176,7 +39176,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -39852,7 +39852,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -40516,7 +40516,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -41177,7 +41177,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -41845,7 +41845,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -42506,7 +42506,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -43177,7 +43177,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -43846,7 +43846,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -44515,7 +44515,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -45176,7 +45176,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -45841,7 +45841,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -46502,7 +46502,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -47163,7 +47163,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -47825,7 +47825,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -48491,7 +48491,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "3e364fe6ee986bb3c932391ea413edc5a2fb3d35bd9fc76045d1c608bcfbd0a4",
+      "source_fingerprint": "67be59b3768551ad62f3cd3cf9aeb98d72211fa362df9933ba60ae9b241c3547",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -49166,7 +49166,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "526332f474a45af2c29f505a43480a9ea91a4f978de32cda4ce1bc919168100f",
+      "source_fingerprint": "81aab7e7b96137d92f8979bb6afe55371facd13838f16a47ea98895773710e22",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -49837,7 +49837,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "d5a6ecbbe7b9178d28ba10ef560cce5c4da97e30fa38d05e0465999143631224",
+      "source_fingerprint": "b01a573476164baa00d298d1aa9142b6ccbc61f8e4db1097d2e1b40ebe7fb0f6",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -50526,7 +50526,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -51187,7 +51187,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -51873,7 +51873,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -52547,7 +52547,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -53211,7 +53211,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -53894,7 +53894,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -54565,7 +54565,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -55254,7 +55254,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -55943,7 +55943,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -56595,7 +56595,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -57246,7 +57246,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -57914,7 +57914,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -58612,7 +58612,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -59323,7 +59323,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -60011,7 +60011,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -60714,7 +60714,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -61433,7 +61433,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -62130,7 +62130,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -62792,7 +62792,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "4fbc15dd71419bae4b40ab474035f8e0c4c93ea33e489b19154eb545ebeee595",
+      "source_fingerprint": "c1b72614ebf42e3af459015e7ed328a68c636d3a2145a1ff60cf494ddb5adc5d",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -63432,7 +63432,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "1372dd25f1b770bdab17a66c1b8e7fcc20b574066ad537a688796320e91950b3",
+      "source_fingerprint": "1ae0861ef3d8109367b3b09dbb3c90bc843b05b7c57ed51ee0dfc85c266dee65",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -64097,7 +64097,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "f33a2a62671e9eebb4848c0dc81761d2f531fb8981914d8ec63ab9a5b30f189a",
+      "source_fingerprint": "2aaabe0b060c7d7379096815bcc20b7aa0c4e207e1aaaaecda3ccc03c17586e3",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -64770,7 +64770,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "534a4ad4df5828596bcc0d23f1a156e7d16628a215270de8aff8d7e44fbadffb",
+      "source_fingerprint": "fe2a669276fbba71040d2f7537aba99739fbfbd6ba965dde543830bf148dcb6a",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -65424,7 +65424,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "ac006dfa3a3585d856a8026ad6ae99b6a5b2177d4a0d0bb1b45eba1f91fa4b2a",
+      "source_fingerprint": "f72de128126cdc8168d56e2c7b271b4dee247d0c0dc3b2e06152fb6becea2e32",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -66099,7 +66099,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "e312602d7bd4564ca7facffd8002a60e8075549d940c3c1e0a50237747ebef78",
+      "source_fingerprint": "0db9dd1b0d3cb36d6a4889ded8c2a45eacf75969fa7708c40915757db14380b0",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -66776,7 +66776,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "1b8fb94ea14c331c47b5b0b5bb2f76a5edeecf22738e0ef606d342d7b350e82b",
+      "source_fingerprint": "14b34e59492618120d1892c62c9fb38f58b265ceda590616187849bd4c8eb4fe",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -67460,7 +67460,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "efc7f7d64afaac0ab5663a103dd273210df2a7300d666f0473522bad6bad21e8",
+      "source_fingerprint": "b9b881df39f0b3407c84fdfde803d6b0877b725a872bb89bfc2a58d550dc2276",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -68128,7 +68128,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "7daf5684d6b8145e5176d5c5fde76b456534b58a4c29af08719523c0a3e80dbd",
+      "source_fingerprint": "9778feba61033b4aef87ebb88daff7aeeea9bfe6846cc16875ed268968267b7f",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -68798,7 +68798,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "1e6c681aad65b5f34c5bb31165d3418abb2ca86294222c2abf4357e8151da000",
+      "source_fingerprint": "f800775aa3c7769eb63f359dff6eaa04d6abef35b8c5147a060a35e3a33c67b4",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -69467,7 +69467,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "6d0428a3e4d19e4fe931f79bac18be63fa8d06b1252f3cc54166c8f1ffd052f4",
+      "source_fingerprint": "ac32c6f1a62d87d1e6a9ee4a64aa4f44aa03cbc246a95be9b28196dc0e86c84e",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -70178,7 +70178,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -70885,7 +70885,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -71549,7 +71549,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "8e4acb482a21d802e7d91d26902e4c33c244bab789de921f919750e2c29d264b",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "dense"
@@ -72260,7 +72260,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -72972,7 +72972,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -73687,7 +73687,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -74399,7 +74399,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "ffc080f4172eaa1c4679abee7524dbe4cbc700ac1ca3b0cbf8561bc1430c1490",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -75113,7 +75113,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "t0-verified",
       "tier": "T0-v2",
       "track": "moe"
@@ -75752,7 +75752,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "f1d9180a7757243e49ea03b2e197956d499a196c31173cef670fd378bb21aac2",
+      "source_fingerprint": "4fcb7ce868d81e065162496c44332be3b8ebdf18e2f7ee0693b4089ec0930a7b",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -76414,7 +76414,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "ba1b1d325242fc6655611c6034a77998ee4133e8ef45e1ac2d4e5780db8c8608",
+      "source_fingerprint": "749f701162893989311f004b27c42a6ef2ab73c1948acc28eb341e398d73b7fc",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -77056,7 +77056,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "c61b13321823880650ee68a94653698378753d49202f404fb15cfb61cfa13fb4",
+      "source_fingerprint": "b4ce468b9608cca1f3167717a897585e042c08b2090a13b896f9db985468ff35",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -77746,7 +77746,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "846055331c0d49b318bc1a167c5c12e6dcaa9b293d4d5ea1a79ed5360070fd27",
+      "source_fingerprint": "8d6576a71ac7da5dea1fa99f6d2a68f52df1a464890d865d4a05f42929d6702b",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -78392,7 +78392,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "438787d8eb5e8e973dd7c1cfa1390282ccf2039a27c7dd987c8d1f454dfeb235",
+      "source_fingerprint": "663542f9c79426180f1bc0c53ab450a50016b72a8b54188347e7f50bce69100c",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -79050,7 +79050,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "4fa8a621679ba3e04b7057281af9cb7184013ea60ba667f6e1bd98c72e03cc94",
+      "source_fingerprint": "49a0515616ec98b99be3a7058f340c2a6f809a15b1d25f7028ae98a9c5d24271",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -79686,7 +79686,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "39613858a109707653000e90ec8b7737ae6db7789dbca47e801241ab316163c1",
+      "source_fingerprint": "328e6f5e25cd5019ca8a02e5b6431fc5fbd82b99b910dc6356e3c126f052a6d0",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -80322,7 +80322,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "a9549dfcd365fe5eab861816ca0ba56f2882d20f328befea7b19c91bc2ab606b",
+      "source_fingerprint": "67e43bf34bd8c31faee9ff1492cdf1fc128d7b76b65ee8f1a48a601e6136a4e4",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -80963,7 +80963,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "5f4b65a495899fa62db0196a2fb4fbb96cf4e373913eab9fcdfdf538fe795bea",
+      "source_fingerprint": "aaa8bd481fad9043f34941176b29ce944552cf417b0d198e79c3b1a6fd30b293",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -81598,7 +81598,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "e5b8407ff6b9a82d516aab6858eeffce642809e662c32f7b7aa70fb7e6abbc38",
+      "source_fingerprint": "823d6b49eeefb720e9cc21bdeda325c76f0ba85f5a0ada0bd0776a2006f074aa",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -82237,7 +82237,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "9de7eae7ab1e766b5d3f6ae77dfd08854616a1ec71f54ef248b940e33b2f40cc",
+      "source_fingerprint": "57b23a26260beef7f5eba8a2cbb2156113f6ed255d1d3bc49693c654c32666f0",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -82876,7 +82876,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "e14916dbf1b581aa88fbfd1a4b61f7e696ff4eb50f91de0c9540d9baec2048dc",
+      "source_fingerprint": "5d081b21a8869032b471c3444221e01474bb6ac94bf567d844789154b88d9d3a",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -83514,7 +83514,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "100a49a702013987de32194ade390dcc43f56ee82de7da5843a9f9dc8c6f5682",
+      "source_fingerprint": "252f3de0e52dcad4321b60a2aae4057b585456008f13ddcfa53f3f539486eb66",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -84158,7 +84158,649 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "004e23d3a4cbf7ff05853f8d20a6141305eeb7124b3ea0f0b0aad29b71801600",
+      "source_fingerprint": "107f081fbc718fc6ec5ade255763153b5adc346695c4d896caee2b6a9861f252",
+      "status": "cost-audited",
+      "tier": "T0",
+      "track": "dense"
+    },
+    {
+      "config": {
+        "act_ponder_weight": 0.01,
+        "act_threshold": 0.9,
+        "attn_head_gate_zero_init": false,
+        "attn_logit_softcap": null,
+        "attn_temp_floor": 8192.0,
+        "attn_temp_mode": "none",
+        "attn_temp_scale": 0.1,
+        "attnres_blocks": 4,
+        "attnres_depth_heads": 1,
+        "attnres_granularity": "sublayer",
+        "attnres_include_embed": true,
+        "attnres_init_mode": "zero",
+        "attnres_separate_sublayers": true,
+        "backend": "reference",
+        "beta_max": 1.95,
+        "bitnet_ternary": false,
+        "canon_abcd": false,
+        "canon_embed": false,
+        "canon_readout": false,
+        "canon_ve": false,
+        "canon_write": false,
+        "cartridge_len": 8,
+        "carving_gates": false,
+        "carving_l1_coef": 0.001,
+        "chunk_size": 16,
+        "circle_max_steps": 0,
+        "conv_kernel_size": 4,
+        "conv_on_attn_kv": false,
+        "conv_on_attn_out": false,
+        "conv_on_k": true,
+        "conv_on_mlp_out": false,
+        "conv_on_q": false,
+        "conv_on_v": true,
+        "conv_tie_kv": false,
+        "d_ff": 352,
+        "d_model": 128,
+        "deltaproduct_householder": 2,
+        "description": "",
+        "diff_attn_v2_mode": "published",
+        "drope_drop_step": -1,
+        "dropout": 0.0,
+        "dsa_indexer_dim": 16,
+        "dsa_indexer_heads": 4,
+        "dsa_share_indexer": false,
+        "engram_dim": 64,
+        "engram_ngram": 2,
+        "engram_table_size": 2048,
+        "entmax_alpha": 1.5,
+        "family": "looped",
+        "ffn": "swiglu",
+        "gated_norm_rank": 64,
+        "gka_cheb_iters": 8,
+        "gka_ridge_ratio": 0.02,
+        "gsa_num_slots": 32,
+        "ham_surprise_threshold": 0.5,
+        "hc_streams": 4,
+        "head_dim": 32,
+        "hnet_chunk_stride": 2,
+        "huginn_backprop_loops": 2,
+        "huginn_mean": 3.0,
+        "huginn_sigma": 0.5,
+        "hybrid_global_every": 0,
+        "hybrid_global_mixer": "gqa",
+        "hybrid_global_pe": "nope",
+        "hybrid_global_rope_base": 0.0,
+        "hydra_causal_capacity_moe": false,
+        "hymba_meta_tokens": 2,
+        "init_std": 0.02,
+        "inkling_d_rel": 16,
+        "inkling_rel_extent": 2048,
+        "inkling_scale_by_sqrt_d": false,
+        "kda_log_decay_floor": -5.0,
+        "key_norm_only": false,
+        "key_offset": false,
+        "kv_equal": false,
+        "kv_equal_global_only": false,
+        "kv_lora_rank": 32,
+        "kv_mirror": false,
+        "kv_quant_mode": "none",
+        "kv_share_mode": "none",
+        "kv_share_tail_layers": 0,
+        "layer_mixers": [],
+        "learnable_sink": false,
+        "linear_exec_mode": "chunkwise",
+        "lm_loss_alpha": 1.5,
+        "lm_loss_mode": "cross_entropy",
+        "lm_z_loss_coef": 0.0,
+        "logit_softcap": 0.0,
+        "loop_coda_layers": 1,
+        "loop_input_injection": true,
+        "loop_iter_adaln": false,
+        "loop_mode": "prc",
+        "loop_prelude_layers": 1,
+        "loop_repeats": 2,
+        "loop_share_global_kv": false,
+        "loop_truncate_bptt": 0,
+        "loop_untie_attnres_queries": false,
+        "loopformer_mod_bound": 0.5,
+        "memory_aug": "none",
+        "mhc_sinkhorn_iters": 10,
+        "mixer": "gqa",
+        "mla_absorb_decode": true,
+        "mla_qk_nope_dim": 0,
+        "mla_qk_norm": false,
+        "mla_v_head_dim": 0,
+        "moe_aux_loss_coef": 0.01,
+        "moe_balance": "aux_free",
+        "moe_bias_lr": 0.01,
+        "moe_bottleneck_norm": false,
+        "moe_dense_prefix_layers": 0,
+        "moe_expert_choice_causal": false,
+        "moe_expert_dim": 128,
+        "moe_expert_ffn": "swiglu",
+        "moe_latent_dim": 64,
+        "moe_loop_router_mode": "shared",
+        "moe_n_groups": 1,
+        "moe_num_experts": 8,
+        "moe_num_shared": 1,
+        "moe_num_zero_experts": 1,
+        "moe_post_norm": false,
+        "moe_renorm": true,
+        "moe_routed_scaling_factor": 1.0,
+        "moe_shared_gate": false,
+        "moe_shared_pool": false,
+        "moe_top_k": 2,
+        "moe_top_p": 0.65,
+        "moe_topk_groups": 1,
+        "moe_z_loss_coef": 0.001,
+        "mom_num_memories": 4,
+        "mom_top_k": 2,
+        "msar_block_size_layers": 3,
+        "mtp_loss_weight": 0.3,
+        "mtp_mode": "parallel_linear",
+        "mup_base_width": 128,
+        "mup_enabled": false,
+        "n_heads": 4,
+        "n_kv_heads": 4,
+        "n_layers": 4,
+        "name": "loop_untied_attn",
+        "ngram_dim": 16,
+        "ngram_gain": 1.0,
+        "ngram_heads": 2,
+        "ngram_inject": "embed",
+        "ngram_orders": [
+          2,
+          3
+        ],
+        "ngram_rows": 4096,
+        "ngram_sign": false,
+        "norm": "rmsnorm",
+        "norm_eps": 1e-06,
+        "ouro_entropy_weight": 0.01,
+        "ouro_exit_mode": "softmax",
+        "output_gate": "none",
+        "paired_heads": false,
+        "partial_rope_ratio": 0.5,
+        "pe": "rope",
+        "pkm_num_keys": 32,
+        "pko_long_layer_mod": 4,
+        "powlu_degree": 3,
+        "precision_sim": "fp32",
+        "precond_squash_x": 1.5,
+        "q_lora_rank": 64,
+        "q_scale": 1.0,
+        "qk_norm": true,
+        "qk_norm_param_free": false,
+        "qsa_pool_size": 4,
+        "replay_ssm": false,
+        "residual": "prenorm",
+        "residual_combine": "mean",
+        "rope_base": 10000.0,
+        "rope_head_dim": 16,
+        "seq_len": 128,
+        "simplehc_group": 4,
+        "situ_beta1": 4.0,
+        "situ_beta2": 25.0,
+        "softcap_mode": "tanh",
+        "sparse_block_size": 16,
+        "sparse_detach_indexer": true,
+        "sparse_topk": 32,
+        "stable_gdn2_mode": "symmetric",
+        "stochastic_rounding": false,
+        "swa_scale_to_seq": false,
+        "swiglu_clamp": 0.0,
+        "talking_heads": false,
+        "tie_embeddings": true,
+        "titans_decay": 0.05,
+        "titans_momentum": 0.9,
+        "tpa_rank": 4,
+        "ttt_lr": 0.05,
+        "ttt_mlp_layer1_lr_scale": 1.0,
+        "twilight_top_p": 0.9,
+        "use_backout": false,
+        "use_cplm_head": false,
+        "use_diff_attn_v2": false,
+        "use_dynamic_short_conv": false,
+        "use_hnet_chunk": false,
+        "use_layer_scalar": false,
+        "use_mtp_heads": 0,
+        "use_ngram_memory": false,
+        "use_pko": false,
+        "use_qkvo_rope": false,
+        "use_resid_x0_lambdas": false,
+        "use_short_conv": true,
+        "use_smear": false,
+        "use_softdelta": false,
+        "use_sps_stream": false,
+        "use_value_embed": false,
+        "use_xsa": false,
+        "v_norm": false,
+        "value_embed_pattern": "all",
+        "vocab_size": 256,
+        "weight_sparsity_2_4": false,
+        "window_pattern": "L",
+        "window_size": 32,
+        "xhc_active_streams": 2,
+        "yarn_scale": 1.0,
+        "zero_init_residual": false
+      },
+      "config_fingerprint": "17d0bb9932d73ae0",
+      "cost_proof": {
+        "activation_bytes": 73369524,
+        "activation_bytes_semantics": "sum of produced non-view tensor bytes, not peak memory",
+        "algorithmic_flops_per_token": 33612379.625,
+        "algorithmic_flops_per_token_by_optimizer": {
+          "adam_atan2": 8916187.625,
+          "adamt": 46174939.625,
+          "adamuon": 33670747.625,
+          "adamw": 8894299.625,
+          "ademamix": 8930779.625,
+          "amuse": 33656155.625,
+          "anvil_hybrid": 38665435.625,
+          "aro": 20305627.625,
+          "auon": 8917003.625,
+          "aurora": 50749019.625,
+          "bam": 8916187.625,
+          "cautious_adamw": 8945371.625,
+          "cautious_muon": 33641564.1875,
+          "conda": 19420123.625,
+          "conic_lifting": 33714523.625,
+          "contra_soft_muon": 29230555.625,
+          "dimuon": 33699931.625,
+          "dion3": 11487543.625,
+          "dion_hybrid": 29230555.625,
+          "echelon_hybrid": 29230555.625,
+          "feature_newton_muon": 37430875.625,
+          "feature_newton_muon_cov": 49918299.625,
+          "galore_hybrid": 12792187.625,
+          "hyperball_hybrid": 33685339.625,
+          "independent_wd": 8841323.625,
+          "kl_psgd": 36030235.625,
+          "kl_shampoo": 86734363.625,
+          "kl_soap": 98048539.625,
+          "lion": 8857819.625,
+          "low_bit_muon_momentum": 33641563.625,
+          "magma": 8962411.625,
+          "mars_hybrid": 8952667.625,
+          "muloco": 8856459.625,
+          "muon_clip": 33618535.828125,
+          "muon_hybrid": 33612379.625,
+          "muon_soda": 37430875.625,
+          "muonc": 33612379.625,
+          "muonc_hybrid": 33612379.625,
+          "muonh": 33685339.625,
+          "muonr_hybrid": 86951323.625,
+          "muont": 36030235.625,
+          "newton_muon": 33670747.625,
+          "nexus_sgd": 8894299.625,
+          "normuon_hybrid": 33612379.625,
+          "okls": 86748955.625,
+          "pion": 234178459.625,
+          "pisa": 8901867.625,
+          "polar_adamw": 29230555.625,
+          "polar_express_hybrid": 33612379.625,
+          "psgd_kron": 36022939.625,
+          "row_spectral_muon": 33641563.625,
+          "schedule_free": 8967259.625,
+          "scion_hybrid": 29230555.625,
+          "shampoo_hybrid": 50643931.625,
+          "soap_hybrid": 46174939.625,
+          "spectral_sphere_muon": 33670747.625,
+          "spectral_switch_muonr": 86951323.625,
+          "sso_hybrid": 56009179.625,
+          "stiefel_muon": 105774427.625,
+          "streaming_muon": 34267867.625,
+          "transport_muon": 29230555.625,
+          "unormuon": 33618011.625
+        },
+        "backward": {
+          "activation_bytes": 42275844,
+          "matrix_flops": 734003200,
+          "op_counts": {
+            "_log_softmax_backward_data": 1,
+            "_softmax_backward_data": 6,
+            "_unsafe_view": 18,
+            "add": 106,
+            "bmm": 24,
+            "clone": 18,
+            "detach": 154,
+            "div": 32,
+            "embedding_dense_backward": 1,
+            "expand": 25,
+            "masked_fill": 6,
+            "mm": 86,
+            "mul": 260,
+            "neg": 14,
+            "nll_loss_backward": 1,
+            "ones_like": 1,
+            "pow": 50,
+            "select": 24,
+            "select_backward": 2,
+            "silu_backward": 6,
+            "slice": 24,
+            "slice_backward": 36,
+            "squeeze": 18,
+            "sum": 52,
+            "t": 172,
+            "transpose": 54,
+            "view": 186
+          },
+          "theory_flops": 745815425,
+          "unknown_ops": {},
+          "vector_flops": 11812225,
+          "weight_bytes": 0
+        },
+        "backward_flops": 745815425,
+        "backward_flops_per_token": 5826683.0078125,
+        "batch_size": 1,
+        "config_fingerprint": "17d0bb9932d73ae0",
+        "effective_depth": 6,
+        "executed_reference_flops_per_token": 33612379.625,
+        "fixed_state_bytes": 0.0,
+        "flops_per_token": 33612379.625,
+        "flops_per_token_by_optimizer": {
+          "adam_atan2": 8916187.625,
+          "adamt": 46174939.625,
+          "adamuon": 33670747.625,
+          "adamw": 8894299.625,
+          "ademamix": 8930779.625,
+          "amuse": 33656155.625,
+          "anvil_hybrid": 38665435.625,
+          "aro": 20305627.625,
+          "auon": 8917003.625,
+          "aurora": 50749019.625,
+          "bam": 8916187.625,
+          "cautious_adamw": 8945371.625,
+          "cautious_muon": 33641564.1875,
+          "conda": 19420123.625,
+          "conic_lifting": 33714523.625,
+          "contra_soft_muon": 29230555.625,
+          "dimuon": 33699931.625,
+          "dion3": 11487543.625,
+          "dion_hybrid": 29230555.625,
+          "echelon_hybrid": 29230555.625,
+          "feature_newton_muon": 37430875.625,
+          "feature_newton_muon_cov": 49918299.625,
+          "galore_hybrid": 12792187.625,
+          "hyperball_hybrid": 33685339.625,
+          "independent_wd": 8841323.625,
+          "kl_psgd": 36030235.625,
+          "kl_shampoo": 86734363.625,
+          "kl_soap": 98048539.625,
+          "lion": 8857819.625,
+          "low_bit_muon_momentum": 33641563.625,
+          "magma": 8962411.625,
+          "mars_hybrid": 8952667.625,
+          "muloco": 8856459.625,
+          "muon_clip": 33618535.828125,
+          "muon_hybrid": 33612379.625,
+          "muon_soda": 37430875.625,
+          "muonc": 33612379.625,
+          "muonc_hybrid": 33612379.625,
+          "muonh": 33685339.625,
+          "muonr_hybrid": 86951323.625,
+          "muont": 36030235.625,
+          "newton_muon": 33670747.625,
+          "nexus_sgd": 8894299.625,
+          "normuon_hybrid": 33612379.625,
+          "okls": 86748955.625,
+          "pion": 234178459.625,
+          "pisa": 8901867.625,
+          "polar_adamw": 29230555.625,
+          "polar_express_hybrid": 33612379.625,
+          "psgd_kron": 36022939.625,
+          "row_spectral_muon": 33641563.625,
+          "schedule_free": 8967259.625,
+          "scion_hybrid": 29230555.625,
+          "shampoo_hybrid": 50643931.625,
+          "soap_hybrid": 46174939.625,
+          "spectral_sphere_muon": 33670747.625,
+          "spectral_switch_muonr": 86951323.625,
+          "sso_hybrid": 56009179.625,
+          "stiefel_muon": 105774427.625,
+          "streaming_muon": 34267867.625,
+          "transport_muon": 29230555.625,
+          "unormuon": 33618011.625
+        },
+        "forward": {
+          "activation_bytes": 31093680,
+          "matrix_flops": 367001600,
+          "op_counts": {
+            "_log_softmax": 1,
+            "_softmax": 6,
+            "_unsafe_view": 61,
+            "abs": 6,
+            "add": 87,
+            "alias": 36,
+            "arange": 24,
+            "bitwise_not": 6,
+            "bmm": 12,
+            "cat": 12,
+            "clamp_min": 13,
+            "clone": 36,
+            "cos": 6,
+            "detach": 32,
+            "div": 25,
+            "embedding": 1,
+            "exp": 6,
+            "expand": 54,
+            "le": 6,
+            "log": 6,
+            "masked_fill": 6,
+            "max": 6,
+            "mean": 43,
+            "mm": 43,
+            "mul": 122,
+            "ne": 1,
+            "neg": 18,
+            "new_zeros": 21,
+            "nll_loss_forward": 1,
+            "ones_like": 1,
+            "pow": 37,
+            "rsqrt": 25,
+            "select": 2,
+            "silu": 6,
+            "sin": 6,
+            "slice": 72,
+            "sqrt": 6,
+            "stack": 12,
+            "sub": 8,
+            "sum": 13,
+            "t": 43,
+            "transpose": 30,
+            "unsqueeze": 55,
+            "view": 129
+          },
+          "theory_flops": 378124367,
+          "unknown_ops": {},
+          "vector_flops": 11122767,
+          "weight_bytes": 0
+        },
+        "forward_flops": 378124367,
+        "forward_flops_per_token": 2954096.6171875,
+        "kv_or_state_bytes_per_token": 6144.0,
+        "matrix_flops": 1101004800,
+        "matrix_share": 0.9795941097884004,
+        "op_counts": {
+          "_log_softmax": 1,
+          "_log_softmax_backward_data": 1,
+          "_softmax": 6,
+          "_softmax_backward_data": 6,
+          "_unsafe_view": 79,
+          "abs": 6,
+          "add": 193,
+          "alias": 36,
+          "arange": 24,
+          "bitwise_not": 6,
+          "bmm": 36,
+          "cat": 12,
+          "clamp_min": 13,
+          "clone": 54,
+          "cos": 6,
+          "detach": 186,
+          "div": 57,
+          "embedding": 1,
+          "embedding_dense_backward": 1,
+          "exp": 6,
+          "expand": 79,
+          "le": 6,
+          "log": 6,
+          "masked_fill": 12,
+          "max": 6,
+          "mean": 43,
+          "mm": 129,
+          "mul": 382,
+          "ne": 1,
+          "neg": 32,
+          "new_zeros": 21,
+          "nll_loss_backward": 1,
+          "nll_loss_forward": 1,
+          "ones_like": 2,
+          "pow": 87,
+          "rsqrt": 25,
+          "select": 26,
+          "select_backward": 2,
+          "silu": 6,
+          "silu_backward": 6,
+          "sin": 6,
+          "slice": 96,
+          "slice_backward": 36,
+          "sqrt": 6,
+          "squeeze": 18,
+          "stack": 12,
+          "sub": 8,
+          "sum": 65,
+          "t": 215,
+          "transpose": 84,
+          "unsqueeze": 55,
+          "view": 315
+        },
+        "optimizer": "muon_hybrid",
+        "optimizer_cost_semantics": "analytical default-hyperparameter update proxies; periodic factorizations and possible QK clipping charged each step; MuonClip output monitoring charged per forward token",
+        "optimizer_flops": 3178444800,
+        "optimizer_flops_by_name": {
+          "adam_atan2": 17332224,
+          "adamt": 4786452480,
+          "adamuon": 3185915904,
+          "adamw": 14530560,
+          "ademamix": 19200000,
+          "amuse": 3184048128,
+          "anvil_hybrid": 3825235968,
+          "aro": 1475180544,
+          "auon": 17436672,
+          "aurora": 5371934720,
+          "bam": 17332224,
+          "cautious_adamw": 21067776,
+          "cautious_muon": 3182180424,
+          "conda": 1361836032,
+          "conic_lifting": 3191519232,
+          "contra_soft_muon": 2617571328,
+          "dimuon": 3189651456,
+          "dion3": 346465792,
+          "dion_hybrid": 2617571328,
+          "echelon_hybrid": 2617571328,
+          "feature_newton_muon": 3667212288,
+          "feature_newton_muon_cov": 5265602560,
+          "galore_hybrid": 513460224,
+          "hyperball_hybrid": 3187783680,
+          "independent_wd": 7749632,
+          "kl_psgd": 3487930368,
+          "kl_shampoo": 9978058752,
+          "kl_soap": 11426273280,
+          "lion": 9861120,
+          "low_bit_muon_momentum": 3182180352,
+          "magma": 23248896,
+          "mars_hybrid": 22001664,
+          "muloco": 9687040,
+          "muon_clip": 3178641434,
+          "muon_hybrid": 3178444800,
+          "muon_soda": 3667212288,
+          "muonc": 3178444800,
+          "muonc_hybrid": 3178444800,
+          "muonh": 3187783680,
+          "muonr_hybrid": 10005829632,
+          "muont": 3487930368,
+          "newton_muon": 3185915904,
+          "nexus_sgd": 14530560,
+          "normuon_hybrid": 3178444800,
+          "okls": 9979926528,
+          "pion": 28850903040,
+          "pisa": 15499264,
+          "polar_adamw": 2617571328,
+          "polar_express_hybrid": 3178444800,
+          "psgd_kron": 3486996480,
+          "row_spectral_muon": 3182180352,
+          "schedule_free": 23869440,
+          "scion_hybrid": 2617571328,
+          "shampoo_hybrid": 5358483456,
+          "soap_hybrid": 4786452480,
+          "spectral_sphere_muon": 3185915904,
+          "spectral_switch_muonr": 10005829632,
+          "sso_hybrid": 6045235200,
+          "stiefel_muon": 12415186944,
+          "streaming_muon": 3262347264,
+          "transport_muon": 2617571328,
+          "unormuon": 3179165696
+        },
+        "optimizer_step_tokens": 128,
+        "params_active": 968704,
+        "params_active_non_embedding": 935936,
+        "params_dense_equiv": 1502208,
+        "params_total": 968704,
+        "plugin_stages": null,
+        "seq_len": 128,
+        "sparse_attention_algorithmic_flops": 0.0,
+        "sparse_discount_ratio": 0.0,
+        "sparse_kv_read_bytes_per_token": 0.0,
+        "state_bytes_semantics": "FP32 persistent mixer state per sequence, includes short-convolution history; KV estimate follows executed depth and configured sharing",
+        "theory_flops": 4302384592,
+        "trace_mode": "meta",
+        "unknown_ops": {},
+        "vector_flops": 22934992,
+        "weight_bytes": 3874816,
+        "zero_real_weight_allocation": true
+      },
+      "id": "loop_untied_attn",
+      "protocol": {
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "cumulative_flops_tol": 0.02,
+        "data_hash": "",
+        "eps": 1e-08,
+        "eval_cot_max_tokens": null,
+        "eval_metrics": [
+          "loss",
+          "perplexity",
+          "bits_per_byte"
+        ],
+        "eval_schedule": "periodic",
+        "global_batch_tokens": 1024,
+        "grad_norm_threshold": 100.0,
+        "iwd_mode": "standard",
+        "lr": 0.001,
+        "lr_schedule": "constant",
+        "max_epochs": null,
+        "momentum_schedule": "fixed",
+        "name": "local-micro-v1",
+        "optimizer": "muon_hybrid",
+        "per_byte_flops_aligned": false,
+        "precision": "fp32",
+        "preflight_flops_tol": 0.01,
+        "seed": 42,
+        "seq_len": 128,
+        "tie_embeddings": null,
+        "total_tokens": 32768,
+        "tpp_basis": "active",
+        "unique_tokens": null,
+        "update_rms_target": null,
+        "version": "1",
+        "vocab_size": 256,
+        "weight_decay": 0.01
+      },
+      "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
+      "source_fingerprint": "20750a653ba55411d5ac20c4717b9dc250efff0608bbfd856d4773f3263f8cb5",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -84798,7 +85440,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "e4e8ee05902285adcc09d371293aa2325be8401d78d84588a90bb8fa97eb9b74",
+      "source_fingerprint": "0434457c5bb0d09fb41675b3be237dcb41cf4a9d79612705c95f991081561bb0",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -85439,7 +86081,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "a3907143c9b8c78a3271eb175db0caf8b476d4237ec5d97f90fc5b0c1e4f7ebd",
+      "source_fingerprint": "4882b4f578b288114562dd8d9664174e2b7da22604169827c01e1a140ed792a0",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -86126,7 +86768,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "38352822620a7b5ef4e6a5d00ed609c27cf27c15aa821e0e7bc44fd1b92dc12a",
+      "source_fingerprint": "e116465d7ae2f922e407e99acc4d2b63ac9a18d67167ee84e079487a98ab4806",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -86798,7 +87440,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "069ff4ca922556198b8f98c7d2f4862480eee6385eed883a094925f1517dd9c7",
+      "source_fingerprint": "6a0d924556b5d28d07c11f7424323e59e51cf9bc68b5ff9dfe29271c7ebb3673",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -87436,7 +88078,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "1138d652148cc368daec239515fff8b5d81fb6152f5d90d85b1cc434a76db847",
+      "source_fingerprint": "0dd4503bf62c73e9fb997047980137cf2ae24a9bcba3d969fda895ca3689446a",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -88080,7 +88722,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "4c0e800ae55066923098e5d5910203307470c89aa55b7a0e9cb9d406955b2395",
+      "source_fingerprint": "022aed4aea88804075ff39e4a41c7ff6437b3445493c588caefe9a07232e5586",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -88811,7 +89453,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "e7442b7b71dcebb89eb4ff55c308e0eb2eb015d866025acfa0e3a46762f8b463",
+      "source_fingerprint": "bb297e902a63e0ca418a6b4e9d37b7917ffa534559dae5f0ef334f82f62d4114",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -89453,7 +90095,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "a2a49c1a40545392ac5dde90a85e6b8f7344def1dbb23935bc8ad794e54c1627",
+      "source_fingerprint": "32900a2b9b28d5301f465aeb3db96e9736d23568a60f39faca86e378bf7fd5d5",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -90142,7 +90784,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "58e747ca3145ce790af2b14e21af521ba1ee6ca268fcce12610f92f01335f267",
+      "source_fingerprint": "6543f002a3bbdc8e4b49f70978bca7c3cfc065d6e5c02a71d8889fa41aa5dc86",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -90785,7 +91427,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "672d633fc9ac252580b54eec9194b9fc413a3e17e1a6d1cf01bfa5dfe2400467",
+      "source_fingerprint": "0461a65b1b18f97d5e71b5598c48aff90437f2b0eddb04180bc0ed27edf21ffb",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -91440,7 +92082,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "a546a92d2ec4403c727e16d178ea2827597b36064fe076d169783507366a9bc3",
+      "source_fingerprint": "e15e97a5ad83b258b5d18cd6f7c480102ceff8c86f12597ec825a8fa5f2668de",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -92081,7 +92723,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "9e2e474a7e7c9f0f2d17663649dcc1a06f4731258b7995d71c8957562b657719",
+      "source_fingerprint": "d01e85d61544df18dd49f0f59682ed289d73bbca6d04e9a8e50c57a1aa1da8f2",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -92717,7 +93359,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "3225bed3bcba95c47f6024976839d26817ff409f651f56b95e60738f239518fb",
+      "source_fingerprint": "e7b0139e36136686971a73e3b996d74b2faf9f83049fa5ef4687600e00bc65cc",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -93367,7 +94009,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "71bc0f1f6652b6e8c36422221d75cc6864f8c0e311fa9a0c8b96cf9a59811094",
+      "source_fingerprint": "7b26090a3596cc1253b683e2f387d19416c0cbe21e16b46a8334f58deba37225",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -94022,7 +94664,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "caf0b227e5792772548f6001c2b9e4d7d52a1e11a3e7ce0d86b89744427b7abc",
+      "source_fingerprint": "d72a1e0b3546883ca26492bfd58bccbee2d7a85fd11975d8ac4127156914184b",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -94699,7 +95341,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "f24d2139da85ea805e75e9ddbef438b3d1d31aafecffb71053673d18e3a9e4be",
+      "source_fingerprint": "3fc59092843c515b2134a7ed8241bb02a318cb518de029c3c2531a7ef2a55ecf",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -95367,7 +96009,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "90fb6f16991432ab5983ef681cfbd4ec85aed7b165f1c1937a716b24fe9b9768",
+      "source_fingerprint": "356b8a1b82fc25db962bc5f258bac8503639051048470620acb8d47afc8cf68b",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -96044,7 +96686,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -96683,7 +97325,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -97322,7 +97964,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -97940,7 +98582,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -98570,7 +99212,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -99200,7 +99842,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -99829,7 +100471,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -100488,7 +101130,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -101126,7 +101768,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -101764,7 +102406,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -102410,7 +103052,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -103050,7 +103692,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -103710,7 +104352,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -104368,7 +105010,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -105008,7 +105650,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -105651,7 +106293,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -106306,7 +106948,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -106953,7 +107595,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -107601,7 +108243,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -108260,7 +108902,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -108908,7 +109550,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -109575,7 +110217,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -110238,7 +110880,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -110881,7 +111523,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -111523,7 +112165,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -112173,7 +112815,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -112831,7 +113473,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -113489,7 +114131,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -114149,7 +114791,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -114753,7 +115395,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -115402,7 +116044,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -116049,7 +116691,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -116692,7 +117334,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -117335,7 +117977,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -117981,7 +118623,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -118620,7 +119262,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -119274,7 +119916,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -119926,7 +120568,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -120576,7 +121218,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -121216,7 +121858,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -121856,7 +122498,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -122506,7 +123148,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -123159,7 +123801,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -123802,7 +124444,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -124445,7 +125087,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -125131,7 +125773,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -125809,7 +126451,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -126483,7 +127125,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -127160,7 +127802,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -127841,7 +128483,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -128483,7 +129125,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -129132,7 +129774,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -129773,7 +130415,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -130430,7 +131072,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -131079,7 +131721,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -131718,7 +132360,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -132360,7 +133002,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -133006,7 +133648,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -133645,7 +134287,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -134291,7 +134933,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -134950,7 +135592,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -135596,7 +136238,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -136235,7 +136877,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -136888,7 +137530,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -137544,7 +138186,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -138190,7 +138832,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -138884,7 +139526,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -139571,7 +140213,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -140262,7 +140904,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -140948,7 +141590,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -141638,7 +142280,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -142329,7 +142971,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -143019,7 +143661,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -143706,7 +144348,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -144372,7 +145014,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -145034,7 +145676,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -145696,7 +146338,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -146357,7 +146999,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -147037,7 +147679,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -147726,7 +148368,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -148403,7 +149045,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -149078,7 +149720,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -149760,7 +150402,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -150437,7 +151079,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -151114,7 +151756,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -151795,7 +152437,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -152493,7 +153135,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -153199,7 +153841,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -153876,7 +154518,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -154546,7 +155188,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -155235,7 +155877,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -155920,7 +156562,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -156632,7 +157274,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -157272,7 +157914,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -157911,7 +158553,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -158552,7 +159194,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -159200,7 +159842,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -159879,7 +160521,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -160524,7 +161166,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -161181,7 +161823,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -161863,7 +162505,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -162509,7 +163151,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -163160,7 +163802,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -163814,7 +164456,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -164452,7 +165094,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -165093,7 +165735,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -165734,7 +166376,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -166379,7 +167021,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -167036,7 +167678,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -167681,7 +168323,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -168320,7 +168962,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -168959,7 +169601,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -169602,7 +170244,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -170241,7 +170883,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -170880,7 +171522,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -171519,7 +172161,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -172158,7 +172800,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -172806,7 +173448,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -173445,7 +174087,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -174067,7 +174709,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -174706,7 +175348,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -175380,7 +176022,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -176021,7 +176663,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -176660,7 +177302,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -177331,7 +177973,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -177982,7 +178624,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -178642,7 +179284,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -179284,7 +179926,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -179926,7 +180568,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -180578,7 +181220,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -181235,7 +181877,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -181866,7 +182508,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -182499,7 +183141,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -183156,7 +183798,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -183837,7 +184479,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -184514,7 +185156,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -185153,7 +185795,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -185814,7 +186456,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -186475,7 +187117,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -187114,7 +187756,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -187792,7 +188434,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -188461,7 +189103,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -189124,7 +189766,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -189776,7 +190418,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -190418,7 +191060,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -191061,7 +191703,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -191706,7 +192348,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -192396,7 +193038,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -193087,7 +193729,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -193779,7 +194421,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -194471,7 +195113,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -195152,7 +195794,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -195795,7 +196437,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -196442,7 +197084,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -197085,7 +197727,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -197733,7 +198375,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -198379,7 +199021,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -199028,7 +199670,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -199675,7 +200317,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -200318,7 +200960,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -200961,7 +201603,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -201615,7 +202257,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -202258,7 +202900,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -202908,7 +203550,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -203559,7 +204201,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -204210,7 +204852,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -204863,7 +205505,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -205513,7 +206155,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -206173,7 +206815,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -206814,7 +207456,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -207496,7 +208138,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -208140,7 +208782,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -208807,7 +209449,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -209465,7 +210107,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -210128,7 +210770,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -210783,7 +211425,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -211424,7 +212066,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -212074,7 +212716,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -212720,7 +213362,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -213363,7 +214005,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -214001,7 +214643,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -214646,7 +215288,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -215286,7 +215928,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
@@ -215964,7 +216606,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -216642,7 +217284,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -217317,7 +217959,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -218009,7 +218651,7 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "moe"
@@ -218651,12 +219293,12 @@
         "weight_decay": 0.01
       },
       "protocol_fingerprint": "201baaf0ec6faf7ce6c9373b7f102923677ecf5b35b56a975b79a60f8b81c57e",
-      "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+      "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
       "status": "cost-audited",
       "tier": "T0",
       "track": "dense"
     }
   ],
-  "record_fingerprint": "7fc655f258006300ef767995cf7042f7edffdfc342bc04326db0cbeb85daf777",
+  "record_fingerprint": "7b37a9e8f4d929992ac8d1971058d884bf1cda8ca840b6ec1fce677564dc633f",
   "schema": "tinyarch-lab-method-index-v1"
 }

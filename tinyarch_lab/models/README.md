@@ -2,7 +2,7 @@
 
 `tinyarch_lab/models/` implements the composable 5-axis `ModularLM` architecture shell (`LMConfig`), reference sequence mixers, residual highways, FFN/MoE routing strategies, looped recurrence schedules, parametric memory augmentations, and drop-in `method.json` plugins.
 
-The current registry contains **298 core presets** across **10 families** alongside **47 `method.json` plugins** under `tinyarch_lab/methods/`. The surrounding framework exposes **41 core + 21 frontier optimizers**, **24 core + 6 extended ablation suites**, **45 conjecture + 13 frontier verification labs**, and **110 T0-v2 IsoFLOP reference runs**; these are catalog and micro-CPU reference counts, not completed large-scale GPU pretraining experiments.
+The current registry contains **298 core presets** across **10 families** alongside **48 `method.json` plugins** under `tinyarch_lab/methods/`. The surrounding framework exposes **41 core + 21 frontier optimizers**, **24 core + 6 extended ablation suites**, **45 conjecture + 13 frontier verification labs**, and **110 T0-v2 IsoFLOP reference runs**; these are catalog and micro-CPU reference counts, not completed large-scale GPU pretraining experiments.
 
 ## Structure
 

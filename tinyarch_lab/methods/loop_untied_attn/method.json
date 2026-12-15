@@ -1,0 +1,20 @@
+{
+  "name": "loop_untied_attn",
+  "family": "looped",
+  "title": "Untied-Core-Attention / FFN-Down Structural Control for Looped Transformers",
+  "options": {
+    "repeats": 2,
+    "prelude_layers": 1,
+    "coda_layers": 1
+  },
+  "config_fields": {
+    "repeats": "loop_repeats",
+    "prelude_layers": "loop_prelude_layers",
+    "coda_layers": "loop_coda_layers"
+  },
+  "layer_multiple": 1,
+  "paper": {
+    "title": "Looped Transformers and Cross-Step Parameter Sharing Analysis",
+    "url": "https://arxiv.org/abs/2510.25741"
+  }
+}

@@ -1,6 +1,6 @@
 ---
 title: Drop-In Method Plugins
-description: Author isolated method.json manifests and module-hook PyTorch extensions under tinyarch_lab/methods/ without modifying core files (47 built-in plugins registered).
+description: Author isolated method.json manifests and module-hook PyTorch extensions under tinyarch_lab/methods/ without modifying core files (48 built-in plugins registered).
 ---
 
 Plugins allow adding new sequence mixers, FFNs, residual blocks, full models, or training stage schedules without editing shared `tinyarch_lab/models/lm.py` or `tinyarch_lab/models/config.py`.

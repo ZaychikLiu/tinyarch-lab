@@ -5,7 +5,7 @@ FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0
 
 LABEL org.opencontainers.image.title="TinyArch Lab Signed Research Gym" \
       org.opencontainers.image.description="Sandboxed runtime for TinyArch Lab compute-matched verification" \
-      org.opencontainers.image.version="0.1.0" \
+      org.opencontainers.image.version="0.2.0" \
       org.opencontainers.image.source="https://github.com/ZaychikLiu/tinyarch-lab" \
       org.opencontainers.image.licenses="MIT"
 

@@ -276,6 +276,7 @@ class AttnResAggregator(nn.Module):
         init_mode: str = "zero",
         separate_sublayers: bool = True,
         depth_heads: int = 1,
+        scale_sqrt_d: bool = False,
     ) -> None:
         super().__init__()
         if max_sources < 1 or (block_size is not None and block_size < 1):
@@ -289,6 +290,7 @@ class AttnResAggregator(nn.Module):
         self.init_mode = init_mode
         self.separate_sublayers = separate_sublayers
         self.depth_heads = depth_heads
+        self.scale_sqrt_d = bool(scale_sqrt_d)
         bias_val = 4.0 if init_mode == "prev_focus" else 0.0
         if depth_heads > 1:
             self.previous_bias = nn.Parameter(torch.full((depth_heads,), bias_val))
@@ -336,12 +338,14 @@ class AttnResAggregator(nn.Module):
     def forward(self, sources: list[Tensor] | Tensor, extra_sources: list[Tensor] | None = None) -> Tensor:
         values = self.source_values(sources, extra_sources=extra_sources)
         if self.depth_heads == 1:
-            if getattr(self, "_use_fast_depth_attention", False):
+            if getattr(self, "_use_fast_depth_attention", False) and not getattr(self, "scale_sqrt_d", False):
                 from ...backends.depth_attention_triton import fast_depth_attention
 
                 return fast_depth_attention(values, self.query, self.previous_bias, eps=self.eps)
             keys = values.float() * torch.rsqrt(values.float().square().mean(-1, keepdim=True) + self.eps)
             logits = (keys * self.query.float()).sum(-1)
+            if getattr(self, "scale_sqrt_d", False):
+                logits = logits / math.sqrt(values.shape[-1])
             last = torch.arange(values.shape[-2], device=values.device) == values.shape[-2] - 1
             logits = logits + last * self.previous_bias.float()
             weights = logits.softmax(-1).to(values.dtype)
@@ -351,6 +355,8 @@ class AttnResAggregator(nn.Module):
         vf = v_heads.float()
         keys = vf * torch.rsqrt(vf.square().mean(-1, keepdim=True) + self.eps)
         logits = (keys * self.query.float()).sum(-1)
+        if getattr(self, "scale_sqrt_d", False):
+            logits = logits / math.sqrt(head_dim)
         last = (torch.arange(values.shape[-2], device=values.device) == values.shape[-2] - 1).unsqueeze(-1)
         logits = logits + last * self.previous_bias.float()
         weights = logits.softmax(-2).to(values.dtype)
@@ -373,6 +379,7 @@ class DepthResidualAggregator(AttnResAggregator):
             init_mode=config.attnres_init_mode,
             separate_sublayers=separate,
             depth_heads=getattr(config, "attnres_depth_heads", 1),
+            scale_sqrt_d=bool(getattr(config, "attnres_scale_sqrt_d", False)),
         )
         self.mode, self.width = config.residual, config.d_model
         self.heads = config.n_heads

@@ -3,7 +3,7 @@ title: Installation
 description: Install TinyArch Lab for CPU development, GPU DDP/FSDP2 training, TPU XLA, and the web Workbench.
 ---
 
-TinyArch Lab 0.1.0 supports **Python 3.10–3.13**, **PyTorch >= 2.5**, and **Node.js 22.13+** (for building the Workbench and documentation site).
+TinyArch Lab 0.2.0 supports **Python 3.10–3.13**, **PyTorch >= 2.5**, and **Node.js 22.13+** (for building the Workbench and documentation site).
 
 ## Core CPU Installation
 

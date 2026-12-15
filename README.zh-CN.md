@@ -20,10 +20,10 @@
 </p>
 
 <p>
-<a href="CHANGELOG.md"><img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-A83650?style=flat-square&labelColor=242B35" height="20"></a>&nbsp;
+<a href="CHANGELOG.md"><img alt="Version 0.2.0" src="https://img.shields.io/badge/version-0.2.0-A83650?style=flat-square&labelColor=242B35" height="20"></a>&nbsp;
 <a href="https://github.com/ZaychikLiu/tinyarch-lab/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ZaychikLiu/tinyarch-lab/ci.yml?branch=main&style=flat-square&label=CI&color=157056&labelColor=242B35" height="20"></a>&nbsp;
 <a href="https://zaychikliu.github.io/tinyarch-lab/?lang=zh#benchmarks?sub=leaderboard"><img alt="T0-v2 运行" src="https://img.shields.io/badge/T0--v2%20%E8%BF%90%E8%A1%8C-110-1C5B9E?style=flat-square&labelColor=242B35" height="20"></a>&nbsp;
-<a href="https://zaychikliu.github.io/tinyarch-lab/?lang=zh#architectures?sub=atlas"><img alt="架构预设" src="https://img.shields.io/badge/%E6%9E%B6%E6%9E%84%E9%A2%84%E8%AE%BE-298%20%2B%2047%20%E6%8F%92%E4%BB%B6-A83650?style=flat-square&labelColor=242B35" height="20"></a>&nbsp;
+<a href="https://zaychikliu.github.io/tinyarch-lab/?lang=zh#architectures?sub=atlas"><img alt="架构预设" src="https://img.shields.io/badge/%E6%9E%B6%E6%9E%84%E9%A2%84%E8%AE%BE-298%20%2B%2048%20%E6%8F%92%E4%BB%B6-A83650?style=flat-square&labelColor=242B35" height="20"></a>&nbsp;
 <img alt="Python 3.10–3.13" src="https://img.shields.io/badge/Python-3.10--3.13-157056?style=flat-square&labelColor=242B35" height="20">&nbsp;
 <a href="LICENSE"><img alt="MIT 协议" src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-MIT-525B68?style=flat-square&labelColor=242B35" height="20"></a>
 </p>
@@ -81,7 +81,7 @@ OMP_NUM_THREADS=1 python3 benchmarks/bench_architectures.py --fast --markdown
 
 ## 10 大家族五轴可组合架构
 
-每个架构都绑定不可变 SHA-256 `LMConfig`，跨五个正交轴（`mixer`、`pe`、`residual`、`norm`、`ffn`）以及循环深度与外部记忆控制，在统一 `ModularLM` 外壳与零权重分配 `FakeTensorMode` 算力追踪下运行。仓库现注册 **298 个核心预设**、**47 个 `method.json` 插件（共 329 项注册预设）**、**41 核心 + 21 前沿优化器**、**24 + 6 组消融套件**、**45 + 13 项验证实验室**与 **16 套硬件配置**。
+每个架构都绑定不可变 SHA-256 `LMConfig`，跨五个正交轴（`mixer`、`pe`、`residual`、`norm`、`ffn`）以及循环深度与外部记忆控制，在统一 `ModularLM` 外壳与零权重分配 `FakeTensorMode` 算力追踪下运行。仓库现注册 **298 个核心预设**、**48 个 `method.json` 插件（共 330 项注册预设）**、**41 核心 + 21 前沿优化器**、**24 + 6 组消融套件**、**45 + 13 项验证实验室**与 **16 套硬件配置**。
 
 <p align="center">
 <picture>
@@ -142,13 +142,28 @@ OMP_NUM_THREADS=1 python3 benchmarks/bench_architectures.py --fast --markdown
 [全部 110 条 T0-v2 参考运行](docs/src/content/docs/zh-cn/results/leaderboard.md) · [在线文档](https://zaychikliu.github.io/tinyarch-lab/docs/zh-cn/results/leaderboard/) · [实验台交互回放](https://zaychikliu.github.io/tinyarch-lab/?lang=zh#benchmarks?sub=leaderboard)
 <!-- /generated:leaderboard -->
 
+## Cloud TPU 2B 实证案例（`v0.2.0`）
+
+与上方的 `T0-v2` 微型 CPU 对照严格隔离（跨越 `T1-Bridge` / `T2-50B` / `T3` / `Fixed-TPP` 的 `130` 个集群扩展单元仍保持 `status: "open"`），`v0.2.0` 补充了在 **五套公开开源预训练语料**（`FineWeb-Edu`、`Dolma 3`、`ClimbMix`、`DCLM`、`Atlantic-CC v1.0`）上完成的 Cloud TPU `v5e`/`v5p` `2B-token`（`7,629` 步）受控机制研究。以下为 `Dolma 3` 纯 Dense（`v5e`, `bs=32, ga=4`, 固定 `9.96M` held-out tokens）核心摘要：
+
+| 构型（`Dolma 3` 纯 Dense `v5e`） | 种子 `47 / 48` BPB ↓ | 均值 BPB ↓ | 相对 `Dense L12`（mBPB） | 实测 `MFU` |
+|---|---:|---:|---:|---:|
+| `Dense L12 + Scaled BlockAttnRes` (`attnres_scale_sqrt_d=True`) | `1.012694 / 1.012718` | **`1.012706`** | **`-20.23`** | `0.257–0.270` |
+| `Dense K3 + UntiedAttn + GV` (`loop_untied_attn`) | `1.014687 / 1.015026` | `1.014857` | `-18.08` | `0.168–0.188` |
+| `Dense L12 + MHAR4` (`H=4`, `bs=16, ga=8`) | `1.017924 / 1.015409` | `1.016667` | `-16.27` | `0.126–0.158` |
+| `Dense L16`（16 个独立物理层） | `1.018471 / 1.019529` | `1.019000` | `-13.94` | `0.303–0.337` |
+| `Dense L12`（**基准锚点**） | `1.033188 / 1.032688` | `1.032938` | `0.00` | `~0.351` |
+| `Dense K3`（`4 层 × 3 轮循环`） | `1.033378 / 1.034645` | `1.034012` | `+1.07` | `0.349–0.354` |
+
+五套开源语料上的 `MoE 2B`（`v5p`）对照亦证实：未缩放单头 `BlockAttnRes (H=1)` 在多域语料上存在强烈双稳态波动（`Dolma 3` 三种子差跨度达 `+6.96 / -6.32 / -9.72 mBPB`），开启 `attnres_scale_sqrt_d=True` 后双种子极差收窄至 `0.024 mBPB`。完整实验与 6 域分层行为探针见：[Cloud TPU 2B 实证案例](docs/src/content/docs/zh-cn/results/tpu-case-studies.md) · [在线文档](https://zaychikliu.github.io/tinyarch-lab/docs/zh-cn/results/tpu-case-studies/) · [JSON 账本](results/tpu_studies/v020_tpu_2b_empirical_studies.json)。
+
 ## 开源生态定位（Where TinyArch Lab Fits）
 
 TinyArch Lab 与大规模预训练引擎、下游标准评测框架互补，专注补齐**五轴架构公平对照层**：在 `±1%` `FakeTensorMode` 等算力与 FP32 数值等价门禁下先收敛结构与机制选择。
 
 | 开源项目 | 核心定位 | TinyArch Lab 的差异化定位与衔接 |
 |---|---|---|
-| **TorchTitan** | PyTorch 原生 4D 并行预训练引擎（`FSDP2`、TP/PP/CP/EP） | 在进入集群预训练前，于等算力约束下横向对比 298+ 架构（`GDN`、`KDA`、`mHC`、`LoopLM`、`MLA`、`DSA`） |
+| **TorchTitan** | PyTorch 原生 4D 并行预训练引擎（`FSDP2`、TP/PP/CP/EP） | 在进入集群预训练前，于等算力约束下横向对比 298+ 架构（`GDN`、`KDA`、`mHC`、`LoopLM`、`MLA`、`DSA` 及 48 个内置插件） |
 | **OLMo-core** | 端到端开源预训练与不可变实验清单 | 通过 `24 + 6` 组控制变量消融与 `45 + 13` 项证伪实验室在微尺度提前收束设计空间 |
 | **LitGPT** | 简洁 Python API、权重保存与微调 CLI | 提供 `safetensors` + SHA-256 校验以及零显存分配的 `FakeTensorMode` 算子级成本审计 |
 | **`lm-evaluation-harness`** | 标准化下游任务评测基准 | 内置 `TinyArchEvalAdapter`（`loglikelihood`、`loglikelihood_rolling`、`generate_until`）与 PEP 621 插件入口 |
@@ -172,7 +187,7 @@ TinyArch Lab 与大规模预训练引擎、下游标准评测框架互补，专�
   title   = {TinyArch Lab: Independent Clean-Room PyTorch Workbench for Small-Scale LLM Architecture Composition and Iso-FLOP Ablations},
   author  = {{TinyArch Lab contributors}},
   year    = {2026},
-  version = {0.1.0},
+  version = {0.2.0},
   url     = {https://github.com/ZaychikLiu/tinyarch-lab}
 }
 ```

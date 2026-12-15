@@ -1,6 +1,6 @@
 {
   "audit_artifact": "evidence/audits/t0_loop_prc.json",
-  "audit_fingerprint": "f6d2cdc9458e9ec38bc6d930217bb3be0df3e5ac2ef540285ed97f853e951a13",
+  "audit_fingerprint": "99d3124ea6a92c31a94a05a62f31e7a4c8f9dfd31fb85c60d7a5f4d8129199af",
   "benchmark_row_fingerprint": "c95c6ce85fcfd7a53f8972b469fb057aa2af68d88a4c63cfa9dafe9d373a0232",
   "benchmark_section": "isoflop",
   "caveat": "Existing exported T0-v2 synthetic experiment; current source cost re-audit. Original runtime directory and checkpoint were not retained in this public record.",
@@ -661,9 +661,9 @@
     "weight_decay": 0.01
   },
   "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-  "record_fingerprint": "e9834f063b1b392d763479dad1ad28e90ed018b751ad6221a8ebbce1bdae30a1",
+  "record_fingerprint": "a2d7f203c8457cf073d4b85de5d46403b8d9e42e0dfca1558b884e6223089f4d",
   "schema": "tinyarch-lab-run-ledger-v1",
-  "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+  "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
   "status": "complete",
   "tier": "T0-v2",
   "title": "Loop Prc",
