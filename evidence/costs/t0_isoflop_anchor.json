@@ -656,9 +656,9 @@
     "weight_decay": 0.01
   },
   "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-  "record_fingerprint": "a5225b4b24cac3fad8073e095c501f50601e3c2d7afb8474b5ef6d24c7a6b56a",
+  "record_fingerprint": "e6e7e3c8c56b4afe74dd00ed1567f4de6bf626244c07121cb895adcad51b64f9",
   "schema": "tinyarch-lab-cost-proof-v1",
-  "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+  "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
   "status": "t0-verified",
   "tier": "T0-v2",
   "track": "dense"

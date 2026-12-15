@@ -709,10 +709,10 @@
     "weight_decay": 0.01
   },
   "protocol_fingerprint": "a085c258d96d70761606c6230fff19005c8e527983686c01600dbcd0c6094599",
-  "record_fingerprint": "fc69dba72244b674e247c06414c841bc239e0c43ea06bb10207a876c5af6ff3e",
+  "record_fingerprint": "c8ff6057ff38b24e7fbf45118fb765612878994500087257273a48f7dd826c7a",
   "schema": "tinyarch-lab-benchmark-audit-v1",
   "scope": "Existing exported T0-v2 synthetic experiment; current source cost re-audit. Original runtime directory and checkpoint were not retained in this public record.",
-  "source_fingerprint": "07894a34a29d6030c93b58c859ab8c51bf88648b821a9123fd149b17d65a4f5c",
+  "source_fingerprint": "a460548e0a4732908226a3af62dc70b535e1b37d1f18137f1b8d8b6552fa8bb1",
   "status": "t0-verified",
   "tier": "T0-v2",
   "track": "moe"

@@ -3,7 +3,7 @@
 This explicit rebuild replaces generated snapshots; ordinary run exports remain
 append-only. Any existing sealed snapshot must pass record_fingerprint validation
 before replacement. Supports all 110 T0-v2 presets, 298 Atlas presets,
-41+21 optimizers, 24+6 ablation suites, and 47 plugins, keeps T2-50B and T3
+41+21 optimizers, 24+6 ablation suites, and 48 plugins, keeps T2-50B and T3
 strictly open, and emits Arena v2 cards for T0-verified flagship models
 alongside cost-only cards.
 """

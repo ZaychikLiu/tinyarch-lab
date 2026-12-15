@@ -3,7 +3,7 @@ title: 安装与环境配置
 description: 在 CPU 开发机、GPU DDP/FSDP2、TPU XLA 及 Web 交互式实验台环境中安装 TinyArch Lab。
 ---
 
-TinyArch Lab 0.1.0 支持 **Python 3.10–3.13** 与 **PyTorch >= 2.5**，前端实验台与文档站点构建需要 **Node.js 22.13+**。
+TinyArch Lab 0.2.0 支持 **Python 3.10–3.13** 与 **PyTorch >= 2.5**，前端实验台与文档站点构建需要 **Node.js 22.13+**。
 
 ## 基础 CPU 安装
 

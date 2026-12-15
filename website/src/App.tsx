@@ -481,7 +481,7 @@ export const App: React.FC = () => {
   }, [navigateWorkspace]);
 
   const meta = coreData?.meta ?? searchIndex?.meta;
-  const displayVersion = meta?.version ?? '0.1.0';
+  const displayVersion = meta?.version ?? '0.2.0';
   const clusterCellCount =
     (t1Data?.cells.length ?? 0) +
     (t2Data?.cells?.length ?? 0) +

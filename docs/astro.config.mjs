@@ -194,6 +194,7 @@ export default defineConfig({
         ], { collapsed: true }),
         group('Results & Evidence', '结果与账本', [
           'results/leaderboard',
+          'results/tpu-case-studies',
           'results/schemas',
           'results/evidence',
         ], { collapsed: true }),

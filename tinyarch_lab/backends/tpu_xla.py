@@ -17,6 +17,13 @@ from functools import wraps
 from pathlib import Path
 from typing import Any
 
+_ACTIVE_TPU_MESH: Any = None
+
+
+def get_active_tpu_mesh() -> Any:
+    """Return the active TorchXLA SPMD mesh created by `initialize_tpu`, if any."""
+    return _ACTIVE_TPU_MESH
+
 
 @dataclass(frozen=True)
 class TPUPlan:
@@ -434,7 +441,9 @@ def initialize_tpu(plan: TPUPlan, *, dry_run: bool = False) -> dict:
         raise RuntimeError(f"TPU plan expects {plan.num_devices} devices, runtime reports {count}")
     import numpy as np
 
+    global _ACTIVE_TPU_MESH
     mesh = xs.Mesh(np.arange(count), plan.mesh_shape, ("data", "fsdp"))
+    _ACTIVE_TPU_MESH = mesh
     pallas = None
     if plan.kernel == "pallas":
         try:

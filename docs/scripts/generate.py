@@ -466,7 +466,7 @@ def collect_live_counts(atlas: dict, bench: dict) -> dict[str, int]:
     core_names = {p["name"] for p in atlas.get("presets", ()) if isinstance(p, dict) and p.get("name")}
     core_presets = len(core_names)
     plugin_dirs = {p.parent.name for p in (ROOT / "tinyarch_lab" / "methods").glob("*/method.json")}
-    plugins = len(plugin_dirs) or int(atlas.get("plugin_count") or 47)
+    plugins = len(plugin_dirs) or int(atlas.get("plugin_count") or 48)
     registered_presets = len(core_names | plugin_dirs) or core_presets
     optimizers_core = 41
     optimizers_total = 62
@@ -538,8 +538,8 @@ def render_banner_svg(counts: dict[str, int], *, zh: bool, theme: str) -> str:
     )
 
     if zh:
-        aria = "TinyArch Lab — 小规模 LLM 架构组合与等算力消融实验台 v0.1"
-        subtitle = "小规模 LLM 架构组合与等算力消融实验台 · v0.1"
+        aria = "TinyArch Lab — 小规模 LLM 架构组合与等算力消融实验台 v0.2"
+        subtitle = "小规模 LLM 架构组合与等算力消融实验台 · v0.2"
         desc = "独立复现的五轴 PyTorch 架构库、FakeTensor 算力审计与 FP32 一致性实验室。"
         stats_xml = (
             f'<tspan class="mono" font-weight="700">{counts["core_presets"]}</tspan> 核心 · '
@@ -557,8 +557,8 @@ def render_banner_svg(counts: dict[str, int], *, zh: bool, theme: str) -> str:
         hw_sub = "KV 内存墙 · 3D+ 并行"
         ledger_sub = "CRN · MDS-6 · 公平准入"
     else:
-        aria = "TinyArch Lab — Clean-Room Workbench for Small-Scale LLM Ablations v0.1"
-        subtitle = "Clean-Room Workbench for Small-Scale LLM Ablations · v0.1"
+        aria = "TinyArch Lab — Clean-Room Workbench for Small-Scale LLM Ablations v0.2"
+        subtitle = "Clean-Room Workbench for Small-Scale LLM Ablations · v0.2"
         desc = "Clean-room 5-axis PyTorch architectures, FakeTensor cost audits, and FP32 parity labs."
         stats_xml = html.escape(
             f"{counts['core_presets']} Core · {counts['plugins']} Plugins ({counts['registered_presets']} Presets) · "
@@ -671,8 +671,8 @@ def render_hero_svg(counts: dict[str, int], *, zh: bool, theme: str) -> str:
     mint_fg = "#4CD4AA" if dark else "#157056"
 
     if zh:
-        aria = "TinyArch Lab v0.1 小规模 LLM 消融实验台"
-        hdr_title_xml = '<tspan class="mono">TINYARCH LAB · v0.1</tspan> 消融实验台'
+        aria = "TinyArch Lab v0.2 小规模 LLM 消融实验台"
+        hdr_title_xml = '<tspan class="mono">TINYARCH LAB · v0.2</tspan> 消融实验台'
         hdr_title_attr = 'class="sans" font-size="12.5" font-weight="700"'
         hdr_pill_xml = '<tspan class="mono">SHA-256</tspan> 锁定'
         hdr_pill_attr = 'class="sans" font-size="11" font-weight="600"'
@@ -704,8 +704,8 @@ def render_hero_svg(counts: dict[str, int], *, zh: bool, theme: str) -> str:
         )
         footer_attr = 'class="sans" font-size="11.5" font-weight="600"'
     else:
-        aria = "TinyArch Lab v0.1 Clean-Room Small-Scale LLM Workbench"
-        hdr_title_xml = html.escape("TINYARCH LAB · V0.1.0 WORKBENCH")
+        aria = "TinyArch Lab v0.2 Clean-Room Small-Scale LLM Workbench"
+        hdr_title_xml = html.escape("TINYARCH LAB · V0.2.0 WORKBENCH")
         hdr_title_attr = 'class="mono" font-size="12.5" font-weight="700"'
         hdr_pill_xml = html.escape("SHA-256 FROZEN")
         hdr_pill_attr = 'class="mono" font-size="11" font-weight="600"'
@@ -877,7 +877,7 @@ def render_og_card_svg(counts: dict[str, int]) -> str:
     </g>
     <text x="90" y="50" class="sans" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#131820">TinyArch Lab</text>
     <rect x="920" y="12" width="152" height="36" rx="9" fill="#F3EFE7" stroke="rgba(19,24,32,0.12)"/>
-    <text x="996" y="36" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#A83650">V0.1.0 · MIT</text>
+    <text x="996" y="36" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#A83650">V0.2.0 · MIT</text>
 
     <text x="2" y="106" class="sans" font-size="27" font-weight="700" fill="#131820">Clean-Room Workbench for Small-Scale LLM Ablations</text>
     <text x="2" y="142" class="sans" font-size="18.5" font-weight="500" fill="#525B68">Clean-room PyTorch 5-axis composition, FakeTensor cost ledger, and FP32 parity labs.</text>

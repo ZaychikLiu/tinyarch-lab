@@ -6,6 +6,7 @@ import importlib
 import importlib.util
 import inspect
 import math
+import sys
 import threading
 import warnings
 from typing import Any
@@ -21,6 +22,7 @@ from .tpu_xla import (
     _move_module_to_device,
     _move_parameter_safe,
     collect_xla_metrics,
+    get_active_tpu_mesh,
     parameter_sharding_spec,
     validate_tpu_plan,
 )
@@ -63,6 +65,9 @@ def _record_splash_fallback(reason: str, *, warn_on_fallback: bool) -> None:
 
 def _has_module(name: str) -> bool:
     """Return True if a potentially nested dotted module path resolves without raising."""
+    mod = sys.modules.get(name)
+    if mod is not None:
+        return True
     try:
         return importlib.util.find_spec(name) is not None
     except (ImportError, OSError, RuntimeError, ValueError):
@@ -71,6 +76,9 @@ def _has_module(name: str) -> bool:
 
 def _load_custom_kernel():
     name = "torch_xla.experimental.custom_kernel"
+    cached = sys.modules.get(name)
+    if cached is not None:
+        return cached
     if _has_module(name):
         try:
             return importlib.import_module(name)
@@ -220,9 +228,15 @@ def tpu_splash_attention(
             has_var_kw = any(p.kind == inspect.Parameter.VAR_KEYWORD for p in params.values())
             supports_causal = has_var_kw or "causal" in params or "is_causal" in params
             supports_window = has_var_kw or "window_size" in params
-            flash_shape = window_size is None and q.shape[-1] == v.shape[-1] and q.shape[-1] % 128 == 0
+            orig_d = q.shape[-1]
+            flash_shape = (
+                window_size is None
+                and orig_d == v.shape[-1]
+                and (orig_d % 128 == 0 or (orig_d >= 64 and orig_d % 64 == 0))
+            )
             aligned_for_flash = flash_shape and t_q % 128 == 0 and t_k % 128 == 0
             pad_len = (-t_q) % 128 if has_flash and flash_shape and causal and t_q == t_k >= 128 else 0
+            pad_d = (-orig_d) % 128 if has_flash and flash_shape else 0
             if causal and t_q < t_k:
                 fallback_reason = "causal_tq_lt_tk"
             else:
@@ -242,7 +256,14 @@ def tpu_splash_attention(
                     if window_size is not None and supports_window:
                         call_kwargs["window_size"] = window_size
                     if has_var_kw or "sm_scale" in params:
-                        call_kwargs["sm_scale"] = 1.0 / math.sqrt(q.shape[-1])
+                        call_kwargs["sm_scale"] = 1.0 / math.sqrt(orig_d)
+                    if has_flash and mesh is None and partition_spec is None and q.device.type == "xla":
+                        active_mesh = get_active_tpu_mesh()
+                        if active_mesh is not None and hasattr(active_mesh, "mesh_shape"):
+                            total_dev = math.prod(active_mesh.mesh_shape)
+                            if total_dev > 0 and q.shape[0] > 0 and q.shape[0] % total_dev == 0:
+                                mesh = active_mesh
+                                partition_spec = (("data", "fsdp"), None, None, None)
                     if partition_spec is not None and (has_var_kw or "partition_spec" in params):
                         call_kwargs["partition_spec"] = partition_spec
                     if mesh is not None and (has_var_kw or "mesh" in params):
@@ -252,15 +273,21 @@ def tpu_splash_attention(
                     def _prep(t: Tensor) -> Tensor:
                         if t.dtype != target_dtype:
                             t = t.float() if target_dtype == torch.float32 else t.to(target_dtype)
-                        # Padded keys are strictly beyond the last retained query.
-                        return F.pad(t, (0, 0, 0, pad_len)) if pad_len else t
+                        # Zero-pad head_dim (e.g. 64->128) and sequence tail when Pallas FlashAttention requires 128 alignment.
+                        if pad_d or pad_len:
+                            t = F.pad(t, (0, pad_d, 0, pad_len))
+                        return t
 
                     if causal and t_q > t_k:
                         prefix = t_q - t_k
                         out_tail = splash_fn(_prep(q[:, :, prefix:, :]), _prep(k), _prep(v), **call_kwargs).to(q.dtype)
-                        return torch.cat((q.new_zeros((q.shape[0], q.shape[1], prefix, v.shape[-1])), out_tail), dim=-2)
+                        if pad_d:
+                            out_tail = out_tail[..., :orig_d]
+                        return torch.cat((q.new_zeros((q.shape[0], q.shape[1], prefix, orig_d)), out_tail), dim=-2)
                     out = splash_fn(_prep(q), _prep(k), _prep(v), **call_kwargs).to(q.dtype)
-                    return out[:, :, :t_q, :] if pad_len else out
+                    if pad_len or pad_d:
+                        out = out[:, :, :t_q, :orig_d]
+                    return out
 
     if fallback_reason is not None:
         _record_splash_fallback(fallback_reason, warn_on_fallback=warn_on_fallback)

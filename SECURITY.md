@@ -6,7 +6,8 @@ Security, determinism, and ledger-integrity fixes apply to actively supported re
 
 | Version | Supported | Notes |
 | --- | --- | --- |
-| `0.1.x` | Yes | Current initial public release line |
+| `0.2.x` | Yes | Current public release line |
+| `0.1.x` | Yes | Maintenance security fixes |
 | `< 0.1.0` | No | Pre-release / internal snapshots unsupported |
 
 ## Scope

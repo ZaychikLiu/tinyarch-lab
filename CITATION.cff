@@ -6,8 +6,8 @@ authors:
     given-names: "Zaychik"
 type: software
 license: MIT
-version: 0.1.0
-date-released: "2026-12-07"
+version: 0.2.0
+date-released: "2026-12-15"
 repository-code: "https://github.com/ZaychikLiu/tinyarch-lab"
 url: "https://zaychikliu.github.io/tinyarch-lab/"
 keywords:

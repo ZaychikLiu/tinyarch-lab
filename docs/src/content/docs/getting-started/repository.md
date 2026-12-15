@@ -5,8 +5,8 @@ description: Directory map across models, protocols, runtime, experiments, gym, 
 
 | Path | Role |
 |---|---|
-| `tinyarch_lab/models/` | Composable `LMConfig`, `ModularLM`, attention/linear/sparse mixers, residuals, MoE, looped depth, memory, 298 core presets (329 total registered presets incl. plugins) & plugin loader |
-| `tinyarch_lab/methods/` | Drop-in zero-edit architecture plugins (`method.json` manifests + hooks; 47 built-in plugins) |
+| `tinyarch_lab/models/` | Composable `LMConfig`, `ModularLM`, attention/linear/sparse mixers, residuals, MoE, looped depth, memory, 298 core presets (330 total registered presets incl. plugins) & plugin loader |
+| `tinyarch_lab/methods/` | Drop-in zero-edit architecture plugins (`method.json` manifests + hooks; 48 built-in plugins) |
 | `tinyarch_lab/protocol/` | `Protocol` specs, `CostLedger` (`FakeTensorMode`), `calibrate`, per-method source `fingerprint`, `audit`, `FairnessLedger` (`tinyarch-lab-fairness-ledger-v1`) |
 | `tinyarch_lab/runtime/` | Site config precedence, atomic SHA-256 checkpointing, JSONL `metrics.jsonl` tracking & resume rewinding |
 | `tinyarch_lab/train.py`, `tinyarch_lab/evaluate.py` | Resumable trainer (`cpu`/`ddp`/`fsdp2`/`tpu_xla`) and checkpoint evaluator |

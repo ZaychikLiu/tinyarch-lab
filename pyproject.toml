@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tinyarch-lab"
-version = "0.1.0"
+version = "0.2.0"
 description = "Independent, clean-room PyTorch workbench for small-scale LLM architecture composition and iso-FLOP ablations."
 readme = "README.md"
 license = "MIT"

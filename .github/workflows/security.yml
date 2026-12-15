@@ -95,7 +95,7 @@ jobs:
           assert re.search(r"^FROM\s+python:3\.12-slim@sha256:[0-9a-f]{64}\s+AS\s+base\b", df, re.M), (
               "Dockerfile base image must be pinned to @sha256 digest"
           )
-          assert 'org.opencontainers.image.version="0.1.0"' in df, "Missing OCI version label"
+          assert 'org.opencontainers.image.version="0.2.0"' in df, "Missing OCI version label"
           assert "USER 65532:65532" in df, "Missing non-root USER 65532:65532"
           assert "HEALTHCHECK" in df, "Missing HEALTHCHECK directive"
           assert "PIP_NO_CACHE_DIR=1" in df, "Missing PIP_NO_CACHE_DIR=1"
